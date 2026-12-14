@@ -144,28 +144,57 @@ _PNG_B64_RE = re.compile(r'xlink:href="data:image/png;base64,([^"]+)"|href="data
 
 
 def _recompress_embedded_pngs(svg_text: str) -> str:
-    """Losslessly re-compress embedded base64 PNGs inside an SVG (zlib level 9 + optimize)."""
+    """Losslessly re-compress embedded base64 PNGs inside an SVG.
+
+    Strips redundant fully-opaque alpha channels (RGBA->RGB, LA->L) and uses exact
+    lossless palette mode when <=256 unique colors exist, always choosing the smallest
+    bit-for-bit lossless representation.
+    """
     def _repl(match: re.Match) -> str:
         b64_in = match.group(1) or match.group(2)
         attr_prefix = "xlink:href" if match.group(1) is not None else "href"
         raw = base64.b64decode(b64_in)
+        best = raw
         try:
             im = Image.open(io.BytesIO(raw))
-            buf = io.BytesIO()
-            im.save(buf, format="PNG", optimize=True, compress_level=9)
-            opt = buf.getvalue()
-            if len(opt) < len(raw):
-                raw = opt
+            cands = []
+            if im.mode == "RGBA" and im.getchannel("A").getextrema() == (255, 255):
+                im = im.convert("RGB")
+                cands.append(im)
+            elif im.mode == "LA" and im.getchannel("A").getextrema() == (255, 255):
+                im = im.convert("L")
+                cands.append(im)
+            cands.append(im)
+            if im.mode == "RGB":
+                cols = im.getcolors(maxcolors=256)
+                if cols is not None:
+                    cands.append(im.convert("P", palette=Image.Palette.ADAPTIVE, colors=len(cols)))
+            for cand in cands:
+                buf = io.BytesIO()
+                cand.save(buf, format="PNG", optimize=True, compress_level=9)
+                opt = buf.getvalue()
+                if len(opt) < len(best):
+                    best = opt
         except Exception:
             pass
-        b64_out = base64.b64encode(raw).decode("ascii")
+        b64_out = base64.b64encode(best).decode("ascii")
         return f'{attr_prefix}="data:image/png;base64,{b64_out}"'
 
     return _PNG_B64_RE.sub(_repl, svg_text)
 
 
-def _wrap_rounded_card(svg_text: str, pad: float = 12.0, radius: float = 8.0) -> str:
-    """Wrap Matplotlib's root <svg> in a clean rounded white card matching Tutorial SVGs."""
+def _wrap_rounded_card(
+    svg_text: str,
+    pad: float = 12.0,
+    radius: float = 8.0,
+    max_display_width_px: float | None = None,
+) -> str:
+    """Wrap Matplotlib's root <svg> in a clean rounded white card matching Tutorial SVGs.
+
+    Emits viewport-friendly CSS pixel `width`/`height` attributes matching the exact
+    `viewBox` aspect ratio (preventing 1800px+ horizontal clipping when opened directly
+    in a browser tab while still filling GitHub's 890px Markdown column in every browser).
+    """
     m = re.search(r'<svg\b([^>]*?)viewBox="0 0 ([0-9.]+) ([0-9.]+)"([^>]*)>', svg_text)
     if not m:
         return svg_text
@@ -174,10 +203,15 @@ def _wrap_rounded_card(svg_text: str, pad: float = 12.0, radius: float = 8.0) ->
     nw = w + 2.0 * pad
     nh = h + 2.0 * pad
 
-    # Update root width/height/viewBox cleanly
+    # Target crisp laptop-friendly CSS pixel width (landscape: 1240px, tall gallery: 1160px)
+    target_w = max_display_width_px if max_display_width_px is not None else (1160.0 if nh > nw else 1240.0)
+    disp_w = min(nw * (4.0 / 3.0), target_w)
+    disp_h = disp_w * (nh / nw)
+
+    # Update root width/height/viewBox cleanly (CSS px units match Tutorial SVGs)
     root_tag = m.group(0)
-    new_root = re.sub(r'width="[^"]+"', f'width="{nw:.2f}pt"', root_tag)
-    new_root = re.sub(r'height="[^"]+"', f'height="{nh:.2f}pt"', new_root)
+    new_root = re.sub(r'width="[^"]+"', f'width="{disp_w:.0f}"', root_tag)
+    new_root = re.sub(r'height="[^"]+"', f'height="{disp_h:.0f}"', new_root)
     new_root = re.sub(r'viewBox="[^"]+"', f'viewBox="0 0 {nw:.2f} {nh:.2f}"', new_root)
 
     # Split right after the opening <svg ...> tag and before </svg>

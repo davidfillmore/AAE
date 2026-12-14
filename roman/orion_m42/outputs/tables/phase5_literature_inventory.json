@@ -1,0 +1,551 @@
+{
+  "vizier": [
+    {
+      "key": "luhman24_nircam",
+      "source_id": "J/AJ/168/230",
+      "desc": "Luhman (2024) JWST/NIRCam ONC Substellar Candidates & JuMBO Evaluation",
+      "cached": false,
+      "tables": {
+        "table_1": {
+          "n_rows": 79,
+          "parquet": "luhman24_nircam__table_1.parquet",
+          "columns": [
+            "_RAJ2000",
+            "_DEJ2000",
+            "_r",
+            "recno",
+            "ID",
+            "Name",
+            "RAJ2000",
+            "DEJ2000",
+            "SpType",
+            "r_SpType",
+            "F115Wmag",
+            "e_F115Wmag",
+            "F140Mmag",
+            "e_F140Mmag",
+            "F162Mmag",
+            "e_F162Mmag",
+            "F182Mmag",
+            "e_F182Mmag",
+            "F187Nmag",
+            "e_F187Nmag"
+          ]
+        },
+        "table_2": {
+          "n_rows": 242,
+          "parquet": "luhman24_nircam__table_2.parquet",
+          "columns": [
+            "_RAJ2000",
+            "_DEJ2000",
+            "_r",
+            "recno",
+            "ID",
+            "Name",
+            "RAJ2000",
+            "DEJ2000",
+            "F115Wmag",
+            "e_F115Wmag",
+            "F140Mmag",
+            "e_F140Mmag",
+            "F162Mmag",
+            "e_F162Mmag",
+            "F182Mmag",
+            "e_F182Mmag",
+            "F187Nmag",
+            "e_F187Nmag",
+            "F277Wmag",
+            "e_F277Wmag"
+          ]
+        },
+        "table_3": {
+          "n_rows": 64,
+          "parquet": "luhman24_nircam__table_3.parquet",
+          "columns": [
+            "_RAJ2000",
+            "_DEJ2000",
+            "_r",
+            "recno",
+            "ID",
+            "Name",
+            "RAJ2000",
+            "DEJ2000",
+            "SpType",
+            "r_SpType",
+            "F115Wmag",
+            "e_F115Wmag",
+            "F140Mmag",
+            "e_F140Mmag",
+            "F162Mmag",
+            "e_F162Mmag",
+            "F182Mmag",
+            "e_F182Mmag",
+            "F187Nmag",
+            "e_F187Nmag"
+          ]
+        }
+      }
+    },
+    {
+      "key": "luhman24_nirspec",
+      "source_id": "J/ApJ/975/162",
+      "desc": "Luhman et al. (2024) JWST/NIRSpec ONC Brown Dwarfs & Proplyds",
+      "cached": false,
+      "tables": {
+        "table_1": {
+          "n_rows": 22,
+          "parquet": "luhman24_nirspec__table_1.parquet",
+          "columns": [
+            "_RAJ2000",
+            "_DEJ2000",
+            "_r",
+            "recno",
+            "ID",
+            "OName",
+            "RAJ2000",
+            "DEJ2000",
+            "SpT",
+            "AK",
+            "IRex?",
+            "sp",
+            "SimbadName",
+            "ra_deg",
+            "dec_deg"
+          ]
+        }
+      }
+    },
+    {
+      "key": "drass16_hawki",
+      "source_id": "J/MNRAS/461/1734",
+      "desc": "Drass et al. (2016) VLT/HAWKI Deep ONC Substellar / PMO Survey",
+      "cached": false,
+      "tables": {
+        "table_1": {
+          "n_rows": 2739,
+          "parquet": "drass16_hawki__table_1.parquet",
+          "columns": [
+            "_RAJ2000",
+            "_DEJ2000",
+            "_r",
+            "recno",
+            "RAJ2000",
+            "DEJ2000",
+            "Jmag",
+            "e_Jmag",
+            "Hmag",
+            "e_Hmag",
+            "Ksmag",
+            "e_Ksmag",
+            "ra_deg",
+            "dec_deg"
+          ]
+        }
+      }
+    },
+    {
+      "key": "vision16_vista",
+      "source_id": "J/A+A/587/A153",
+      "desc": "Meingast et al. (2016) VISION VISTA JHKs & Star/Galaxy Catalog",
+      "cached": false,
+      "tables": {
+        "table_1": {
+          "n_rows": 3331,
+          "parquet": "vision16_vista__table_1.parquet",
+          "columns": [
+            "_RAJ2000",
+            "_DEJ2000",
+            "_r",
+            "recno",
+            "VISION",
+            "RAJ2000",
+            "DEJ2000",
+            "Jmag",
+            "e_Jmag",
+            "Hmag",
+            "e_Hmag",
+            "Ksmag",
+            "e_Ksmag",
+            "ClassCog",
+            "ClassSex",
+            "JMJD",
+            "HMJD",
+            "KsMJD",
+            "JExpTime",
+            "HExpTime"
+          ]
+        }
+      }
+    },
+    {
+      "key": "coup05_xray",
+      "source_id": "J/ApJS/160/319",
+      "desc": "Getman et al. (2005) COUP Chandra Orion Ultradeep X-ray Project",
+      "cached": false,
+      "tables": {
+        "table_1": {
+          "n_rows": 1595,
+          "parquet": "coup05_xray__table_1.parquet",
+          "columns": [
+            "_RAJ2000",
+            "_DEJ2000",
+            "_r",
+            "recno",
+            "n_COUP",
+            "COUP",
+            "Name",
+            "SrcCts",
+            "BkgCts",
+            "NetCts",
+            "ExtArea",
+            "PSFFrac",
+            "ExpTime",
+            "CtFlConv",
+            "Xflux",
+            "<E>",
+            "HR1",
+            "e_HR1",
+            "E_HR1",
+            "HR2"
+          ]
+        },
+        "table_2": {
+          "n_rows": 193,
+          "parquet": "coup05_xray__table_2.parquet",
+          "columns": [
+            "_RAJ2000",
+            "_DEJ2000",
+            "_r",
+            "recno",
+            "[H97b]",
+            "RAJ2000",
+            "DEJ2000",
+            "LimCt",
+            "ExpTime",
+            "ConfFl",
+            "Vmag",
+            "Imag",
+            "SpType",
+            "AV",
+            "log(Teff)",
+            "log(LBol)",
+            "Rad",
+            "Mass",
+            "log(Age)",
+            "Del(I-K)"
+          ]
+        },
+        "table_3": {
+          "n_rows": 1122,
+          "parquet": "coup05_xray__table_3.parquet",
+          "columns": [
+            "_RAJ2000",
+            "_DEJ2000",
+            "_r",
+            "recno",
+            "2MASS",
+            "LimCt",
+            "ExpTime",
+            "ConfFl",
+            "Jmag",
+            "Hmag",
+            "Ksmag",
+            "q_2M",
+            "f_2M",
+            "_RA",
+            "_DE",
+            "ra_deg",
+            "dec_deg"
+          ]
+        }
+      }
+    },
+    {
+      "key": "ricci08_proplyds",
+      "source_id": "J/AJ/136/2136",
+      "desc": "Ricci et al. (2008) HST/ACS Atlas of Proplyds in Orion",
+      "cached": false,
+      "tables": {
+        "table_1": {
+          "n_rows": 215,
+          "parquet": "ricci08_proplyds__table_1.parquet",
+          "columns": [
+            "_RAJ2000",
+            "_DEJ2000",
+            "_r",
+            "recno",
+            "Name",
+            "img",
+            "RAJ2000",
+            "DEJ2000",
+            "[OW94]",
+            "[BOM2000]",
+            "JW",
+            "PSH",
+            "[AD95]",
+            "2MASS",
+            "COUP",
+            "Type",
+            "Note",
+            "F435W",
+            "F555W",
+            "F658N"
+          ]
+        },
+        "table_2": {
+          "n_rows": 254,
+          "parquet": "ricci08_proplyds__table_2.parquet",
+          "columns": [
+            "_RAJ2000",
+            "_DEJ2000",
+            "_r",
+            "recno",
+            "n_Name",
+            "Name",
+            "img",
+            "F435W",
+            "F555W",
+            "F658N",
+            "F775W",
+            "F850LP",
+            "_RA",
+            "_DE",
+            "ra_deg",
+            "dec_deg"
+          ]
+        }
+      }
+    },
+    {
+      "key": "robberto13_hst",
+      "source_id": "J/ApJS/207/10",
+      "desc": "Robberto et al. (2013) HST Treasury Program on the ONC",
+      "cached": false,
+      "tables": {
+        "table_1": {
+          "n_rows": 69,
+          "parquet": "robberto13_hst__table_1.parquet",
+          "columns": [
+            "_RAJ2000",
+            "_DEJ2000",
+            "_r",
+            "recno",
+            "Date",
+            "Orient",
+            "Vis",
+            "RAJ2000",
+            "DEJ2000",
+            "RAW",
+            "DEW",
+            "RAN",
+            "DEN",
+            "ra_deg",
+            "dec_deg"
+          ]
+        },
+        "table_2": {
+          "n_rows": 6361,
+          "parquet": "robberto13_hst__table_2.parquet",
+          "columns": [
+            "_RAJ2000",
+            "_DEJ2000",
+            "_r",
+            "recno",
+            "Seq",
+            "ONCacs",
+            "N",
+            "NIC",
+            "RAJ2000",
+            "DEJ2000",
+            "Vis",
+            "CCD",
+            "x435",
+            "x555",
+            "x658",
+            "x775",
+            "x850",
+            "y435",
+            "y555",
+            "y658"
+          ]
+        },
+        "table_3": {
+          "n_rows": 1416,
+          "parquet": "robberto13_hst__table_3.parquet",
+          "columns": [
+            "_RAJ2000",
+            "_DEJ2000",
+            "_r",
+            "recno",
+            "Seq",
+            "ONCpc2",
+            "N",
+            "NIC",
+            "RAJ2000",
+            "DEJ2000",
+            "Vis",
+            "CCD",
+            "x336",
+            "x439",
+            "x656",
+            "x814",
+            "y336",
+            "y439",
+            "y656",
+            "y814"
+          ]
+        },
+        "table_4": {
+          "n_rows": 1104,
+          "parquet": "robberto13_hst__table_4.parquet",
+          "columns": [
+            "_RAJ2000",
+            "_DEJ2000",
+            "_r",
+            "recno",
+            "ONCnic3",
+            "N",
+            "Vis",
+            "xPos",
+            "yPos",
+            "Opt",
+            "O",
+            "RAJ2000",
+            "DEJ2000",
+            "F110W",
+            "e_F110W",
+            "f_F110W",
+            "F160W",
+            "e_F160W",
+            "f_F160W",
+            "ra_deg"
+          ]
+        }
+      }
+    },
+    {
+      "key": "megeath12_spitzer",
+      "source_id": "J/AJ/144/192",
+      "desc": "Megeath et al. (2012) Spitzer Orion A/B Dusty YSOs",
+      "cached": false,
+      "tables": {
+        "table_1": {
+          "n_rows": 658,
+          "parquet": "megeath12_spitzer__table_1.parquet",
+          "columns": [
+            "_RAJ2000",
+            "_DEJ2000",
+            "_r",
+            "recno",
+            "Seq",
+            "RAJ2000",
+            "DEJ2000",
+            "Jmag",
+            "e_Jmag",
+            "Hmag",
+            "e_Hmag",
+            "Kmag",
+            "e_Kmag",
+            "[3.6]",
+            "e_[3.6]",
+            "[4.5]",
+            "e_[4.5]",
+            "[5.8]",
+            "e_[5.8]",
+            "[8.0]"
+          ]
+        }
+      }
+    },
+    {
+      "key": "muench02_mlla",
+      "source_id": "J/ApJ/573/366",
+      "desc": "Muench et al. (2002) MLLA Deep Trapezium NIR Census",
+      "cached": false,
+      "tables": {
+        "table_1": {
+          "n_rows": 1059,
+          "parquet": "muench02_mlla__table_1.parquet",
+          "columns": [
+            "_RAJ2000",
+            "_DEJ2000",
+            "_r",
+            "recno",
+            "MLLA",
+            "m_MLLA",
+            "RAJ2000",
+            "DEJ2000",
+            "Jmag1",
+            "e_Jmag1",
+            "Hmag1",
+            "e_Hmag1",
+            "Kmag1",
+            "e_Kmag1",
+            "Lmag1",
+            "e_Lmag1",
+            "Jmag2",
+            "e_Jmag2",
+            "Hmag2",
+            "e_Hmag2"
+          ]
+        }
+      }
+    },
+    {
+      "key": "hc00_keck",
+      "source_id": "J/ApJ/540/236",
+      "desc": "Hillenbrand & Carpenter (2000) HC2000 Keck HK Substellar Survey",
+      "cached": false,
+      "tables": {
+        "table_1": {
+          "n_rows": 777,
+          "parquet": "hc00_keck__table_1.parquet",
+          "columns": [
+            "_RAJ2000",
+            "_DEJ2000",
+            "_r",
+            "recno",
+            "[HC2000]",
+            "RAJ2000",
+            "DEJ2000",
+            "l_Kmag",
+            "Kmag",
+            "l_Hmag",
+            "Hmag",
+            "e_Kmag",
+            "e_Hmag",
+            "OptID",
+            "AltID",
+            "ra_deg",
+            "dec_deg"
+          ]
+        }
+      }
+    }
+  ],
+  "simbad": {
+    "n_rows": 4022,
+    "columns": [
+      "main_id",
+      "ra",
+      "dec",
+      "otype",
+      "sp_type",
+      "pmra",
+      "pmdec",
+      "plx_value"
+    ],
+    "top_otypes": {
+      "Or*": 658,
+      "*": 614,
+      "Y*O": 440,
+      "Y*?": 412,
+      "Rad": 282,
+      "LM*": 273,
+      "X": 258,
+      "HH": 152,
+      "IR": 145,
+      "mm": 104
+    }
+  }
+}

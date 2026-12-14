@@ -1,0 +1,29 @@
+name: roman
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - numpy
+  - scipy
+  - pandas
+  - pyarrow
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - scikit-image
+  - astropy
+  - photutils
+  - reproject
+  - astroquery
+  - asdf
+  - asdf-astropy
+  - gwcs
+  - tifffile
+  - jupyterlab
+  - ipykernel
+  - ipywidgets
+  - tqdm
+  - pip:
+      - roman_datamodels
+      - dust_extinction

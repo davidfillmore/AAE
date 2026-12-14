@@ -1,0 +1,236 @@
+{
+  "reference": "Honaker, Gizis & Rothermich et al. (2026-12-04; arXiv:2612.08216)",
+  "commissioning_zeropoint_audit": {
+    "vlt_hawki_drass16": {
+      "n_all": 200,
+      "dZP_F106": 0.58,
+      "dZP_F158": 0.674,
+      "dZP_F213": 0.447,
+      "dCol_106_158": -0.137,
+      "dCol_158_213": 0.108,
+      "n_faint_unclipped": 81,
+      "faint_dZP_F106": 0.543,
+      "faint_dZP_F158": 0.644,
+      "faint_dZP_F213": 0.428,
+      "faint_dCol_158_213": 0.061
+    },
+    "vision_vista16": {
+      "n_all": 132,
+      "dZP_F106": 0.616,
+      "dZP_F158": 0.795,
+      "dZP_F213": 0.459,
+      "dCol_106_158": -0.165,
+      "dCol_158_213": 0.228,
+      "n_faint_unclipped": 38,
+      "faint_dZP_F106": 0.754,
+      "faint_dZP_F158": 1.046,
+      "faint_dZP_F213": 0.501,
+      "faint_dCol_158_213": 0.124
+    },
+    "jwst_nircam_luhman24_t2": {
+      "n_matched_100mas": 131,
+      "med_F158_minus_F162M_AB": 0.683,
+      "mad_F158_minus_F162M_AB": 0.234
+    }
+  },
+  "inflight_validation": {
+    "n_total_clean_typed_bds": 22,
+    "n_nirspec_exact_ak": 12,
+    "n_luhman24_t1_70mas": 10,
+    "jwst_f115_f162_ak_calibration": {
+      "formula": "(F115W-F162M)_Vega = 1.087 + 0.144*(SptN-8) + 1.147*AK",
+      "rms_mag": 0.09
+    },
+    "native_romancal_all_clean_vs_honaker_young": {
+      "F106-F158": {
+        "n": 22,
+        "med_offset_mag": 0.082,
+        "robust_rms_mag": 0.355
+      },
+      "F158-F213": {
+        "n": 22,
+        "med_offset_mag": 0.14,
+        "robust_rms_mag": 0.203
+      },
+      "F106-F213": {
+        "n": 22,
+        "med_offset_mag": 0.316,
+        "robust_rms_mag": 0.399
+      }
+    },
+    "native_romancal_nirspec_vs_honaker_young": {
+      "F106-F158": {
+        "n": 12,
+        "med_offset_mag": 0.077,
+        "robust_rms_mag": 0.348
+      },
+      "F158-F213": {
+        "n": 12,
+        "med_offset_mag": 0.189,
+        "robust_rms_mag": 0.104
+      },
+      "F106-F213": {
+        "n": 12,
+        "med_offset_mag": 0.316,
+        "robust_rms_mag": 0.274
+      }
+    },
+    "hawki_zp_anchored_all_clean_vs_honaker_young": {
+      "F106-F158": {
+        "n": 22,
+        "med_offset_mag": 0.219,
+        "robust_rms_mag": 0.355
+      },
+      "F158-F213": {
+        "n": 22,
+        "med_offset_mag": 0.032,
+        "robust_rms_mag": 0.203
+      }
+    },
+    "hawki_zp_anchored_nirspec_vs_honaker_young": {
+      "F106-F158": {
+        "n": 12,
+        "med_offset_mag": 0.214,
+        "robust_rms_mag": 0.348
+      },
+      "F158-F213": {
+        "n": 12,
+        "med_offset_mag": 0.081,
+        "robust_rms_mag": 0.104
+      }
+    },
+    "honaker_published_synthetic_rms": {
+      "F106-F158_young": 0.1698,
+      "F158-F213_young": 0.1121,
+      "F106-F213_young": 0.2624
+    }
+  },
+  "candidate_typing": {
+    "n_candidates": 142,
+    "n_3band_detected": 111,
+    "n_f106_dropouts": 31,
+    "honaker_class_counts_all142": {
+      "Young_L0_L6_PMO": 39,
+      "Young_M7_M9_BD": 33,
+      "F106_Dropout_Red_PMO": 31,
+      "T_PMO_or_CompactGal": 25,
+      "Embedded_YSO_or_RedBG": 14
+    },
+    "honaker_class_counts_new107": {
+      "Young_L0_L6_PMO": 30,
+      "F106_Dropout_Red_PMO": 30,
+      "Young_M7_M9_BD": 20,
+      "T_PMO_or_CompactGal": 19,
+      "Embedded_YSO_or_RedBG": 8
+    },
+    "honaker_class_counts_new72_outside_jwst": {
+      "F106_Dropout_Red_PMO": 18,
+      "Young_L0_L6_PMO": 18,
+      "T_PMO_or_CompactGal": 15,
+      "Young_M7_M9_BD": 13,
+      "Embedded_YSO_or_RedBG": 8
+    },
+    "honaker_class_counts_new35_inside_jwst": {
+      "Young_L0_L6_PMO": 12,
+      "F106_Dropout_Red_PMO": 12,
+      "Young_M7_M9_BD": 7,
+      "T_PMO_or_CompactGal": 4
+    },
+    "median_spt_3band_young_label": "L0.0",
+    "median_av_fit_3band_young": 3.1,
+    "median_av_cloud_map": 6.88,
+    "jwst_confirmed_8_spts": [
+      {
+        "source_id": 1984,
+        "lit_id_or_spt": "ONC J083.77261-05.35055",
+        "honaker_spt": "L6.5",
+        "honaker_av": 0.4,
+        "honaker_class": "Young_L0_L6_PMO",
+        "M_F213_0_native": 13.28,
+        "M_F213_0_zpcal": 12.83
+      },
+      {
+        "source_id": 1270,
+        "lit_id_or_spt": "ONC J083.75615-05.35028",
+        "honaker_spt": "L5.7",
+        "honaker_av": 2.4,
+        "honaker_class": "Young_L0_L6_PMO",
+        "M_F213_0_native": 12.81,
+        "M_F213_0_zpcal": 12.36
+      },
+      {
+        "source_id": 1234,
+        "lit_id_or_spt": "ONC J083.79097-05.39321",
+        "honaker_spt": "T3.8",
+        "honaker_av": 1.2,
+        "honaker_class": "T_PMO_or_CompactGal",
+        "M_F213_0_native": 12.44,
+        "M_F213_0_zpcal": 12.0
+      },
+      {
+        "source_id": 3153,
+        "lit_id_or_spt": "ONC J083.76949-05.41806",
+        "honaker_spt": "F106-drop",
+        "honaker_av": 8.6,
+        "honaker_class": "F106_Dropout_Red_PMO",
+        "M_F213_0_native": 11.5,
+        "M_F213_0_zpcal": 11.05
+      },
+      {
+        "source_id": 2125,
+        "lit_id_or_spt": "ONC J083.80012-05.40768",
+        "honaker_spt": "M9.8",
+        "honaker_av": 1.0,
+        "honaker_class": "Young_M7_M9_BD",
+        "M_F213_0_native": 12.46,
+        "M_F213_0_zpcal": 12.02
+      },
+      {
+        "source_id": 775,
+        "lit_id_or_spt": "M8",
+        "honaker_spt": "T3.9",
+        "honaker_av": 2.4,
+        "honaker_class": "T_PMO_or_CompactGal",
+        "M_F213_0_native": 11.79,
+        "M_F213_0_zpcal": 11.34
+      },
+      {
+        "source_id": 2067,
+        "lit_id_or_spt": "ONC J083.81478-05.41258",
+        "honaker_spt": "M7.4",
+        "honaker_av": 0.0,
+        "honaker_class": "Young_M7_M9_BD",
+        "M_F213_0_native": 12.23,
+        "M_F213_0_zpcal": 11.79
+      },
+      {
+        "source_id": 1301,
+        "lit_id_or_spt": ">M9",
+        "honaker_spt": "M8.9",
+        "honaker_av": 0.0,
+        "honaker_class": "Young_M7_M9_BD",
+        "M_F213_0_native": 12.2,
+        "M_F213_0_zpcal": 11.75
+      }
+    ],
+    "spotlight_1183_vs_host_262": {
+      "host_262_name": "[H97b] 20443",
+      "host_262_F213": 18.97,
+      "host_262_col_106_158": 0.754,
+      "host_262_col_158_213": 0.334,
+      "host_262_av_nicer": 2.94,
+      "comp_1183_sep_arcsec": 0.92,
+      "comp_1183_proj_au": 369,
+      "comp_1183_F213": 22.29,
+      "comp_1183_delta_F213": 3.32,
+      "comp_1183_col_106_158": 0.891,
+      "comp_1183_col_158_213": 0.314,
+      "comp_1183_spt_at_av0": "L1.3",
+      "comp_1183_spt_at_host_av": "M7.3",
+      "comp_1183_M_F213_0_native": 13.65,
+      "comp_1183_M_F213_0_zpcal": 13.2,
+      "interpretation_note": "Colors nearly identical to host #262 (+0.14 in F106-F158, -0.02 in F158-F213) yet 3.32 mag fainter: either (a) ~5-8 M_Jup L1-L2 companion if foreground/low-AV (AV~0-1), (b) edge-on disk / scattered-light M7-M8 brown dwarf at host AV~2.9, or (c) chance-aligned background M dwarf (proper motion / spectroscopy needed)."
+    }
+  },
+  "runtime_sec": 0.1
+}

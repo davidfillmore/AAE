@@ -1,0 +1,49 @@
+{
+  "substellar_stats": {
+    "q_h2o_beta_rv55": 0.13148604420170545,
+    "n_clean_4nir_pool": 331,
+    "n_warm_ref": 86,
+    "warm_ref_q0": 0.09342843173307924,
+    "warm_ref_q_mad": 0.3100436277852934,
+    "dq_h2o_threshold": 0.35,
+    "synthetic_dq_for_1mag_steam_band_at_3500_2600_2000K": [
+      -0.059,
+      -0.011,
+      0.042
+    ],
+    "n_tier_a_h2o_bd_candidates": 18,
+    "n_tier_a_pmo_sub_13mj": 12,
+    "n_tier_b_deep_f062_dropout_pmo": 142,
+    "tier_b_faintest_F213": 23.941076518074432,
+    "tier_b_median_F213": 22.02505584874281
+  },
+  "spatial_and_wide_pairs": {
+    "n_union_substellar_candidates": 153,
+    "wide_pairs_0p25_to_2p5_arcsec": [
+      {
+        "id1": 262,
+        "id2": 1183,
+        "ra1": 83.89548239822989,
+        "dec1": -5.4547172027974895,
+        "sep_arcsec": 0.9217763872405751,
+        "sep_au": 368.71055489623006,
+        "F213_1": 18.96525958238019,
+        "F213_2": 22.288647299918146,
+        "r_trap_pc": 0.7011049884524855
+      }
+    ],
+    "n_wide_pairs": 1,
+    "mc_expected_pairs_mean": 1.01,
+    "mc_expected_pairs_std": 1.0181191809737535,
+    "mc_p_value_excess": 0.6233333333333333,
+    "radial_median_r_pc_bright_stars": 0.43469347261619035,
+    "radial_median_r_pc_h2o_bds": 0.7908254922866791,
+    "radial_median_r_pc_dropout_pmos": 0.6614114094916341,
+    "ks_bd_vs_bright_stars_r": {
+      "stat": 0.6203703703703703,
+      "p_value": 4.206589725384092e-06
+    }
+  },
+  "n_gallery_plotted": 10,
+  "runtime_sec": 7.9
+}

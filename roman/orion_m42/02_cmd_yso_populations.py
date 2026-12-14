@@ -470,11 +470,17 @@ def make_phase2_figures(df: pd.DataFrame, ext_55: dict, ext_31: dict, yso_stats:
         ax2 = ax.twinx()
         ax2.plot(bp["r_mid_pc"], bp["ratio_062_213"], "k:", lw=1.6, label="F062 / F213 ratio")
         ax2.set_ylabel("Ionization Contrast (F062 / F213)", color="black", fontsize=9)
+        ax2.set_ylim(0.95, 1.92)
     ax.set_xlabel("Projected Distance SE from θ¹ Ori C (pc, PA 120°–165°)")
     ax.set_ylabel("Local Nebular Surface Brightness (MJy/sr)")
     ax.set_yscale("log")
     ax.set_title("Trapezium → Orion Bar PDR Radiation Profile")
-    ax.legend(fontsize=7.5, loc="upper right")
+    if len(bp) > 0:
+        h1, l1 = ax.get_legend_handles_labels()
+        h2, l2 = ax2.get_legend_handles_labels()
+        ax2.legend(h1 + h2, l1 + l2, fontsize=7.2, loc="lower left", framealpha=0.96).set_zorder(30)
+    else:
+        ax.legend(fontsize=7.5, loc="upper right")
     ax.grid(alpha=0.25)
 
     # Panel C: Spatial Map of IR-Excess Disks vs. Diskless Stars + Trapezium Radii

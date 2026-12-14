@@ -35,18 +35,24 @@ EDITORIAL_LABEL = "#374151"
 EDITORIAL_TICK = "#4b5563"
 
 
-def apply_tutorial_rcparams(fonttype: str = "path") -> None:
+def apply_tutorial_rcparams(fonttype: str = "none") -> None:
     """Apply unified Tutorial SVG editorial typography & styling to Matplotlib rcParams.
 
-    Note: `svg.fonttype = 'path'` guarantees 100% identical mathtext/Greek/subscript kerning
-    across macOS, Windows, Linux, Safari, Chrome, and GitHub without depending on local font
-    installations (e.g. DejaVu Sans / STIX). For giant 70-panel cutout galleries with hundreds
-    of text glyphs, `fonttype='none'` can be used selectively to keep SVG size compact.
+    Uses `svg.fonttype = 'none'` with system-standard Arial/Helvetica and custom Arial
+    mathtext (`mathtext.fallback = 'none'`) so every label, tick, title, legend, and
+    equation exports as true native, selectable, subpixel-hinted SVG `<text>` elements
+    with zero DejaVu/Computer-Modern fallback glitches across macOS, Windows, and Linux.
     """
     mpl.rcParams.update({
         "font.family": "sans-serif",
-        "font.sans-serif": ["DejaVu Sans", "Helvetica", "Arial", "sans-serif"],
-        "mathtext.fontset": "dejavusans",
+        "font.sans-serif": ["Arial", "Helvetica", "Helvetica Neue", "sans-serif"],
+        "mathtext.fontset": "custom",
+        "mathtext.rm": "Arial",
+        "mathtext.it": "Arial:italic",
+        "mathtext.bf": "Arial:bold",
+        "mathtext.sf": "Arial",
+        "mathtext.default": "it",
+        "mathtext.fallback": "none",
         "svg.fonttype": fonttype,
         "svg.image_inline": True,
         "figure.facecolor": "#ffffff",
@@ -70,13 +76,13 @@ def apply_tutorial_rcparams(fonttype: str = "path") -> None:
         "grid.alpha": 0.9,
         "legend.facecolor": "#ffffff",
         "legend.edgecolor": "#cbd5e1",
-        "legend.framealpha": 0.95,
+        "legend.framealpha": 0.96,
         "legend.fancybox": True,
     })
 
 
-def polish_figure_for_svg(fig, scatter_raster_threshold: int = 1500) -> None:
-    """Apply Tutorial-card editorial polish and selective rasterization before SVG export."""
+def polish_figure_for_svg(fig, scatter_raster_threshold: int = 20000) -> None:
+    """Apply Tutorial-card editorial polish and strict vector-first policy before SVG export."""
     fig.patch.set_facecolor("#ffffff")
     if fig._suptitle is not None:
         fig._suptitle.set_color(EDITORIAL_TITLE)
@@ -111,14 +117,16 @@ def polish_figure_for_svg(fig, scatter_raster_threshold: int = 1500) -> None:
             if tk.get_color() in ("black", "k", "#000000", (0.0, 0.0, 0.0, 1.0)):
                 tk.set_color(EDITORIAL_TICK)
 
-        # Clean up legend card border to match Tutorial SVG legend boxes
+        # Clean up legend card border and raise zorder so markers NEVER draw over legend text
         leg = ax.get_legend()
-        if leg is not None and leg.get_frame() is not None:
-            fr = leg.get_frame()
-            fr.set_facecolor("#ffffff")
-            fr.set_edgecolor("#cbd5e1")
-            fr.set_linewidth(0.9)
-            fr.set_alpha(0.95)
+        if leg is not None:
+            leg.set_zorder(30)
+            if leg.get_frame() is not None:
+                fr = leg.get_frame()
+                fr.set_facecolor("#ffffff")
+                fr.set_edgecolor("#cbd5e1")
+                fr.set_linewidth(0.95)
+                fr.set_alpha(0.96)
 
         # Normalize visible gridlines to Tutorial #e5e7eb palette
         for gl in ax.get_xgridlines() + ax.get_ygridlines():
@@ -127,17 +135,22 @@ def polish_figure_for_svg(fig, scatter_raster_threshold: int = 1500) -> None:
                 if gl.get_alpha() is None or gl.get_alpha() < 0.6:
                     gl.set_alpha(0.85)
 
-        # Selective rasterization: rasterize ONLY 2D pixel images, QuadMeshes, and very dense scatter clouds
+        # Strict vector-first policy: ONLY rasterize genuine 2D telescope AxesImages and
+        # ultra-massive scatter clouds (>20,000 points); keep colorbars, contours, hexbins,
+        # and all normal scatter plots 100% pure vector!
         for im in ax.images:
             if isinstance(im, AxesImage):
                 im.set_rasterized(True)
         for col in ax.collections:
             if isinstance(col, QuadMesh):
-                col.set_rasterized(True)
+                col.set_rasterized(False)
+                col.set_edgecolor("face")
             elif isinstance(col, PathCollection):
                 offsets = col.get_offsets()
                 if offsets is not None and len(offsets) >= scatter_raster_threshold:
                     col.set_rasterized(True)
+                else:
+                    col.set_rasterized(False)
 
 
 _PNG_B64_RE = re.compile(r'xlink:href="data:image/png;base64,([^"]+)"|href="data:image/png;base64,([^"]+)"')
@@ -232,38 +245,57 @@ def _wrap_rounded_card(
     return wrapped
 
 
+def _normalize_svg_font_stacks(svg_text: str) -> str:
+    """Ensure every native SVG text font-family falls back cleanly across macOS, Windows & Linux."""
+    svg_text = svg_text.replace(
+        "font-family: 'Arial';",
+        "font-family: 'Arial', 'Helvetica Neue', 'Helvetica', sans-serif;",
+    )
+    svg_text = svg_text.replace(
+        "font-family: 'Arial'",
+        "font-family: 'Arial', 'Helvetica Neue', 'Helvetica', sans-serif",
+    )
+    # Guard against any accidental non-web font fallback leaking into CSS font declarations
+    css_fonts = " ".join(re.findall(r"font(?:-family)?:[^;\"<>]+", svg_text))
+    for bad_font in ("DejaVu", "cmsy10", "cmr10", "cmmi10", "STIX"):
+        if bad_font in css_fonts:
+            raise ValueError(f"Non-web font {bad_font!r} leaked into SVG CSS font declarations")
+    return svg_text
+
+
 def save_editorial_svg(
     fig,
     out_svg: Path | str,
     *,
-    dpi: int = 160,
+    dpi: int = 190,
     max_mb: float = 4.2,
     is_cutout_gallery: bool = False,
     fonttype: str | None = None,
-    scatter_raster_threshold: int = 1500,
+    scatter_raster_threshold: int = 20000,
 ) -> Path:
-    """Save a Matplotlib figure as a Tutorial-matched, XML-validated, GitHub-safe vector SVG.
+    """Save a Matplotlib figure as a Tutorial-matched, XML-validated, native-text vector SVG.
 
     Automatically steps raster DPI down gently ONLY if an embedded-cutout SVG exceeds `max_mb`,
-    ensuring every figure remains crisp and safely under GitHub Camo's proxy ceiling.
+    ensuring every figure remains crisp and safely under CDN/proxy ceilings.
     """
     out_path = Path(out_svg)
     out_path.parent.mkdir(parents=True, exist_ok=True)
 
-    # Use 'path' (with Matplotlib's deduplicated <defs> glyph table) so every browser/OS renders
-    # identical kerning, Greek symbols, and subscripts without depending on locally installed fonts.
-    chosen_ft = fonttype if fonttype is not None else "path"
-    prev_ft = mpl.rcParams.get("svg.fonttype", "path")
+    # Default to true native selectable SVG `<text>` (`svg.fonttype = 'none'`)
+    chosen_ft = fonttype if fonttype is not None else "none"
+    prev_ft = mpl.rcParams.get("svg.fonttype", "none")
     mpl.rcParams["svg.fonttype"] = chosen_ft
 
     polish_figure_for_svg(fig, scatter_raster_threshold=scatter_raster_threshold)
 
-    dpi_try = [dpi] if not is_cutout_gallery else [min(dpi, 135), 115, 98, 84]
+    dpi_try = [dpi] if not is_cutout_gallery else [min(dpi, 145), 125, 108, 92]
     if not is_cutout_gallery:
-        dpi_try.extend([130, 105])
+        dpi_try.extend([150, 120])
 
     final_bytes = b""
     used_dpi = dpi_try[0]
+    n_txt = 0
+    n_img = 0
     try:
         for cur_dpi in dpi_try:
             used_dpi = cur_dpi
@@ -272,8 +304,12 @@ def save_editorial_svg(
             svg_txt = buf.getvalue()
             svg_txt = _recompress_embedded_pngs(svg_txt)
             svg_txt = _wrap_rounded_card(svg_txt, pad=10.0, radius=8.0)
+            if chosen_ft == "none":
+                svg_txt = _normalize_svg_font_stacks(svg_txt)
             # Validate XML cleanly
             ET.fromstring(svg_txt)
+            n_txt = svg_txt.count("<text")
+            n_img = svg_txt.count("<image")
             raw_b = svg_txt.encode("utf-8")
             final_bytes = raw_b
             if len(raw_b) <= max_mb * 1024 * 1024:
@@ -283,5 +319,5 @@ def save_editorial_svg(
 
     out_path.write_bytes(final_bytes)
     size_kb = len(final_bytes) / 1024.0
-    print(f"  [SVG] {out_path.name:54s} | {size_kb:7.1f} KB | dpi={used_dpi} | font={chosen_ft}")
+    print(f"  [SVG] {out_path.name:54s} | {size_kb:7.1f} KB | txt={n_txt:3d} | img={n_img:2d} | dpi={used_dpi}")
     return out_path

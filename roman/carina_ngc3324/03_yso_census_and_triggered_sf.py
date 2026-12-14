@@ -581,7 +581,7 @@ def main() -> None:
     ax.scatter(sw["l3c_F158"] - sw["l3c_F213"], sw["l3c_F129"] - sw["l3c_F158"],
                s=36, facecolors="none", edgecolors="gold", lw=1.2, label=f"SIMBAD / AllWISE YSOs (N={len(sw)})", zorder=7)
     xg = np.linspace(0.35, 3.15, 50)
-    ax.plot(xg, qj_med + slope_jhk * (xg - 0.28), "--", color="crimson", lw=1.5, label="L3 Excess Cut ($\\Delta(F158\\text{-}F213)\\geq 0.28$)")
+    ax.plot(xg, qj_med + slope_jhk * (xg - 0.28), "--", color="crimson", lw=1.5, label=r"L3 Excess Cut ($\Delta(F158 - F213) \geq 0.28$)")
     ax.annotate("", xy=(1.85 + 0.72, 0.25 + 0.72 * slope_jhk), xytext=(1.85, 0.25),
                 arrowprops=dict(arrowstyle="->", color="black", lw=2.0))
     ax.text(2.22, 0.42, r"$A_V = 10$ mag", fontsize=8.4, fontweight="bold", ha="left")
@@ -611,7 +611,7 @@ def main() -> None:
     ax.scatter(t2_df["l3c_F184"] - t2_df["l3c_F213"], t2_df["l3c_F158"] - t2_df["l3c_F184"],
                s=28, c="#ff7f0e", marker="^", alpha=0.92, edgecolor="black", lw=0.35, label=f"Tier-2 L3 Deep Embedded (N={len(t2_df)})", zorder=6)
     xg2 = np.linspace(0.45, 2.05, 50)
-    ax.plot(xg2, qh_med + slope_h18k * (xg2 - 0.28), "--", color="darkorange", lw=1.5, label="Tier-2 Excess Cut ($\\Delta(F184\\text{-}F213)\\geq 0.28$)")
+    ax.plot(xg2, qh_med + slope_h18k * (xg2 - 0.28), "--", color="darkorange", lw=1.5, label=r"Tier-2 Excess Cut ($\Delta(F184 - F213) \geq 0.28$)")
     ax.set_xlim(-0.35, 2.05)
     ax.set_ylim(-0.30, 2.25)
     ax.set_xlabel(r"$F184 - F213$ (L3 Local-Annulus AB mag)")
@@ -625,7 +625,7 @@ def main() -> None:
     waves8 = np.array([FILTER_WAVE_UM[f] for f in FILTERS])
     sed_groups = [
         ("Gum 31 Cavity Stars ($A_V<4.5$)", df[df["is_clean_star"] & (~is_yso) & (df["av_nicer_local"] < 4.5) & (df["n_bands_det"] == 8)], "#1f77b4", "o-", False),
-        ("Reddened Wall Stars ($A_V=9\\text{–}13$)", df[df["is_clean_star"] & (~is_yso) & df["av_star"].between(9.0, 13.0) & (df["snr_F158"] >= 15)], "#7f7f7f", "s--", False),
+        ("Reddened Wall Stars ($A_V = 9$–$13$)", df[df["is_clean_star"] & (~is_yso) & df["av_star"].between(9.0, 13.0) & (df["snr_F158"] >= 15)], "#7f7f7f", "s--", False),
         ("L3-Verified Class II Disk YSOs", df[is_class2], "#2ca02c", "^-", True),
         ("L3-Verified Class I / Embedded", df[is_class1], "#d62728", "D-", True),
     ]
@@ -663,10 +663,22 @@ def main() -> None:
     # --- Figure 5: Artifact-Free Triggered Star Formation & Evolutionary Age-Stratification Across Cosmic Cliffs! ---
     fig, axes = plt.subplots(1, 3, figsize=(18.6, 5.9), constrained_layout=True)
 
-    # Panel A: 2D Spatial Architecture (NICER A_V + Ionization Front + Gaia + L3-Verified Class II & Class I!)
+    # Panel A: 2D Spatial Architecture (pure vector contourf NICER A_V + Ionization Front + Gaia + L3-Verified YSOs!)
     ax = axes[0]
-    im = ax.imshow(AV2, origin="lower", extent=[ra_grid[0], ra_grid[-1], dec_grid[0], dec_grid[-1]],
-                   cmap="magma", vmin=2.0, vmax=20.0, aspect="auto", alpha=0.92)
+    levels_av5 = np.linspace(2.0, 20.0, 37)
+    cf = ax.contourf(
+        ra_grid,
+        dec_grid,
+        np.clip(AV2, 2.0, 20.0),
+        levels=levels_av5,
+        cmap="magma",
+        extend="both",
+        alpha=0.94,
+    )
+    cf.set_edgecolor("face")
+    cf.set_linewidth(0.25)
+    ax.set_xlim(ra_grid[0], ra_grid[-1])
+    ax.set_ylim(dec_grid[0], dec_grid[-1])
     ax.plot(front_ra, front_dec, "-", color="cyan", lw=2.0, label="Ionization Front ($A_V = 6.5$)", zorder=5)
     ax.scatter(gaia_mem["ra"], gaia_mem["dec"], s=8, c="#66e0ff", alpha=0.45, edgecolor="none",
                label=f"Gaia NGC 3324 Members (N={len(gaia_mem)})", zorder=6)
@@ -678,12 +690,12 @@ def main() -> None:
                label=f"L3 Class I / Embedded (N={len(c1_df):,})", zorder=8)
     ra_hd, dec_hd = LANDMARKS["HD 92206 A/B (NGC 3324 Core)"]
     ax.scatter([ra_hd], [dec_hd], s=140, marker="*", c="yellow", edgecolor="black", lw=0.8, zorder=10, label="HD 92206 O-Stars")
-    cb = fig.colorbar(im, ax=ax, pad=0.02, shrink=0.88)
+    cb = fig.colorbar(cf, ax=ax, pad=0.02, shrink=0.88, ticks=[2, 4, 6, 8, 10, 12, 14, 16, 18, 20])
     cb.set_label(r"NICER $A_V$ (mag)")
     ax.set_xlabel("RA (J2000 deg, East left)")
     ax.set_ylabel("Dec (J2000 deg)")
     ax.set_title("Spatial Distribution of L3-Verified YSOs\n(Class I Protostars Trace the Compressed Rim!)")
-    ax.legend(fontsize=6.9, loc="lower left", framealpha=0.88)
+    ax.legend(fontsize=7.2, loc="lower left", framealpha=0.96).set_zorder(30)
 
     # Panel B: Cross-Front Triggered Star Formation Profile (d_front_pc from -2.5 to +2.5 pc!)
     ax = axes[1]
@@ -739,7 +751,16 @@ def main() -> None:
     ax.set_ylim(0, 1.02)
     ax.set_xlabel(r"Signed Distance from Ionization Front $d_{\rm front}$ (pc)")
     ax.set_ylabel("Cumulative Fraction of Population")
-    ax.set_title(f"Sequential Triggered Star Formation (L3-Verified)!\n(Class I vs. Gaia $p = {mw_c1_gaia.pvalue:.1e}$; Class II vs. Gaia $p = {mw_c2_gaia.pvalue:.1e}$)")
+    def _fmt_sci(val: float) -> str:
+        s = f"{val:.1e}"
+        m_s, e_s = s.split("e")
+        return f"{m_s}\\times 10^{{{int(e_s)}}}"
+
+    ax.set_title(
+        f"Sequential Triggered Star Formation (L3-Verified)!\n"
+        f"(Class I vs. Gaia $p = {_fmt_sci(mw_c1_gaia.pvalue)}$; "
+        f"Class II vs. Gaia $p = {_fmt_sci(mw_c2_gaia.pvalue)}$)"
+    )
     ax.legend(fontsize=7.0, loc="lower right", framealpha=0.93)
     ax.grid(alpha=0.25)
 

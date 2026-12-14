@@ -17,6 +17,7 @@
 """
 import gc
 import json
+import os
 import time
 import warnings
 from pathlib import Path
@@ -250,7 +251,7 @@ def main() -> None:
         "fig13b_f106drop_red_pmo_vet_11_20.png",
         "fig13c_f106drop_red_pmo_vet_21_30.png",
     ))
-    if cache_path.exists() and gal_ready and len(F106DROP_VISUAL_VERDICTS) == 30:
+    if cache_path.exists() and gal_ready and len(F106DROP_VISUAL_VERDICTS) == 30 and os.environ.get("AAE_FORCE_RENDER") != "1":
         cat = pd.read_parquet(cache_path)
         print(f"[Phase 8] Loaded cached morphology for {len(cat)} new candidates & existing fig13a/b/c galleries.")
         build_master_catalog_107(cat, v7, dzp_f213, t0)

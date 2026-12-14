@@ -622,7 +622,7 @@ def make_phase6_figure(vdf: pd.DataFrame, vstats: dict, tb: pd.DataFrame, df_all
     # Shaded reddening swath from A_V = 0 to A_V = 10 swept along M7->L6!
     poly_x = np.concatenate([yx, (yx + 10.0 * k2)[::-1]])
     poly_y = np.concatenate([yy, (yy + 10.0 * k1)[::-1]])
-    ax.fill(poly_x, poly_y, color="#ffcccc", alpha=0.32, zorder=1, label=r"Reddened Young M7–L6 ($A_V=0\to10$)")
+    ax.fill(poly_x, poly_y, color="#ffcccc", alpha=0.32, zorder=1, label=r"Reddened Young M7–L6 ($A_V = 0 \rightarrow 10$)")
     ax.plot(yx + 10.0 * k2, yy + 10.0 * k1, color="#d62728", ls=":", lw=1.0, alpha=0.6, zorder=2)
 
     ax.plot(eval_honaker26_color("F158-F213", s_f, "field"), eval_honaker26_color("F106-F158", s_f, "field"),

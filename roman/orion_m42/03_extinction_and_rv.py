@@ -354,16 +354,20 @@ def make_phase3_figures(df: pd.DataFrame, rv_res: dict, nicer_meta: dict, maps: 
     # --- Figure 6: 2D NICER A_V Extinction Map + Orion Bar PDR Transition ---
     fig, axes = plt.subplots(1, 3, figsize=(17.0, 5.5), constrained_layout=True)
 
-    # Panel A: 2D NICER A_V map with ionized-gas F062 contours!
+    # Panel A: 2D NICER A_V map (pure vector contourf!) with ionized-gas F062 contours
     ax = axes[0]
-    ext_box = [maps["ra_grid"][0], maps["ra_grid"][-1], maps["dec_grid"][0], maps["dec_grid"][-1]]
-    im = ax.imshow(
-        np.clip(maps["av_2d"], 0, 20), origin="lower", extent=ext_box,
-        cmap="magma_r", aspect="auto", vmin=0, vmax=16,
-    )
-    fig.colorbar(im, ax=ax, label=r"NICER Extinction $A_V$ (mag, $R_V=5.5$)")
-    # Overlay ionized gas F062 contours (cyan) to highlight the H II cavity & Orion Bar!
     RA, DEC = np.meshgrid(maps["ra_grid"], maps["dec_grid"])
+    levels_orion_av = np.linspace(0.0, 16.0, 33)
+    cf = ax.contourf(
+        RA, DEC, np.clip(maps["av_2d"], 0.0, 16.0),
+        levels=levels_orion_av, cmap="magma_r", extend="both",
+    )
+    cf.set_edgecolor("face")
+    cf.set_linewidth(0.25)
+    ax.set_xlim(maps["ra_grid"][0], maps["ra_grid"][-1])
+    ax.set_ylim(maps["dec_grid"][0], maps["dec_grid"][-1])
+    fig.colorbar(cf, ax=ax, label=r"NICER Extinction $A_V$ (mag, $R_V=5.5$)", ticks=[0, 2, 4, 6, 8, 10, 12, 14, 16])
+    # Overlay ionized gas F062 contours (cyan) to highlight the H II cavity & Orion Bar!
     cs = ax.contour(RA, DEC, np.log10(np.maximum(maps["bkg062_2d"], 1.0)), levels=[1.0, 1.35, 1.7, 2.0],
                     colors="cyan", linewidths=0.9, alpha=0.85)
     for name, (lra, ldec) in LANDMARKS.items():

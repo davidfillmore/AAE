@@ -648,7 +648,7 @@ def main() -> None:
     # Fit line through Rim -> Deep Wall (AV 5.2 - 13.0)
     xfit = np.linspace(wx.min() - 0.05, wx.max() + 0.10, 50)
     ax.plot(xfit, int_wall_68 + sl_wall_68 * xfit, "-", color="#d62728", lw=2.3, zorder=6,
-            label=f"Cosmic Cliffs Wall ($A_V=5.2\\text{{–}}13$): slope = {sl_wall_68:.2f}")
+            label=f"Cosmic Cliffs Wall ($A_V = 5.2$–$13$): slope = {sl_wall_68:.2f}")
 
     # G23 model slopes anchored at the Rim (AV 5.2-6.5)
     x0_anc, y0_anc = iv_rows[2]["c129_213"], iv_rows[2]["c062_087"]
@@ -671,17 +671,21 @@ def main() -> None:
     ax.legend(fontsize=7.3, loc="upper left", framealpha=0.93)
     ax.grid(alpha=0.25)
 
-    # Panel C: Adaptive High-Resolution Multi-Band NICER 2D Extinction Map!
+    # Panel C: Adaptive High-Resolution Multi-Band NICER 2D Extinction Map (pure vector contourf!)
     ax = axes[2]
-    im = ax.imshow(
-        map_info["AV2"],
-        origin="lower",
-        extent=map_info["extent"],
+    levels_av = np.linspace(1.0, 20.0, 39)
+    cf = ax.contourf(
+        map_info["ra_grid"],
+        map_info["dec_grid"],
+        np.clip(map_info["AV2"], 1.0, 20.0),
+        levels=levels_av,
         cmap="inferno",
-        vmin=1.0,
-        vmax=20.0,
-        aspect="auto",
+        extend="both",
     )
+    cf.set_edgecolor("face")
+    cf.set_linewidth(0.25)
+    ax.set_xlim(map_info["extent"][0], map_info["extent"][1])
+    ax.set_ylim(map_info["extent"][2], map_info["extent"][3])
     cs = ax.contour(
         map_info["ra_grid"],
         map_info["dec_grid"],
@@ -700,11 +704,11 @@ def main() -> None:
         ax.scatter([ra], [dec], s=60, marker="+", color="cyan", lw=1.6, zorder=8)
         ax.text(ra - 0.005, dec + 0.005, name, color="white", fontsize=7.4, fontweight="bold",
                 bbox=dict(boxstyle="round,pad=0.14", fc="black", ec="none", alpha=0.58), zorder=9)
-    cb = fig.colorbar(im, ax=ax, pad=0.02, shrink=0.92)
+    cb = fig.colorbar(cf, ax=ax, pad=0.02, shrink=0.92, ticks=[2, 4, 6, 8, 10, 12, 14, 16, 18, 20])
     cb.set_label(r"NICER Dust Extinction $A_V$ (mag)")
     ax.set_xlabel("RA (J2000 deg, East left)")
     ax.set_ylabel("Dec (J2000 deg)")
-    ax.set_title(f"Adaptive Multi-Band NICER Extinction Map\n(Med FWHM={map_info['med_fwhm_as']:.0f}\", Peak $A_V={map_info['av_max_peak']:.1f}$, $M_{{\\rm gas}}\\approx{map_info['total_gas_mass_msun']/1000:.1f}\\times10^3\\,M_\\odot$)")
+    ax.set_title(f"Adaptive Multi-Band NICER Extinction Map\n(Med FWHM={map_info['med_fwhm_as']:.0f}\", Peak $A_V={map_info['av_max_peak']:.1f}$, $M_{{\\rm gas}}\\approx{map_info['total_gas_mass_msun']/1000:.1f}\\times10^3\\,M_{{\\rm sun}}$)")
 
     fig.savefig(FIG_DIR / "fig03_carina_8band_extinction_law_and_nicer.png")
     plt.close(fig)

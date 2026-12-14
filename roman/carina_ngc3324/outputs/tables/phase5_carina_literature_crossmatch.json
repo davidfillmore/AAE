@@ -1,0 +1,101 @@
+{
+  "dec2026_arxiv_check_date": "2026-12-13",
+  "dec2026_arxiv_roman_carina_papers": [
+    {
+      "arxiv_id": "2612.13605v1",
+      "date": "2026-12-08",
+      "authors": "Meier, Rizzo & Morgan",
+      "scope": "Cloud visualization (Pixel Clarity); no photometry/extinction/YSO science catalog"
+    }
+  ],
+  "spicy_kuhn2021": {
+    "n_in_8arcmin": 64,
+    "n_in_roman_core": 43,
+    "roman_239_yso_matches_2as": 3,
+    "top20_matches_2as": 0,
+    "d_front_by_class": {
+      "ClassI": {
+        "n": 5,
+        "med_d_front_pc": 0.127,
+        "iqr": [
+          -0.007,
+          0.198
+        ]
+      },
+      "ClassII": {
+        "n": 26,
+        "med_d_front_pc": -1.492,
+        "iqr": [
+          -2.084,
+          -0.634
+        ]
+      },
+      "FS": {
+        "n": 11,
+        "med_d_front_pc": -0.191,
+        "iqr": [
+          -0.93,
+          -0.097
+        ]
+      },
+      "uncertain": {
+        "n": 1,
+        "med_d_front_pc": -0.024,
+        "iqr": [
+          -0.024,
+          -0.024
+        ]
+      }
+    }
+  },
+  "reiter2022_jwst_cosmic_cliffs": {
+    "n_parsed_entries": 62,
+    "n_mho_in_roman_core": 24,
+    "mho_med_d_front_pc": 0.075,
+    "mho_iqr": [
+      -0.087,
+      0.214
+    ],
+    "roman_239_matches_3as": 5,
+    "top20_matches_3as": 0,
+    "notable_orphan_mho_neighbors": [
+      {
+        "mho": "MHO 1654",
+        "roman_id": 61667,
+        "sep_as": 1.89,
+        "F213": 23.12,
+        "ex_jhk": 0.49
+      },
+      {
+        "mho": "MHO 1650",
+        "roman_id": 9267,
+        "sep_as": 2.87,
+        "F213": 20.09,
+        "ex_jhk": 0.87
+      },
+      {
+        "mho": "MHO 1631",
+        "roman_id": 54563,
+        "sep_as": 4.08,
+        "F213": 22.93,
+        "ex_jhk": 0.44
+      },
+      {
+        "mho": "MHO 1648",
+        "roman_id": 18158,
+        "sep_as": 7.55,
+        "F213": 20.56,
+        "ex_jhk": 0.31
+      },
+      {
+        "mho": "MHO 1648",
+        "roman_id": 23030,
+        "sep_as": 8.61,
+        "F213": 20.93,
+        "ex_jhk": 0.56
+      }
+    ]
+  },
+  "gallery_c_count": 10,
+  "runtime_sec": 2.4
+}

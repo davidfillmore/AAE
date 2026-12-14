@@ -47,6 +47,10 @@ mamba activate roman
 
 Large raw FITS/ASDF science mosaics are **never committed to Git**; each study's `README.md` documents how to retrieve the official public datasets directly from NASA/STScI MAST and AWS Open Data.
 
+## License
+
+Original AAE materials are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE). Third-party data and materials remain subject to their source terms.
+
 ## Acknowledgments & Scientific Caveat
 
 This repository is an independent amateur/citizen-science astrophysics project. All Roman Space Telescope datasets are public commissioning data from NASA/STScI MAST (`PID 1083`, PI: C. Hedges) hosted on AWS Open Data (`s3://stpubdata/roman/public/`), cross-matched with public ESA **Gaia DR3**, **JWST** (Luhman 2024; Luhman et al. 2024), **VLT/HAWK-I**, **VISTA VISION**, **HST**, **Spitzer**, **Chandra COUP**, **CDS VizieR**, and **SIMBAD** archives. Photometric substellar candidates — even when visually verified as unresolved point sources — can include compact high-redshift background galaxies until confirmed via near-IR spectroscopy (`1.4 µm H₂O` steam band) or multi-epoch proper motion.

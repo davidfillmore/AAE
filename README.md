@@ -1,5 +1,7 @@
 # AAE — Amateur Astronomy Explorations
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25174034.svg)](https://doi.org/10.5281/zenodo.25174034)
+
 Open-source citizen-science astrophysics analyses, reproducible pipelines, catalogs, and visual atlases built from public space-telescope and all-sky archival datasets.
 
 > **Full Illustrated Atlas & Deep-Dive Notes:** Browse the **[AAE Wiki](https://github.com/davidfillmore/AAE/wiki)** for full-resolution cutout galleries, commissioning diagnostics, literature benchmarks, and searchable discovery tables.

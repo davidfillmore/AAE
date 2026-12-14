@@ -1,4 +1,4 @@
-# AAE — Amateur Astronomy Explorer
+# AAE — Astronomy and Astrophysics Explorer
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25174034.svg)](https://doi.org/10.5281/zenodo.25174034)
 

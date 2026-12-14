@@ -15,7 +15,7 @@ Four real `RomanCAL 1.2.0` commissioning properties were identified and correcte
 3. **Azimuthal Diffraction-Spike Veto (`01b_spike_and_artifact_veto.py`):** A 6-pair opposite-wedge azimuthal metric achieved a **`150×` separation** between real Gaia ONC stars (`median = 0.003`, 95th percentile `0.008`) and Trapezium O-star spider spikes (`median = 0.452` inside `r < 0.06 pc`), surgically removing `2,930` spike/filament false positives.
 4. **Photometric Depth & `outlier_detection` Core Holes:** 3σ point-source depth rises from **`20.6–21.1 AB`** inside the blazing Trapezium core (`52 MJy/sr`) to **`24.7–25.7 AB`** in the quiet western outskirts (`083m06x41y56`). Stars with `RomanCAL` cosmic-ray-clipped central pixels (`173` in `F158`, `201` in `F213`) were flagged and excluded from color analyses.
 
-- Figures: [fig01_footprint_and_astrometry_qa.png](outputs/figures/fig01_footprint_and_astrometry_qa.svg), [fig02_photometric_depth_and_qa.png](outputs/figures/fig02_photometric_depth_and_qa.svg)
+- Figures: [fig01_footprint_and_astrometry_qa.svg](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/orion_m42/outputs/figures/fig01_footprint_and_astrometry_qa.svg), [fig02_photometric_depth_and_qa.svg](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/orion_m42/outputs/figures/fig02_photometric_depth_and_qa.svg)
 - Summary table: [phase1_qa_summary.json](outputs/tables/phase1_qa_summary.json)
 
 ---
@@ -30,7 +30,7 @@ Four real `RomanCAL 1.2.0` commissioning properties were identified and correcte
 - **Orion Bar PDR Ionization Cliff:** Along PA `120°–165°` SE of $\theta^1$ Ori C, nebular `F062` (`Hα`), `F106`, and `F213` peak sharply at `r = 0.20–0.24 pc` before plunging an order of magnitude into the shielded molecular wall.
 - **Vetted Proplyds:** **`14`** compact ionized/disk candidates within `0.38 pc`, including visually confirmed cometary teardrops (**`#1399`** at `0.05 pc` and **`#230`** at `0.23 pc`) whose ionization tails point directly away from $\theta^1$ Ori C!
 
-- Figures: [fig03_cmds_and_nir_ccd.png](outputs/figures/fig03_cmds_and_nir_ccd.svg), [fig04_trapezium_feedback.png](outputs/figures/fig04_trapezium_feedback.svg), [fig05_proplyd_cutout_gallery.png](outputs/figures/fig05_proplyd_cutout_gallery.svg)
+- Figures: [fig03_cmds_and_nir_ccd.svg](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/orion_m42/outputs/figures/fig03_cmds_and_nir_ccd.svg), [fig04_trapezium_feedback.svg](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/orion_m42/outputs/figures/fig04_trapezium_feedback.svg), [fig05_proplyd_cutout_gallery.svg](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/orion_m42/outputs/figures/fig05_proplyd_cutout_gallery.svg)
 - Tables: [phase2_yso_feedback_summary.json](outputs/tables/phase2_yso_feedback_summary.json), [phase2_yso_ir_excess_candidates.csv](outputs/tables/phase2_yso_ir_excess_candidates.csv), [phase2_proplyd_candidates_top50.csv](outputs/tables/phase2_proplyd_candidates_top50.csv)
 
 ---
@@ -43,7 +43,7 @@ Four real `RomanCAL 1.2.0` commissioning properties were identified and correcte
   - Dark Bay / Main Chasm (`083m06x39y57`): **`median A_V = 12.6 mag`**, **`P90 = 22.4 mag`**, **`map peak = 23.3 mag`**.
   - Western Outskirts (`083m06x41y56`): `median A_V = 4.7 mag` (`P90 = 11.4 mag`).
 
-- Figure: [fig06_nicer_extinction_and_rv.png](outputs/figures/fig06_nicer_extinction_and_rv.svg)
+- Figure: [fig06_nicer_extinction_and_rv.svg](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/orion_m42/outputs/figures/fig06_nicer_extinction_and_rv.svg)
 - Summary: [phase3_extinction_rv_summary.json](outputs/tables/phase3_extinction_rv_summary.json)
 
 ---
@@ -54,7 +54,7 @@ Four real `RomanCAL 1.2.0` commissioning properties were identified and correcte
 - **Wide-Pair (`100–1000 AU`) Test:** Directly imaged a crisp **`0.92″` (`369 AU`) wide pair** (`#262` at `F213 = 18.97` + faint optical-dropout companion `#1183` at `F213 = 22.29`, `~5 M_Jup` regime; visible in `fig08` Row 5). However, 300 local-jitter Monte Carlo trials predict **`1.01 ± 1.02` pairs** by chance alignment ($p = 0.62$), so we do not claim a statistical JuMBO excess over chance projection in this footprint.
 - **Radial Glare Selection & `F146` $Q_{\rm H_2O}$ Commissioning Caveat:** Faint substellar candidates lie preferentially outside the blazing Trapezium glare (`median r = 0.66 pc` vs. `0.43 pc` for bright stars, KS $p = 4.2 \times 10^{-6}$), driven by the 4-mag radial sensitivity gradient shown in `fig02`. Furthermore, visual vetting of Tier A (`Q_H2O`) cutouts reveals that commissioning `F146` L3 dither-smearing along the southern overlap strip (`~0.31 mag` scatter) exceeds the subtle `~0.04–0.15 mag` steam absorption dip across the ultra-wide `F146` (`0.93–2.00 µm`) passband; definitive 1.4 µm $\text{H}_2\text{O}$ confirmation is best performed via single-exposure L2 `F146` PSF fitting or Roman `G150` grism spectroscopy on our 142 vetted Tier B targets.
 
-- Figures: [fig07_substellar_hunt_and_pairs.png](outputs/figures/fig07_substellar_hunt_and_pairs.svg), [fig08_substellar_cutout_gallery.png](outputs/figures/fig08_substellar_cutout_gallery.svg)
+- Figures: [fig07_substellar_hunt_and_pairs.svg](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/orion_m42/outputs/figures/fig07_substellar_hunt_and_pairs.svg), [fig08_substellar_cutout_gallery.svg](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/orion_m42/outputs/figures/fig08_substellar_cutout_gallery.svg)
 - Tables: [phase4_substellar_summary.json](outputs/tables/phase4_substellar_summary.json), [phase4_tier_a_h2o_brown_dwarfs.csv](outputs/tables/phase4_tier_a_h2o_brown_dwarfs.csv), [phase4_tier_b_dropout_pmos.csv](outputs/tables/phase4_tier_b_dropout_pmos.csv)
 
 ---
@@ -89,7 +89,7 @@ Our Phase 2 automated proplyd gallery directly recovered iconic Hubble/O'Dell & 
 - **`#230`** (`r = 0.23 pc`, Row 7 sweeping bow-shock teardrop in `fig05`) = **`[OW94] 112-152`**
 - **`#778`** = **`Ricci 177-541`** (`MLLA 43`), **`#480`** = **`Ricci 255-512`** (`MLLA 87`), **`#448`** = **`Ricci 046-245`**, **`#603`** = **`[L2024] ONC J083.77943-05.38514`** (JWST low-mass YSO/proplyd), **`#752`** = **`COUP 562`**, **`#433`** = **`[FRM2016] 239`** (VLA radio proplyd/star), and **`#376`** (`r = 0.31 pc`, `F213 = 18.0`) has **no prior SIMBAD or Ricci+08 match** (new compact ionized disk candidate).
 
-- Figures: [fig09_literature_crossmatch_validation.png](outputs/figures/fig09_literature_crossmatch_validation.svg), [fig10_new_roman_pmo_and_jwst_cutouts.png](outputs/figures/fig10_new_roman_pmo_and_jwst_cutouts.svg)
+- Figures: [fig09_literature_crossmatch_validation.svg](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/orion_m42/outputs/figures/fig09_literature_crossmatch_validation.svg), [fig10_new_roman_pmo_and_jwst_cutouts.svg](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/orion_m42/outputs/figures/fig10_new_roman_pmo_and_jwst_cutouts.svg)
 - Tables: [phase5_crossmatch_summary.json](outputs/tables/phase5_crossmatch_summary.json), [phase5_substellar_142_crossmatch.csv](outputs/tables/phase5_substellar_142_crossmatch.csv), [phase5_new_roman_only_pmo_candidates.csv](outputs/tables/phase5_new_roman_only_pmo_candidates.csv), [phase5_proplyds_crossmatch.csv](outputs/tables/phase5_proplyds_crossmatch.csv)
 
 ---
@@ -124,7 +124,7 @@ Jointly fitting `(SptN, A_V)` against Honaker+2026 Young (`M6.5–L6.5`) and Fie
 - **Refined Analysis of Wide Companion `#1183` (`0.92″ = 369 AU` N of `#262 = [H97b] 20443`):** Comparing `#1183` (`F213 = 22.29`, `F106 − F158 = 0.891`, `F158 − F213 = 0.314`) directly against its host `#262` (`F213 = 18.97`, `0.754`, `0.334`, `A_V,NICER = 2.94`) reveals nearly identical NIR colors despite being `3.32 mag` fainter (`M_F213,0 = 13.65` native / `13.20` ZP-anchored). This yields **`L1.3`** if unreddened ($A_V \approx 0$) vs. **`M7.3`** at host extinction ($A_V \approx 2.94$), cleanly framing three testable hypotheses: (a) `~5–8 M_Jup` `L1–L2` wide companion if low-$A_V$, (b) edge-on disk / scattered-light `M7–M8` brown dwarf at host extinction, or (c) chance-aligned background M dwarf requiring second-epoch proper motion or spectroscopy.
 
 - Literature review: [LITERATURE.md](LITERATURE.md)
-- Figure: [fig11_honaker26_spectral_typing.png](outputs/figures/fig11_honaker26_spectral_typing.svg)
+- Figure: [fig11_honaker26_spectral_typing.svg](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/orion_m42/outputs/figures/fig11_honaker26_spectral_typing.svg)
 - Tables: [phase6_honaker26_summary.json](outputs/tables/phase6_honaker26_summary.json), [phase6_honaker26_inflight_validation.csv](outputs/tables/phase6_honaker26_inflight_validation.csv), [phase6_substellar_142_honaker26_typed.csv](outputs/tables/phase6_substellar_142_honaker26_typed.csv), [phase6_top_young_L_pmo_candidates.csv](outputs/tables/phase6_top_young_L_pmo_candidates.csv)
 
 ---
@@ -140,7 +140,7 @@ All **30** brand-new Roman-only `Young_L0_L6_PMO` candidates (`F213 = 20.93–23
   - **`#2961`** (`F213 = 23.18`): sits directly on the tip of a linear filament/jet/spike visible in `F146/F158/F213` and `Wide F213` despite passing automated metrics.
 - **Note on Unresolved High-z Galaxies:** While zero candidates show resolved galaxy halos or spikes, ultra-compact `z ~ 1–3` galaxies can appear PSF-like at `0.22″` FWHM; spectroscopic confirmation (`G150` grism / JWST NIRSpec `1.4 µm H₂O` steam band) or second-epoch proper motion remains required for definitive ONC membership.
 
-- Galleries: [fig12a_young_L_pmo_vet_01_10.png](outputs/figures/fig12a_young_L_pmo_vet_01_10.svg), [fig12b_young_L_pmo_vet_11_20.png](outputs/figures/fig12b_young_L_pmo_vet_11_20.svg), [fig12c_young_L_pmo_vet_21_30.png](outputs/figures/fig12c_young_L_pmo_vet_21_30.svg)
+- Galleries: [fig12a_young_L_pmo_vet_01_10.svg](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/orion_m42/outputs/figures/fig12a_young_L_pmo_vet_01_10.svg), [fig12b_young_L_pmo_vet_11_20.svg](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/orion_m42/outputs/figures/fig12b_young_L_pmo_vet_11_20.svg), [fig12c_young_L_pmo_vet_21_30.svg](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/orion_m42/outputs/figures/fig12c_young_L_pmo_vet_21_30.svg)
 - Tables: [phase7_young_L_pmo_30_vetted.csv](outputs/tables/phase7_young_L_pmo_30_vetted.csv), [phase7_vetting_summary.json](outputs/tables/phase7_vetting_summary.json)
 
 ---
@@ -167,4 +167,4 @@ Combining Phases 5–8 produces a single, IAU-designated (`Roman-ONC JHHMMSS.ss�
 
 - Full Master Catalog (Markdown): [NEW_SUBSTELLAR_CATALOG.md](NEW_SUBSTELLAR_CATALOG.md)
 - Master CSV & Summary: [orion_m42_new_roman_substellar_catalog_107.csv](outputs/tables/orion_m42_new_roman_substellar_catalog_107.csv), [phase8_f106drop_red_pmo_30_vetted.csv](outputs/tables/phase8_f106drop_red_pmo_30_vetted.csv), [phase8_catalog_summary.json](outputs/tables/phase8_catalog_summary.json)
-- `F106`-Dropout Galleries: [fig13a_f106drop_red_pmo_vet_01_10.png](outputs/figures/fig13a_f106drop_red_pmo_vet_01_10.svg), [fig13b_f106drop_red_pmo_vet_11_20.png](outputs/figures/fig13b_f106drop_red_pmo_vet_11_20.svg), [fig13c_f106drop_red_pmo_vet_21_30.png](outputs/figures/fig13c_f106drop_red_pmo_vet_21_30.svg)
+- `F106`-Dropout Galleries: [fig13a_f106drop_red_pmo_vet_01_10.svg](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/orion_m42/outputs/figures/fig13a_f106drop_red_pmo_vet_01_10.svg), [fig13b_f106drop_red_pmo_vet_11_20.svg](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/orion_m42/outputs/figures/fig13b_f106drop_red_pmo_vet_11_20.svg), [fig13c_f106drop_red_pmo_vet_21_30.svg](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/orion_m42/outputs/figures/fig13c_f106drop_red_pmo_vet_21_30.svg)

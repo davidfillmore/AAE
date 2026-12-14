@@ -50,9 +50,9 @@
 | `F184` | 1.842 | 42,214 | 25.32 | `0.245″` | `0.323″` | 28.3 | **14.3** |
 | `F213` | 2.125 | 47,927 | 25.31 | `0.239″` | `0.325″` | 25.7 | **18.6** |
 
-[![Figure 1: Carina RGB Mosaic, 8-Band Astrometry & Gaia Kinematic Cluster](outputs/figures/fig01_carina_footprint_and_astrometry_qa.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/carina_ngc3324/outputs/figures/fig01_carina_footprint_and_astrometry_qa.svg)
+[![Figure 1: Carina RGB Mosaic, 8-Band Astrometry & Gaia Kinematic Cluster](outputs/figures/fig01_carina_footprint_and_astrometry_qa.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/roman/carina_ngc3324/outputs/figures/fig01_carina_footprint_and_astrometry_qa.svg)
 
-[![Figure 2: 8-Band Completeness, photom_0098 ZP Audit & PSF Sharpness](outputs/figures/fig02_carina_photometry_and_zp_audit.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/carina_ngc3324/outputs/figures/fig02_carina_photometry_and_zp_audit.svg)
+[![Figure 2: 8-Band Completeness, photom_0098 ZP Audit & PSF Sharpness](outputs/figures/fig02_carina_photometry_and_zp_audit.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/roman/carina_ngc3324/outputs/figures/fig02_carina_photometry_and_zp_audit.svg)
 
 ---
 
@@ -71,7 +71,7 @@
 - **Global 7-Band Fit:** $R_V = 3.05 \pm 0.21$ (68% CI `[2.88, 3.30]`); NIR power law $A_\lambda \propto \lambda^{-1.90}$ (`1.06–2.13 µm`), closely matching modern Galactic-plane measurements (Wang & Chen 2019; Decleir et al. 2022).
 - **Methodological Warning for Optical-to-NIR Grain-Growth Tests:** Naive faint-star color-color regressions in dense molecular walls (`A_V ≥ 6.5`) artificially flatten `E(F062 − F087) / E(F129 − F213)` from `1.75` to `1.43` (mimicking $R_V \approx 4.0$ grain growth) purely via `F062` faint-end Malmquist dropout above `F129 − F213 > 1.0`, while naive cavity fits suffer regression dilution. Eliminating both biases via spatial NICER grouping on `>95%`-complete stars (`16.5 < F213 < 19.2`, `N = 3,223`) recovers a clean standard $R_V \approx 3.1$ slope (`1.802` across `A_V = 5.2–13.0 mag`).
 
-[![Figure 3: First 7-Band Roman Extinction Law, Zero-Dilution Spatial Test & 15" NICER Map](outputs/figures/fig03_carina_8band_extinction_law_and_nicer.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/carina_ngc3324/outputs/figures/fig03_carina_8band_extinction_law_and_nicer.svg)
+[![Figure 3: First 7-Band Roman Extinction Law, Zero-Dilution Spatial Test & 15" NICER Map](outputs/figures/fig03_carina_8band_extinction_law_and_nicer.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/roman/carina_ngc3324/outputs/figures/fig03_carina_8band_extinction_law_and_nicer.svg)
 
 ---
 
@@ -84,15 +84,15 @@
 | *— Peak Compressed Shell* ($0.00 \le d < +0.45\text{ pc}$) | *4.55* | *9.4* | *40* | ***8.79 ± 1.39*** | ***1.96%*** | ***6.37 ± 1.18*** | *5.28* |
 | **Deep Undisturbed Cloud** ($d \ge +0.90\text{ pc}$) | 16.05 | 8.6 | 22 | 1.37 ± 0.29 | 0.24% | 0.87 ± 0.23 | 5.98 |
 
-[![Figure 4: Local-Annulus L3-Verified YSO Color-Color Planes & 8-Band SEDs](outputs/figures/fig04_carina_8band_yso_ccds.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/carina_ngc3324/outputs/figures/fig04_carina_8band_yso_ccds.svg)
+[![Figure 4: Local-Annulus L3-Verified YSO Color-Color Planes & 8-Band SEDs](outputs/figures/fig04_carina_8band_yso_ccds.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/roman/carina_ngc3324/outputs/figures/fig04_carina_8band_yso_ccds.svg)
 
-[![Figure 5: Triggered Star Formation & Sequential Age Stratification Across the Cosmic Cliffs Rim](outputs/figures/fig05_carina_triggered_star_formation.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/carina_ngc3324/outputs/figures/fig05_carina_triggered_star_formation.svg)
+[![Figure 5: Triggered Star Formation & Sequential Age Stratification Across the Cosmic Cliffs Rim](outputs/figures/fig05_carina_triggered_star_formation.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/roman/carina_ngc3324/outputs/figures/fig05_carina_triggered_star_formation.svg)
 
 ---
 
 ## 4. Phase 4: Iconic Outflows, Sub-mm Cores & Visually Vetted Discovery Catalog
 
-[![Figure 6: Roman 8-Band Close-Ups of Cosmic Cliffs Herbig-Haro Jets, ATLASGAL Cores & Protostars](outputs/figures/fig06_carina_outflows_and_cores_8band.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/carina_ngc3324/outputs/figures/fig06_carina_outflows_and_cores_8band.svg)
+[![Figure 6: Roman 8-Band Close-Ups of Cosmic Cliffs Herbig-Haro Jets, ATLASGAL Cores & Protostars](outputs/figures/fig06_carina_outflows_and_cores_8band.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/roman/carina_ngc3324/outputs/figures/fig06_carina_outflows_and_cores_8band.svg)
 
 ### Visually Vetted Novel Discovery Catalog (`19 / 20` Passed Eyeball Vetting)
 
@@ -113,7 +113,7 @@ All magnitudes below are direct local-annulus aperture-corrected L3 AB photometr
 | **`CAR-CI-09`** | **A** | 159.22687 | -58.53614 | >27.4 | >25.7 | 22.87 | 21.25 | **20.10** | +2.76 | -0.03 | +1.49 | 17 | Crisp `F129`-dropout behind $A_V=17$ wall; ultra-red $A_V\approx35$ source |
 | **`CAR-CI-10`** | **A+** | 159.25411 | -58.57208 | >26.9 | 23.85 | 21.43 | 20.30 | **19.37** | +2.06 | +0.34 | +0.12 | 21 | Completely isolated Class I inside $A_V=21$ North Rim core; NEW |
 
-[![Figure 7a: Visual Vetting Gallery A — Top 10 Novel Embedded Class I Protostars](outputs/figures/fig07a_carina_vetting_class1_protostars.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/carina_ngc3324/outputs/figures/fig07a_carina_vetting_class1_protostars.svg)
+[![Figure 7a: Visual Vetting Gallery A — Top 10 Novel Embedded Class I Protostars](outputs/figures/fig07a_carina_vetting_class1_protostars.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/roman/carina_ngc3324/outputs/figures/fig07a_carina_vetting_class1_protostars.svg)
 
 #### Group B — Top Optical-Dropout Very Low-Mass / Substellar Disk YSO Candidates (`9 / 10 PASS`; `CAR-VLM-03` Rejected for Diffraction Spike)
 
@@ -132,9 +132,9 @@ All magnitudes below are direct local-annulus aperture-corrected L3 AB photometr
 | **`CAR-VLM-09`** | **A+** | 159.27220 | -58.52746 | >27.8 | 24.87 | 24.20 | 23.96 | **23.52** | +0.40 | 10.56 | +0.80 | Crisp `~20–40 M_Jup` BD disk inside compressed $A_V=10$ North Rim |
 | **`CAR-VLM-10`** | **A** | 159.20482 | -58.53356 | >27.4 | 25.04 | 24.44 | 24.12 | **23.76** | +0.47 | 10.85 | +1.92 | Isolated compact PSF behind wall; BD disk or faint red galaxy |
 
-[![Figure 7b: Visual Vetting Gallery B — Top 10 Optical-Dropout VLM / Substellar Disk YSOs](outputs/figures/fig07b_carina_vetting_vlm_substellar_ysos.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/carina_ngc3324/outputs/figures/fig07b_carina_vetting_vlm_substellar_ysos.svg)
+[![Figure 7b: Visual Vetting Gallery B — Top 10 Optical-Dropout VLM / Substellar Disk YSOs](outputs/figures/fig07b_carina_vetting_vlm_substellar_ysos.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/roman/carina_ngc3324/outputs/figures/fig07b_carina_vetting_vlm_substellar_ysos.svg)
 
-[![Figure 7c: Visual Vetting Gallery C — 6 Additional High-Excess Class I Protostars & 4 JWST MHO Outflow Candidates](outputs/figures/fig07c_carina_vetting_extra_protostars_and_outflows.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/carina_ngc3324/outputs/figures/fig07c_carina_vetting_extra_protostars_and_outflows.svg)
+[![Figure 7c: Visual Vetting Gallery C — 6 Additional High-Excess Class I Protostars & 4 JWST MHO Outflow Candidates](outputs/figures/fig07c_carina_vetting_extra_protostars_and_outflows.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/roman/carina_ngc3324/outputs/figures/fig07c_carina_vetting_extra_protostars_and_outflows.svg)
 
 > See the complete **29-source visually vetted Master Discovery Catalog** (`16` Embedded Class I Protostars + `4` JWST MHO Outflow Hosts + `9` VLM/Substellar Disk YSOs) in [`NEW_CARINA_DISCOVERIES_CATALOG.md`](NEW_CARINA_DISCOVERIES_CATALOG.md) (`carina_ngc3324_master_vetted_catalog.csv`) and the full Dec 2026 arXiv + Spitzer/JWST cross-match audit in [`LITERATURE.md`](LITERATURE.md).
 

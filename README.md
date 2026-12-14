@@ -27,7 +27,7 @@ Open-source citizen-science astrophysics analyses, reproducible pipelines, catal
   - [107-Candidate Substellar Catalog](https://github.com/davidfillmore/AAE/wiki/Orion-M42-Substellar-Candidate-Catalog)
   - [60-Candidate Visual Cutout Vetting Atlas](https://github.com/davidfillmore/AAE/wiki/Orion-M42-Visual-Vetting-Galleries)
 
-[![First In-Flight Benchmark of Honaker+2026 and Substellar H-R Diagram](roman/orion_m42/outputs/figures/fig11_honaker26_spectral_typing.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/orion_m42/outputs/figures/fig11_honaker26_spectral_typing.svg)
+[![First In-Flight Benchmark of Honaker+2026 and Substellar H-R Diagram](roman/orion_m42/outputs/figures/fig11_honaker26_spectral_typing.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/roman/orion_m42/outputs/figures/fig11_honaker26_spectral_typing.svg)
 
 #### Headline Findings (`PID 1083`, Observed 8 Oct 2026, Released 7 Dec 2026)
 - **107 Brand-New Roman-Only Substellar Candidates (`72` Outside JWST's NIRCam Footprint, `35` Inside):** Zero prior matches within `0.50″` across 10 VizieR Orion catalogs (`JWST/NIRCam`, `JWST/NIRSpec`, `VLT/HAWK-I`, `VISION VISTA`, `COUP`, `Ricci+08`, `HST`, `Spitzer`, `MLLA`, `HC2000`) and `4,022` SIMBAD objects.
@@ -55,7 +55,7 @@ Open-source citizen-science astrophysics analyses, reproducible pipelines, catal
   - [29-Source Master Discovery Catalog](https://github.com/davidfillmore/AAE/wiki/Carina-NGC3324-Master-Discovery-Catalog)
   - [Outflow Close-Ups & Visual Vetting Atlas](https://github.com/davidfillmore/AAE/wiki/Carina-NGC3324-Visual-Vetting-Galleries)
 
-[![Carina / NGC 3324 Triggered Star Formation and Sequential Age Stratification Across the Cosmic Cliffs Ionization Front](roman/carina_ngc3324/outputs/figures/fig05_carina_triggered_star_formation.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@9bdb628/roman/carina_ngc3324/outputs/figures/fig05_carina_triggered_star_formation.svg)
+[![Carina / NGC 3324 Triggered Star Formation and Sequential Age Stratification Across the Cosmic Cliffs Ionization Front](roman/carina_ngc3324/outputs/figures/fig05_carina_triggered_star_formation.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/roman/carina_ngc3324/outputs/figures/fig05_carina_triggered_star_formation.svg)
 
 #### Headline Findings (`PID 1059`, Observed 23 Oct 2026, Released 7 Dec 2026)
 - **92,620-Source 8-Band Master Catalog (`7.9–18.6 mas` Astrometry) & `photom_0098` Leap:** Zero Orion-style `0.35″` per-SCA jumps; `569` Gaia DR3 kinematic NGC 3324 members (`μ = (-6.85, +2.86) mas yr⁻¹`); `photom_0098` cuts Orion's AB zero-point offset more than in half (`+0.12–+0.26 mag`, NIR colors flat to `<0.06 mag`) at `25.3–26.6 AB` 5σ depth.

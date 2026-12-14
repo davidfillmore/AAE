@@ -66,6 +66,20 @@ Open-source citizen-science astrophysics analyses, reproducible pipelines, catal
 
 ---
 
+## Astrophysics Tutorial Series
+
+A five-part illustrated companion course in the **[AAE Wiki](https://github.com/davidfillmore/AAE/wiki/Astrophysics-Tutorial-Index)** introduces every physical concept, observational technique, and complete mathematical derivation used across our Orion and Carina Roman studies — progressing smoothly from conceptual amateur astronomy to advanced undergraduate derivations:
+
+1. **[Light, Telescopes, Magnitudes & Photometry](https://github.com/davidfillmore/AAE/wiki/Tutorial-01-Light-Magnitudes-and-Photometry)** — AB magnitudes, distance modulus, Planck blackbody, Wien & Stefan–Boltzmann laws, Roman WFI filters
+2. **[Detectors, Optics, PSFs, Signal-to-Noise & Astrometry](https://github.com/davidfillmore/AAE/wiki/Tutorial-02-Detectors-PSF-SNR-and-Astrometry)** — Airy diffraction, CCD/CMOS S/N equation, optimal aperture ($`R_{\rm opt} = 0.673\,\mathrm{FWHM}`$), local sky annuli, Gaia proper-motion astrometry
+3. **[Interstellar Dust, Extinction Laws ($`R_V`$) & NICER Mapping](https://github.com/davidfillmore/AAE/wiki/Tutorial-03-Interstellar-Dust-Extinction-and-NICER)** — radiative transfer, Rayleigh/Mie grain growth, regression dilution & Malmquist traps, Lagrange-multiplier NICER derivation, cloud gas masses
+4. **[Star Formation, YSOs, Disks & Radiative Feedback](https://github.com/davidfillmore/AAE/wiki/Tutorial-04-Star-Formation-YSOs-and-Feedback)** — virial Jeans mass, circumstellar disk $`T(r) \propto r^{-3/4}`$ SEDs, reddening-free $`Q`$-indices, Strömgren spheres & Spitzer H II expansion
+5. **[Brown Dwarfs, Substellar Physics & Atmospheric Diagnostics](https://github.com/davidfillmore/AAE/wiki/Tutorial-05-Brown-Dwarfs-and-Substellar-Physics)** — Fermi–Dirac electron degeneracy & the $`0.075\,M_\odot`$ H-burning limit, brown-dwarf cooling, `1.4 μm` $`\mathrm{H}_2\mathrm{O}`$ & `2.2 μm` $`\mathrm{CH}_4`$ atmospheres, Honaker+2026 color tracks
+
+All five multi-panel vector SVG diagrams (`tutorials/figures/*.svg`) are generated analytically via pure Python 3 stdlib in [`tutorials/plot_tutorial_figures.py`](tutorials/plot_tutorial_figures.py).
+
+---
+
 ## Reproducible Environment
 
 Create the Conda/Mamba analysis environment from [environment.yml](environment.yml):

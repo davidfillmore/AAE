@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420" role="img" aria-label="YSO spectral classes I-III and expanding H II cavity radiative feedback">
+  <style>
+    .bg { fill: #ffffff; }
+    .axis { stroke: #1f2937; stroke-width: 1.5; fill: none; }
+    .grid { stroke: #e5e7eb; stroke-width: 1; fill: none; }
+    .title { font: 600 14.5px DejaVu Sans, Helvetica, Arial, sans-serif; fill: #111827; }
+    .subtitle { font: 600 12.0px DejaVu Sans, Helvetica, Arial, sans-serif; fill: #1f2937; }
+    .label { font: 11.2px DejaVu Sans, Helvetica, Arial, sans-serif; fill: #374151; }
+    .tick { font: 10.2px DejaVu Sans, Helvetica, Arial, sans-serif; fill: #4b5563; }
+    .note { font: 600 10.0px DejaVu Sans, Helvetica, Arial, sans-serif; }
+    .small { font: 9.3px DejaVu Sans, Helvetica, Arial, sans-serif; fill: #4b5563; }
+  </style>
+  <rect class="bg" width="860" height="420" rx="6"/>
+  <text class="title" x="430.0" y="25" text-anchor="middle">Young Stellar Object (YSO) Spectral Classes and Expanding H II-Region Feedback</text>
+  <text class="subtitle" x="241.5" y="46" text-anchor="middle">Protostellar SED Evolution (log λF<tspan dy="3" font-size="78%">λ</tspan><tspan dy="-3">)</tspan></text>
+  <rect x="76.9" y="56" width="111.0" height="294" fill="#eff6ff" opacity="0.9"/>
+  <rect x="215.6" y="56" width="138.5" height="294" fill="#fef9c3" opacity="0.45"/>
+  <text class="small" x="132.4" y="70" text-anchor="middle" style="fill:#1d4ed8;font-weight:600">Roman WFI</text>
+  <text class="small" x="284.9" y="70" text-anchor="middle" style="fill:#854d0e;font-weight:600">Spitzer / WISE</text>
+  <line class="grid" x1="79.8" y1="56" x2="79.8" y2="350"/>
+  <text class="tick" x="79.8" y="365" text-anchor="middle">0.5</text>
+  <line class="grid" x1="128.9" y1="56" x2="128.9" y2="350"/>
+  <text class="tick" x="128.9" y="365" text-anchor="middle">1</text>
+  <line class="grid" x1="178.0" y1="56" x2="178.0" y2="350"/>
+  <text class="tick" x="178.0" y="365" text-anchor="middle">2</text>
+  <line class="grid" x1="242.9" y1="56" x2="242.9" y2="350"/>
+  <text class="tick" x="242.9" y="365" text-anchor="middle">5</text>
+  <line class="grid" x1="292.1" y1="56" x2="292.1" y2="350"/>
+  <text class="tick" x="292.1" y="365" text-anchor="middle">10</text>
+  <line class="grid" x1="369.9" y1="56" x2="369.9" y2="350"/>
+  <text class="tick" x="369.9" y="365" text-anchor="middle">30</text>
+  <line class="grid" x1="64" y1="313.8" x2="419" y2="313.8"/>
+  <text class="tick" x="56" y="317.3" text-anchor="end">-2</text>
+  <line class="grid" x1="64" y1="223.4" x2="419" y2="223.4"/>
+  <text class="tick" x="56" y="226.9" text-anchor="end">-1</text>
+  <line class="grid" x1="64" y1="132.9" x2="419" y2="132.9"/>
+  <text class="tick" x="56" y="136.4" text-anchor="end">0</text>
+  <polyline points="127.5,346.3 129.4,338.0 131.4,329.9 133.4,322.2 135.4,314.7 137.4,307.5 139.4,300.6 141.3,294.0 143.3,287.6 145.3,281.5 147.3,275.6 149.3,269.9 151.3,264.5 153.2,259.3 155.2,254.3 157.2,249.5 159.2,245.0 161.2,240.6 163.2,236.4 165.1,232.4 167.1,228.6 169.1,224.9 171.1,221.4 173.1,218.1 175.1,215.0 177.0,212.0 179.0,209.1 181.0,206.4 183.0,203.8 185.0,201.3 187.0,199.0 188.9,196.8 190.9,194.7 192.9,192.8 194.9,190.9 196.9,189.2 198.9,187.5 200.8,186.0 202.8,184.5 204.8,183.2 206.8,181.9 208.8,180.7 210.8,179.6 212.7,178.6 214.7,177.7 216.7,176.8 218.7,176.0 220.7,175.3 222.7,174.6 224.6,174.0 226.6,173.5 228.6,173.0 230.6,172.6 232.6,172.2 234.6,171.9 236.5,171.6 238.5,171.4 240.5,171.2 242.5,171.1 244.5,171.0 246.5,170.9 248.4,170.9 250.4,170.9 252.4,171.0 254.4,171.1 256.4,171.2 258.4,171.3 260.3,171.5 262.3,171.7 264.3,171.9 266.3,172.2 268.3,172.5 270.3,172.8 272.2,173.1 274.2,173.4 276.2,173.8 278.2,174.2 280.2,174.6 282.2,175.0 284.1,175.5 286.1,175.9 288.1,176.4 290.1,176.9 292.1,177.3 294.1,177.8 296.0,178.4 298.0,178.9 300.0,179.4 302.0,180.0 304.0,180.5 306.0,181.1 307.9,181.7 309.9,182.3 311.9,182.9 313.9,183.5 315.9,184.1 317.9,184.7 319.8,185.3 321.8,186.0 323.8,186.6 325.8,187.2 327.8,187.9 329.8,188.5 331.7,189.2 333.7,189.9 335.7,190.5 337.7,191.2 339.7,191.9 341.7,192.5 343.6,193.2 345.6,193.9 347.6,194.6 349.6,195.3 351.6,196.0 353.6,196.6 355.5,197.3 357.5,198.0 359.5,198.7 361.5,199.4 363.5,200.1 365.5,200.9 367.4,201.6 369.4,202.3 371.4,203.0 373.4,203.7 375.4,204.4 377.4,205.2 379.3,205.9 381.3,206.6 383.3,207.4 385.3,208.1 387.3,208.9 389.3,209.6 391.2,210.4 393.2,211.2 395.2,212.0 397.2,212.8 399.2,213.6 401.2,214.5 403.1,215.3 405.1,216.2 407.1,217.1 409.1,218.0 411.1,218.9 413.1,219.9 415.0,220.9 417.0,221.9 419.0,222.9" fill="none" stroke="#059669" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3,3" stroke-opacity="0.75"/>
+  <polyline points="64.0,202.5 66.0,197.1 68.0,192.0 69.9,187.2 71.9,182.6 73.9,178.3 75.9,174.2 77.9,170.4 79.9,166.8 81.8,163.4 83.8,160.2 85.8,157.2 87.8,154.4 89.8,151.8 91.8,149.4 93.7,147.2 95.7,145.2 97.7,143.3 99.7,141.7 101.7,140.1 103.7,138.8 105.6,137.6 107.6,136.5 109.6,135.6 111.6,134.8 113.6,134.2 115.6,133.7 117.5,133.3 119.5,133.0 121.5,132.9 123.5,132.9 125.5,133.0 127.5,133.2 129.4,133.5 131.4,133.9 133.4,134.4 135.4,135.0 137.4,135.7 139.4,136.5 141.3,137.4 143.3,138.3 145.3,139.3 147.3,140.4 149.3,141.6 151.3,142.9 153.2,144.2 155.2,145.6 157.2,147.0 159.2,148.6 161.2,150.1 163.2,151.8 165.1,153.5 167.1,155.2 169.1,157.0 171.1,158.8 173.1,160.7 175.1,162.7 177.0,164.7 179.0,166.7 181.0,168.8 183.0,170.9 185.0,173.0 187.0,175.2 188.9,177.4 190.9,179.7 192.9,182.0 194.9,184.3 196.9,186.7 198.9,189.1 200.8,191.5 202.8,193.9 204.8,196.4 206.8,198.9 208.8,201.4 210.8,204.0 212.7,206.5 214.7,209.1 216.7,211.7 218.7,214.4 220.7,217.0 222.7,219.7 224.6,222.4 226.6,225.1 228.6,227.9 230.6,230.6 232.6,233.4 234.6,236.2 236.5,239.0 238.5,241.8 240.5,244.6 242.5,247.5 244.5,250.4 246.5,253.2 248.4,256.1 250.4,259.0 252.4,261.9 254.4,264.8 256.4,267.8 258.4,270.7 260.3,273.7 262.3,276.6 264.3,279.6 266.3,282.6 268.3,285.6 270.3,288.6 272.2,291.6 274.2,294.6 276.2,297.7 278.2,300.7 280.2,303.7 282.2,306.8 284.1,309.9 286.1,312.9 288.1,316.0 290.1,319.1 292.1,322.2 294.1,325.3 296.0,328.4 298.0,331.5 300.0,334.6 302.0,337.7 304.0,340.8 306.0,343.9 307.9,347.1" fill="none" stroke="#1d4ed8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="64.0,202.5 66.0,197.1 68.0,192.0 69.9,187.2 71.9,182.6 73.9,178.3 75.9,174.2 77.9,170.4 79.9,166.8 81.8,163.4 83.8,160.2 85.8,157.2 87.8,154.4 89.8,151.8 91.8,149.4 93.7,147.2 95.7,145.2 97.7,143.3 99.7,141.7 101.7,140.1 103.7,138.8 105.6,137.6 107.6,136.5 109.6,135.6 111.6,134.8 113.6,134.2 115.6,133.6 117.5,133.2 119.5,133.0 121.5,132.8 123.5,132.8 125.5,132.9 127.5,133.0 129.4,133.3 131.4,133.6 133.4,134.1 135.4,134.6 137.4,135.2 139.4,135.9 141.3,136.6 143.3,137.4 145.3,138.3 147.3,139.2 149.3,140.2 151.3,141.1 153.2,142.2 155.2,143.2 157.2,144.3 159.2,145.3 161.2,146.4 163.2,147.5 165.1,148.5 167.1,149.6 169.1,150.6 171.1,151.6 173.1,152.5 175.1,153.5 177.0,154.4 179.0,155.2 181.0,156.0 183.0,156.7 185.0,157.4 187.0,158.1 188.9,158.7 190.9,159.3 192.9,159.8 194.9,160.2 196.9,160.7 198.9,161.0 200.8,161.4 202.8,161.7 204.8,162.0 206.8,162.3 208.8,162.5 210.8,162.7 212.7,162.9 214.7,163.1 216.7,163.3 218.7,163.5 220.7,163.6 222.7,163.8 224.6,164.0 226.6,164.1 228.6,164.3 230.6,164.5 232.6,164.7 234.6,164.9 236.5,165.1 238.5,165.3 240.5,165.6 242.5,165.8 244.5,166.1 246.5,166.4 248.4,166.6 250.4,167.0 252.4,167.3 254.4,167.6 256.4,168.0 258.4,168.3 260.3,168.7 262.3,169.1 264.3,169.5 266.3,169.9 268.3,170.3 270.3,170.8 272.2,171.2 274.2,171.7 276.2,172.2 278.2,172.7 280.2,173.2 282.2,173.7 284.1,174.2 286.1,174.7 288.1,175.3 290.1,175.8 292.1,176.4 294.1,176.9 296.0,177.5 298.0,178.1 300.0,178.7 302.0,179.3 304.0,179.9 306.0,180.5 307.9,181.1 309.9,181.7 311.9,182.4 313.9,183.0 315.9,183.6 317.9,184.3 319.8,184.9 321.8,185.6 323.8,186.3 325.8,186.9 327.8,187.6 329.8,188.3 331.7,188.9 333.7,189.6 335.7,190.3 337.7,191.0 339.7,191.6 341.7,192.3 343.6,193.0 345.6,193.7 347.6,194.4 349.6,195.1 351.6,195.8 353.6,196.5 355.5,197.2 357.5,197.9 359.5,198.6 361.5,199.3 363.5,200.1 365.5,200.8 367.4,201.5 369.4,202.2 371.4,202.9 373.4,203.6 375.4,204.4 377.4,205.1 379.3,205.8 381.3,206.6 383.3,207.3 385.3,208.1 387.3,208.8 389.3,209.6 391.2,210.4 393.2,211.2 395.2,212.0 397.2,212.8 399.2,213.6 401.2,214.4 403.1,215.3 405.1,216.2 407.1,217.0 409.1,218.0 411.1,218.9 413.1,219.9 415.0,220.8 417.0,221.9 419.0,222.9" fill="none" stroke="#059669" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="119.5,340.5 121.5,329.9 123.5,319.5 125.5,308.9 127.5,298.8 129.4,289.4 131.4,280.9 133.4,273.5 135.4,266.9 137.4,260.8 139.4,255.1 141.3,249.7 143.3,244.7 145.3,240.0 147.3,235.6 149.3,231.5 151.3,227.7 153.2,224.1 155.2,220.7 157.2,217.6 159.2,214.6 161.2,211.8 163.2,209.2 165.1,206.8 167.1,204.4 169.1,202.2 171.1,200.0 173.1,198.0 175.1,196.0 177.0,194.0 179.0,192.1 181.0,190.1 183.0,188.2 185.0,186.2 187.0,184.3 188.9,182.3 190.9,180.3 192.9,178.3 194.9,178.4 196.9,176.6 198.9,174.7 200.8,172.7 202.8,170.8 204.8,168.8 206.8,166.8 208.8,164.7 210.8,162.7 212.7,160.8 214.7,158.8 216.7,156.9 218.7,155.0 220.7,153.2 222.7,151.4 224.6,149.7 226.6,148.0 228.6,146.5 230.6,145.0 232.6,143.6 234.6,142.3 236.5,141.1 238.5,140.0 240.5,139.0 242.5,138.0 244.5,137.2 246.5,136.4 248.4,135.7 250.4,135.2 252.4,134.7 254.4,134.3 256.4,134.0 258.4,133.7 260.3,133.6 262.3,133.5 264.3,133.5 266.3,133.6 268.3,133.7 270.3,133.9 272.2,134.2 274.2,134.5 276.2,134.9 278.2,135.3 280.2,135.7 282.2,136.2 284.1,136.7 286.1,137.1 288.1,137.6 290.1,138.0 292.1,138.4 294.1,138.7 296.0,138.9 298.0,139.0 300.0,139.0 302.0,138.9 304.0,138.6 306.0,138.1 307.9,137.5 309.9,136.6 311.9,135.6 313.9,134.5 315.9,133.1 317.9,131.6 319.8,130.0 321.8,128.3 323.8,126.5 325.8,124.6 327.8,122.7 329.8,120.8 331.7,118.9 333.7,117.0 335.7,115.1 337.7,113.3 339.7,111.6 341.7,110.0 343.6,108.4 345.6,106.9 347.6,105.5 349.6,104.3 351.6,103.1 353.6,102.0 355.5,101.1 357.5,100.2 359.5,99.5 361.5,98.9 363.5,98.4 365.5,98.0 367.4,97.7 369.4,97.5 371.4,97.4 373.4,97.4 375.4,97.5 377.4,97.7 379.3,98.1 381.3,98.4 383.3,98.9 385.3,99.5 387.3,100.2 389.3,100.9 391.2,101.7 393.2,102.6 395.2,103.6 397.2,104.6 399.2,105.7 401.2,106.9 403.1,108.1 405.1,109.4 407.1,110.8 409.1,112.2 411.1,113.7 413.1,115.2 415.0,116.8 417.0,118.5 419.0,120.2" fill="none" stroke="#c94a29" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="182.3" y1="169.2" x2="182.3" y2="157.5" stroke="#7c3aed" stroke-width="1.8" stroke-linecap="round"/>
+  <polygon points="182.3,157.5 184.6,162.5 180.1,162.5" fill="#7c3aed"/>
+  <rect x="185.3" y="137.2" width="84.0" height="12.5" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+  <text class="small" x="188.3" y="146.5" text-anchor="start" style="fill:#7c3aed;font-weight:600">F213 disk excess</text>
+  <rect x="72.0" y="274.0" width="156.0" height="68.2" rx="4" fill="#ffffff" fill-opacity="0.95" stroke="#cbd5e1" stroke-width="0.9"/>
+  <line x1="80.0" y1="286.2" x2="96.0" y2="286.2" stroke="#c94a29" stroke-width="2.2"/>
+  <text class="small" x="102.0" y="289.4" style="fill:#1f2937">Class I (envelope, α &gt; +0.3)</text>
+  <line x1="80.0" y1="301.0" x2="96.0" y2="301.0" stroke="#059669" stroke-width="2.2"/>
+  <text class="small" x="102.0" y="304.2" style="fill:#1f2937">Class II (star + disk)</text>
+  <line x1="80.0" y1="315.8" x2="96.0" y2="315.8" stroke="#059669" stroke-width="2.2" stroke-dasharray="3,3"/>
+  <text class="small" x="102.0" y="319.0" style="fill:#1f2937">Disk alone (T ∝ r<tspan dy="-3.5" font-size="78%">−q</tspan><tspan dy="3.5">)</tspan></text>
+  <line x1="80.0" y1="330.6" x2="96.0" y2="330.6" stroke="#1d4ed8" stroke-width="2.2"/>
+  <text class="small" x="102.0" y="333.8" style="fill:#1f2937">Class III (photosphere)</text>
+  <rect class="axis" x="64" y="56" width="355" height="294"/>
+  <text class="label" x="241.5" y="400" text-anchor="middle">Wavelength λ (μm, log scale)</text>
+  <text class="label" x="19" y="203.0" text-anchor="middle" transform="rotate(-90 19 203.0)">Relative log₁₀(λ F<tspan dy="3" font-size="78%">λ</tspan><tspan dy="-3">)</tspan></text>
+  <text class="subtitle" x="647.0" y="46" text-anchor="middle">H II Feedback: Photoevaporation vs. Triggered Collapse</text>
+  <rect x="454" y="56" width="170" height="294" fill="#eff6ff"/>
+  <rect x="624" y="56" width="18" height="294" fill="#fde68a"/>
+  <rect x="642" y="56" width="98" height="294" fill="#fed7aa"/>
+  <rect x="740" y="56" width="100" height="294" fill="#e2e8f0"/>
+  <text class="note" x="539" y="73" text-anchor="middle" style="fill:#1d4ed8">H II Cavity (T ≈ 10⁴ K)</text>
+  <text class="small" x="539" y="86" text-anchor="middle" style="fill:#475569">d<tspan dy="3" font-size="78%">front</tspan><tspan dy="-3" dx="2">&lt; 0</tspan></text>
+  <text class="note" x="691.0" y="73" text-anchor="middle" style="fill:#c94a29">Compressed Rim</text>
+  <text class="small" x="691.0" y="86" text-anchor="middle" style="fill:#9a3412">0 to +0.9 pc</text>
+  <text class="note" x="790.0" y="73" text-anchor="middle" style="fill:#334155">Cold Cloud</text>
+  <text class="small" x="790.0" y="86" text-anchor="middle" style="fill:#475569">T ≈ 15 K</text>
+  <circle cx="486" cy="188" r="16" fill="#bfdbfe" opacity="0.7"/>
+  <circle cx="486" cy="188" r="8.5" fill="#1d4ed8" stroke="#ffffff" stroke-width="1.5"/>
+  <text class="note" x="486" y="216" text-anchor="middle" style="fill:#1d4ed8">O Star</text>
+  <text class="small" x="486" y="228" text-anchor="middle" style="fill:#475569">θ¹ Ori C /</text>
+  <text class="small" x="486" y="239" text-anchor="middle" style="fill:#475569">HD 92206</text>
+  <line x1="506.0" y1="170.0" x2="614.0" y2="130.0" stroke="#0284c7" stroke-width="1.6" stroke-linecap="round"/>
+  <polygon points="614.0,130.0 609.7,134.2 608.0,129.6" fill="#0284c7"/>
+  <line x1="508.0" y1="188.0" x2="614.0" y2="178.0" stroke="#0284c7" stroke-width="1.6" stroke-linecap="round"/>
+  <polygon points="614.0,178.0 608.8,181.0 608.3,176.1" fill="#0284c7"/>
+  <text class="small" x="562" y="132" text-anchor="middle" style="fill:#0284c7;font-weight:600">EUV + FUV photons</text>
+  <path d="M 558.0,214.0 Q 558.0,205.0 582.0,210.0 L 582.0,218.0 Q 558.0,223.0 558.0,214.0 Z" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.2"/>
+  <circle cx="566.0" cy="214.0" r="2.6" fill="#1e293b"/>
+  <text class="small" x="570.0" y="234.0" text-anchor="middle" style="fill:#1d4ed8;font-weight:600">Proplyd</text>
+  <text class="small" x="570.0" y="246.0" text-anchor="middle" style="fill:#475569">Orion disk loss</text>
+  <text class="small" x="570.0" y="257.0" text-anchor="middle" style="fill:#475569">(33.6% → 9.1%)</text>
+  <line x1="624" y1="56" x2="624" y2="350" stroke="#d97706" stroke-width="2.0"/>
+  <line x1="642" y1="56" x2="642" y2="350" stroke="#c94a29" stroke-width="1.6" stroke-dasharray="4,3"/>
+  <text class="small" x="636.0" y="200" text-anchor="middle" transform="rotate(-90 636.0 200)" style="fill:#92400e;font-weight:600">PDR Wall (Hα · Paα · H₂)</text>
+  <circle cx="672" cy="152" r="8.0" fill="#fca5a5" opacity="0.75"/>
+  <circle cx="672" cy="152" r="3.5" fill="#dc2626" stroke="#ffffff" stroke-width="0.9"/>
+  <circle cx="710" cy="200" r="8.0" fill="#fca5a5" opacity="0.75"/>
+  <circle cx="710" cy="200" r="3.5" fill="#dc2626" stroke="#ffffff" stroke-width="0.9"/>
+  <circle cx="680" cy="246" r="8.0" fill="#fca5a5" opacity="0.75"/>
+  <circle cx="680" cy="246" r="3.5" fill="#dc2626" stroke="#ffffff" stroke-width="0.9"/>
+  <line x1="668.0" y1="144.0" x2="658.0" y2="126.0" stroke="#7c3aed" stroke-width="1.6" stroke-linecap="round"/>
+  <polygon points="658.0,126.0 662.4,129.3 658.5,131.5" fill="#7c3aed"/>
+  <line x1="676.0" y1="160.0" x2="686.0" y2="178.0" stroke="#7c3aed" stroke-width="1.6" stroke-linecap="round"/>
+  <polygon points="686.0,178.0 681.6,174.7 685.5,172.5" fill="#7c3aed"/>
+  <text class="small" x="691.0" y="110" text-anchor="middle" style="fill:#7c3aed;font-weight:600">MHO / HH Jets</text>
+  <text class="small" x="691.0" y="274" text-anchor="middle" style="fill:#dc2626;font-weight:600">5–6× Class I</text>
+  <text class="small" x="691.0" y="286" text-anchor="middle" style="fill:#dc2626;font-weight:600">Protostar Surge</text>
+  <text class="small" x="691.0" y="298" text-anchor="middle" style="fill:#9a3412">(Carina RDI / C&amp;C)</text>
+  <circle cx="790" cy="200" r="3.2" fill="#475569"/>
+  <text class="small" x="790.0" y="174" text-anchor="middle" style="fill:#334155">Low YSO density</text>
+  <text class="small" x="790.0" y="186" text-anchor="middle" style="fill:#334155">(0.87 pc⁻²)</text>
+  <text class="small" x="790.0" y="272" text-anchor="middle" style="fill:#475569;font-weight:600">A<tspan dy="3" font-size="78%">V</tspan><tspan dy="-3" dx="2">≈ 9–28 mag</tspan></text>
+  <rect x="462" y="316" width="370" height="28" rx="4" fill="#ffffff" fill-opacity="0.93" stroke="#cbd5e1" stroke-width="0.8"/>
+  <line x1="472.0" y1="338.0" x2="822.0" y2="338.0" stroke="#1f2937" stroke-width="1.5" stroke-linecap="round"/>
+  <polygon points="822.0,338.0 816.5,340.4 816.5,335.6" fill="#1f2937"/>
+  <text class="small" x="647.0" y="330" text-anchor="middle" style="fill:#111827;font-weight:600">Chandra (−1.6 pc) → Gaia (−0.7) → Class II (0.0) → Class I (+0.45 pc)</text>
+  <rect class="axis" x="454" y="56" width="386" height="294"/>
+  <text class="label" x="647.0" y="400" text-anchor="middle">Signed Distance Across Ionization Front d<tspan dy="3" font-size="78%">front</tspan><tspan dy="-3" dx="2">(pc)</tspan></text>
+</svg>

@@ -1,0 +1,96 @@
+{
+ "readers": [
+  "A",
+  "B"
+ ],
+ "n_objects": 167,
+ "controls": {
+  "A": {
+   "control_star": {
+    "P": 18,
+    "E": 7,
+    "A": 3,
+    "U": 2
+   },
+   "control_artefact": {
+    "P": 0,
+    "E": 0,
+    "A": 30,
+    "U": 0
+   },
+   "candidate": {
+    "P": 95,
+    "E": 10,
+    "A": 0,
+    "U": 2
+   }
+  },
+  "B": {
+   "control_star": {
+    "P": 21,
+    "E": 6,
+    "A": 1,
+    "U": 2
+   },
+   "control_artefact": {
+    "P": 0,
+    "E": 0,
+    "A": 30,
+    "U": 0
+   },
+   "candidate": {
+    "P": 100,
+    "E": 5,
+    "A": 0,
+    "U": 2
+   }
+  }
+ },
+ "agreement": {
+  "fraction": 0.9281437125748503,
+  "cohen_kappa": 0.8457274826789838,
+  "fraction_point_like_or_not": 0.9401197604790419
+ },
+ "both_point_like": {
+  "control_star": [
+   18,
+   30
+  ],
+  "control_artefact": [
+   0,
+   30
+  ],
+  "candidate": [
+   94,
+   107
+  ]
+ },
+ "candidates": {
+  "previously_inspected": {
+   "n": 61,
+   "both_point_like": 55,
+   "any_artefact": 0
+  },
+  "previously_uninspected": {
+   "n": 46,
+   "both_point_like": 39,
+   "any_artefact": 0
+  },
+  "published_gold": {
+   "n": 55,
+   "both_point_like": 51
+  },
+  "published_visual_rejects": {
+   "n": 4,
+   "both_point_like": 3
+  },
+  "verified_photometry": {
+   "n": 35,
+   "both_point_like": 34
+  },
+  "unverified_photometry": {
+   "n": 72,
+   "both_point_like": 60
+  }
+ }
+}

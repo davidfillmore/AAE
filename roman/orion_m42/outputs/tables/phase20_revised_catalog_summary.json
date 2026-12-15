@@ -1,0 +1,172 @@
+{
+ "n": 142,
+ "disposition": {
+  "untested, not verified": 65,
+  "no water absorption": 51,
+  "water absorption": 13,
+  "untested, verified": 13
+ },
+ "disposition_by_literature": {
+  "M/L dwarf by HST colour (Robberto et al. 2020)": {
+   "water absorption": 5
+  },
+  "known NIR point source": {
+   "untested, not verified": 12,
+   "no water absorption": 8,
+   "water absorption": 1
+  },
+  "known or JWST-selected substellar": {
+   "water absorption": 6,
+   "no water absorption": 2
+  },
+  "unmatched": {
+   "untested, not verified": 53,
+   "no water absorption": 40,
+   "untested, verified": 13,
+   "water absorption": 1
+  },
+  "young-star candidate": {
+   "no water absorption": 1
+  }
+ },
+ "verified": 44,
+ "verified_by_literature": {
+  "unmatched": 35,
+  "known NIR point source": 4,
+  "known or JWST-selected substellar": 3,
+  "M/L dwarf by HST colour (Robberto et al. 2020)": 1,
+  "young-star candidate": 1
+ },
+ "verified_by_disposition": {
+  "no water absorption": 26,
+  "untested, verified": 13,
+  "water absorption": 5
+ },
+ "reason_not_verified": {
+  "bad": 74,
+  "unverified": 11,
+  "no coverage": 10,
+  "mixed": 3
+ },
+ "dropouts_in_F158_loss_zones": 63,
+ "dropouts_in_F213_loss_zones": 43,
+ "water_sources": [
+  {
+   "source_id": 1301,
+   "designation": "Roman-ONC J053518.84-052658.4",
+   "F213": 20.208,
+   "verified": true,
+   "literature": "known or JWST-selected substellar",
+   "W": 0.74,
+   "F130N_F139M": -0.17
+  },
+  {
+   "source_id": 2193,
+   "designation": "Roman-ONC J053517.34-052856.4",
+   "F213": 20.511,
+   "verified": false,
+   "literature": "M/L dwarf by HST colour (Robberto et al. 2020)",
+   "W": null,
+   "F130N_F139M": -0.49
+  },
+  {
+   "source_id": 775,
+   "designation": "Roman-ONC J053512.12-052107.6",
+   "F213": 20.642,
+   "verified": true,
+   "literature": "known or JWST-selected substellar",
+   "W": 0.847,
+   "F130N_F139M": -0.34
+  },
+  {
+   "source_id": 2125,
+   "designation": "Roman-ONC J053512.03-052427.7",
+   "F213": 20.651,
+   "verified": false,
+   "literature": "known or JWST-selected substellar",
+   "W": 0.827,
+   "F130N_F139M": -0.75
+  },
+  {
+   "source_id": 1898,
+   "designation": "Roman-ONC J053511.70-052840.6",
+   "F213": 20.765,
+   "verified": true,
+   "literature": "M/L dwarf by HST colour (Robberto et al. 2020)",
+   "W": null,
+   "F130N_F139M": -0.07
+  },
+  {
+   "source_id": 1132,
+   "designation": "Roman-ONC J053538.43-052657.6",
+   "F213": 20.813,
+   "verified": false,
+   "literature": "M/L dwarf by HST colour (Robberto et al. 2020)",
+   "W": null,
+   "F130N_F139M": -0.06
+  },
+  {
+   "source_id": 1234,
+   "designation": "Roman-ONC J053509.83-052335.7",
+   "F213": 21.087,
+   "verified": false,
+   "literature": "known or JWST-selected substellar",
+   "W": 0.958,
+   "F130N_F139M": null
+  },
+  {
+   "source_id": 2163,
+   "designation": "Roman-ONC J053517.14-052854.6",
+   "F213": 21.208,
+   "verified": false,
+   "literature": "M/L dwarf by HST colour (Robberto et al. 2020)",
+   "W": null,
+   "F130N_F139M": -0.28
+  },
+  {
+   "source_id": 1270,
+   "designation": "Roman-ONC J053501.48-052101.0",
+   "F213": 21.242,
+   "verified": false,
+   "literature": "known or JWST-selected substellar",
+   "W": 0.738,
+   "F130N_F139M": null
+  },
+  {
+   "source_id": 1984,
+   "designation": "Roman-ONC J053505.43-052102.0",
+   "F213": 21.356,
+   "verified": false,
+   "literature": "known or JWST-selected substellar",
+   "W": 0.601,
+   "F130N_F139M": null
+  },
+  {
+   "source_id": 936,
+   "designation": "Roman-ONC J053515.66-052731.0",
+   "F213": 21.378,
+   "verified": false,
+   "literature": "M/L dwarf by HST colour (Robberto et al. 2020)",
+   "W": null,
+   "F130N_F139M": -0.2
+  },
+  {
+   "source_id": 2947,
+   "designation": "Roman-ONC J053535.20-052350.9",
+   "F213": 21.948,
+   "verified": true,
+   "literature": "unmatched",
+   "W": 0.65,
+   "F130N_F139M": null
+  },
+  {
+   "source_id": 1719,
+   "designation": "Roman-ONC J053522.10-052652.2",
+   "F213": 22.01,
+   "verified": true,
+   "literature": "known NIR point source",
+   "W": 0.614,
+   "F130N_F139M": null
+  }
+ ]
+}

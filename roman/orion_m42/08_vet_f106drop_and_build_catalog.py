@@ -578,6 +578,8 @@ def write_markdown_catalog(cat: pd.DataFrame, summary: dict, dzp_f213: float) ->
     lines = [
         "# Master Catalog of 107 Brand-New Roman-Only Orion Nebula (`M42` / `PID 1083`) Substellar Candidates",
         "",
+        "> **Superseded (December 15, 2026).** This ranked list belongs to version 0.1.0 of the manuscript. A later reanalysis found that most of these sources are background stars and galaxies, that their spectral types, classes and masses carry no information about membership, and that 72 of the 107 lie where the Level 3 mosaics have no verified photometry. Use [orion_m42_f062_dropouts_revised.csv](outputs/tables/orion_m42_f062_dropouts_revised.csv), which lists all 142 dropouts with the result of every test. See [RESULTS.md](RESULTS.md), Section 9.",
+        "",
         "> **Source Data:** Nancy Grace Roman Space Telescope WFI First Images Commissioning Data (`PID 1083`, 8 Oct 2026, `RomanCAL 1.2.0`), Gaia DR3-anchored astrometry (`~31 mas` median vs Gaia DR3, `~27–34 mas` vs JWST Luhman 2024).",
         "> **Novelty Verification:** Zero prior counterparts within `0.50″` across 10 VizieR Orion catalogs (`JWST/NIRCam` Luhman 2024, `JWST/NIRSpec` Luhman+2024, `VLT/HAWK-I` Drass+2016, `VISION VISTA`, `COUP` Chandra, `Ricci+2008`, `Robberto+2013` HST, `Spitzer` Megeath+2012, `MLLA`, `HC2000`) and `4,022` SIMBAD objects.",
         f"> **Photometric Scale:** Native `RomanCAL 1.2.0` AB magnitudes are reported alongside VLT/HAWK-I commissioning zero-point-anchored `F213_zp` (`F213 − {dzp_f213:.2f}` mag). Spectral types follow **Honaker, Gizis & Rothermich et al. (2026; `arXiv:2612.08216`)** with independent Phase 3 NICER cloud extinction priors (`R_V = 5.5`).",

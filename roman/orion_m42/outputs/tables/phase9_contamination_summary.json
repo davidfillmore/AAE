@@ -1,0 +1,772 @@
+{
+ "parents": {
+  "n_control_sources": 9444,
+  "n_morphology_pass": 2899,
+  "n_parents": 2896,
+  "n_parents_east": 1558,
+  "n_parents_west": 1338,
+  "incomplete_photometry_correction": 1.0010359116022098,
+  "n_control_tier_b": 325,
+  "n_control_tier_b_in_parents": 321,
+  "n_control_tier_a": 0,
+  "control_stellar_nicer_av_median": {
+   "east": 2.0173269365112394,
+   "west": 1.4927700347626789
+  },
+  "control_aks_L14_median": 0.12107514085577689
+ },
+ "calibration": {
+  "n_realizations": 6,
+  "parents_inside_window": 2557,
+  "parents_marginally_resolved": 339,
+  "completeness_F213": [
+   18.09701742899735,
+   19.569101725413745,
+   20.571936804439723,
+   21.519973890530782,
+   22.470223440140995,
+   23.22550712509625,
+   23.738246157549785,
+   24.351339551082802
+  ],
+  "completeness": [
+   0.9894671623296158,
+   0.9967479674796748,
+   0.9844444444444445,
+   0.9856801909307876,
+   0.9732798931195725,
+   0.958984375,
+   0.9456654456654456,
+   0.7544910179640718
+  ],
+  "parents_F213_19_to_22p5": 1189,
+  "of_these_pass_again": 1172.5,
+  "weight_of_marginally_resolved_parents": 0.5
+ },
+ "verified_area_arcmin2": 33.94,
+ "footprint_area_arcmin2": 119.02504644958752,
+ "control_field_direct": {
+  "tier_b": 325,
+  "tier_a": 0,
+  "area_arcmin2": 163.98001338888886
+ },
+ "observed": {
+  "tier_b_total": 142,
+  "tier_b_verified": 44,
+  "tier_b_verified_listed_substellar": 3
+ },
+ "adopted": {
+  "definition": "column multiple per skycell inferred from the near-infrared colours of faint point sources; mean of the dust models",
+  "expected": 38.03608153230035,
+  "sigma": 6.374090668859621,
+  "p16_p50_p84": [
+   31.207345802383696,
+   37.951219520437974,
+   44.655698708711526
+  ],
+  "components": {
+   "dust_column": 5.589422475582186,
+   "east_west_half_difference": 2.610668118603268,
+   "parent_sampling": 1.3891481229987603,
+   "calibration_half_difference": 0.8287039737288318
+  },
+  "from_east_parents_only": 40.67351972596755,
+  "from_west_parents_only": 35.452183488761015,
+  "from_calibration_a_b": [
+   37.234147633635445,
+   38.89155558109311
+  ],
+  "observed": 44,
+  "excess_posterior": {
+   "median": 9,
+   "upper_68": 12,
+   "upper_95": 21,
+   "p16_p84": [
+    3,
+    16
+   ],
+   "probability_that_background_is_the_majority": 0.9628990600989074
+  }
+ },
+ "parents_of_simulated_dropouts_F213_p5_p50_p95": [
+  19.53032066372846,
+  20.627251308653662,
+  22.081369879405973
+ ],
+ "sources_that_set_the_column": {
+  "083m06x39y56": 31,
+  "083m06x39y57": 22,
+  "083m06x40y56": 20,
+  "083m06x40y57": 1
+ },
+ "dust_models": {
+  "L14": {
+   "label": "dust emission (Lombardi et al. 2014), R_V = 5.5",
+   "ln_evidence_relative": -2.3399274403682284,
+   "expected_for_mapped_column": 51.838803643534334,
+   "expected": 31.95835377369044,
+   "sd_column": 2.68330793506792,
+   "excess_posterior": {
+    "median": 13,
+    "upper_68": 16,
+    "upper_95": 23,
+    "p16_p84": [
+     6,
+     19
+    ],
+    "probability_that_background_is_the_majority": 0.923205698557653
+   },
+   "column_multiple_p16_p50_p84": {
+    "083m06x39y56": [
+     1.7352130975050484,
+     1.9168293127388176,
+     2.1174544034146088
+    ],
+    "083m06x39y57": [
+     1.4219737099876062,
+     1.7352130975050484,
+     2.2255091267712066
+    ],
+    "083m06x40y56": [
+     1.0548718232020435,
+     1.224744871391589,
+     1.3529328896176689
+    ],
+    "083m06x40y57": [
+     1.1087024430486654,
+     1.7352130975050484,
+     2.5838977108843957
+    ]
+   }
+  },
+  "S11": {
+   "label": "background stars (Scandariato et al. 2011), R_V = 5.5",
+   "ln_evidence_relative": 0.0,
+   "expected_for_mapped_column": 56.61331362599323,
+   "expected": 42.98165332490951,
+   "sd_column": 3.5141418059011262,
+   "excess_posterior": {
+    "median": 6,
+    "upper_68": 8,
+    "upper_95": 16,
+    "p16_p84": [
+     1,
+     12
+    ],
+    "probability_that_background_is_the_majority": 0.9953150107899499
+   },
+   "column_multiple_p16_p50_p84": {
+    "083m06x39y56": [
+     1.6509636244473134,
+     1.8237618619616969,
+     2.014646040587033
+    ],
+    "083m06x39y57": [
+     1.224744871391589,
+     1.4219737099876062,
+     1.7352130975050484
+    ],
+    "083m06x40y56": [
+     0.9085602964160698,
+     1.0036548312510214,
+     1.1087024430486654
+    ],
+    "083m06x40y57": [
+     1.224744871391589,
+     1.7352130975050484,
+     2.5838977108843957
+    ]
+   }
+  },
+  "L14_RV31": {
+   "label": "dust emission (Lombardi et al. 2014), R_V = 3.1",
+   "ln_evidence_relative": -2.251674226857574,
+   "expected_for_mapped_column": 46.02149388198775,
+   "expected": 39.1334206097767,
+   "sd_column": 3.4021159125715856,
+   "excess_posterior": {
+    "median": 8,
+    "upper_68": 10,
+    "upper_95": 18,
+    "p16_p84": [
+     2,
+     14
+    ],
+    "probability_that_background_is_the_majority": 0.9867373138856024
+   },
+   "column_multiple_p16_p50_p84": {
+    "083m06x39y56": [
+     1.3529328896176689,
+     1.4945377168466387,
+     1.6509636244473134
+    ],
+    "083m06x39y57": [
+     1.1087024430486654,
+     1.2872441951301405,
+     1.6509636244473134
+    ],
+    "083m06x40y56": [
+     0.7825422900366437,
+     0.9085602964160698,
+     1.0548718232020435
+    ],
+    "083m06x40y57": [
+     0.7825422900366437,
+     1.1652800654877686,
+     1.8237618619616969
+    ]
+   }
+  }
+ },
+ "variants": {
+  "catalogue magnitudes only": [
+   38.05691582730948,
+   5.624346348100989
+  ],
+  "zone offsets removed": [
+   39.164829506254414,
+   5.597443906307141
+  ],
+  "field offsets removed": [
+   38.69769433752247,
+   5.700334903130283
+  ],
+  "listed substellar objects kept": [
+   37.610872003798164,
+   5.05515957190877
+  ],
+  "F213 < 22 only": [
+   36.191496149673426,
+   5.399360056462505
+  ],
+  "F213 > 21 only": [
+   38.259861888917456,
+   7.003935587947045
+  ],
+  "kernels x 0.7": [
+   38.40056219859537,
+   5.221878897823967
+  ],
+  "kernels x 1.4": [
+   37.742473656701065,
+   5.778445524442501
+  ],
+  "outliers 2%": [
+   37.94840223035682,
+   5.477272516171187
+  ],
+  "outliers 15%": [
+   38.40673199796101,
+   5.916114176008629
+  ]
+ },
+ "single_input_zones": {
+  "area_arcmin2": 25.568699,
+  "observed": 27,
+  "expected": 26.861307980766547
+ },
+ "skycells": {
+  "083m06x39y56": {
+   "observed": 18,
+   "expected": 15.33157300231635,
+   "expected_for_mapped_column": {
+    "L14": 20.830791179726035,
+    "S11": 23.12141711647149,
+    "L14_RV31": 19.896830624461753
+   },
+   "column_multiple_p16_p50_p84": [
+    1.4945377168466387,
+    1.7352130975050484,
+    2.014646040587033
+   ],
+   "F158-F213": {
+    "median_observed": 0.5109683513446548,
+    "n": 18,
+    "inferred_column": {
+     "median": 0.4890643866447988,
+     "ks_p": 0.5074188572761499
+    },
+    "mapped_L14": {
+     "median": 0.25510298727769154,
+     "ks_p": 5.33935264522513e-05
+    },
+    "mapped_S11": {
+     "median": 0.2751584882678699,
+     "ks_p": 2.3782499223332138e-05
+    }
+   },
+   "F106-F158": {
+    "median_observed": 1.561590567106494,
+    "n": 14,
+    "inferred_column": {
+     "median": 1.6948839622901168,
+     "ks_p": 0.22929761052959485
+    },
+    "mapped_L14": {
+     "median": 1.3005905516506608,
+     "ks_p": 8.750351184446809e-05
+    },
+    "mapped_S11": {
+     "median": 1.3273710248250126,
+     "ks_p": 0.000423505873764388
+    }
+   },
+   "fraction_without_F106": {
+    "observed": 0.2222222222222222,
+    "expected": 0.23074525619856048
+   }
+  },
+  "083m06x39y57": {
+   "observed": 9,
+   "expected": 7.5704349624741445,
+   "expected_for_mapped_column": {
+    "L14": 18.033363471650283,
+    "S11": 12.23054581312934,
+    "L14_RV31": 13.482976863051286
+   },
+   "column_multiple_p16_p50_p84": [
+    1.224744871391589,
+    1.4945377168466387,
+    1.9168293127388176
+   ],
+   "F158-F213": {
+    "median_observed": 0.8194468524249459,
+    "n": 9,
+    "inferred_column": {
+     "median": 0.6738775620735069,
+     "ks_p": 0.050591657659249556
+    },
+    "mapped_L14": {
+     "median": 0.5188167306912703,
+     "ks_p": 0.004228815379390856
+    },
+    "mapped_S11": {
+     "median": 0.6567431203408844,
+     "ks_p": 0.013148991313644567
+    }
+   },
+   "F106-F158": {
+    "median_observed": 1.9060157291263753,
+    "n": 4
+   },
+   "fraction_without_F106": {
+    "observed": 0.5555555555555556,
+    "expected": 0.5097548711573084
+   }
+  },
+  "083m06x40y56": {
+   "observed": 16,
+   "expected": 15.064419231201057,
+   "expected_for_mapped_column": {
+    "L14": 13.002523353512066,
+    "S11": 21.329568506793375,
+    "L14_RV31": 12.746720667789088
+   },
+   "column_multiple_p16_p50_p84": [
+    0.8644471403291929,
+    1.0036548312510214,
+    1.224744871391589
+   ],
+   "F158-F213": {
+    "median_observed": 0.41442038207823195,
+    "n": 16,
+    "inferred_column": {
+     "median": 0.5265453619945362,
+     "ks_p": 0.2029681264667743
+    },
+    "mapped_L14": {
+     "median": 0.48229807887253173,
+     "ks_p": 0.42764684373367146
+    },
+    "mapped_S11": {
+     "median": 0.5769685122860935,
+     "ks_p": 0.008774000188743303
+    }
+   },
+   "F106-F158": {
+    "median_observed": 1.8013219396105349,
+    "n": 14,
+    "inferred_column": {
+     "median": 1.72537850172316,
+     "ks_p": 0.27636686411633216
+    },
+    "mapped_L14": {
+     "median": 1.5934447773711824,
+     "ks_p": 0.09168003371718614
+    },
+    "mapped_S11": {
+     "median": 1.9497996381262332,
+     "ks_p": 0.01842345956495084
+    }
+   },
+   "fraction_without_F106": {
+    "observed": 0.125,
+    "expected": 0.2858347672499551
+   }
+  },
+  "083m06x40y57": {
+   "observed": 1,
+   "expected": 0.09642441137272985,
+   "expected_for_mapped_column": {
+    "L14": 0.1466663082492315,
+    "S11": 0.07428595959716809,
+    "L14_RV31": 0.0
+   },
+   "column_multiple_p16_p50_p84": [
+    1.0036548312510214,
+    1.5708047001070309,
+    2.4584422144441587
+   ],
+   "F158-F213": {
+    "median_observed": 0.14469375853471433,
+    "n": 1
+   },
+   "F106-F158": {
+    "median_observed": 1.5221190807746154,
+    "n": 1
+   },
+   "fraction_without_F106": {
+    "observed": 0.0,
+    "expected": 0.6428342628770793
+   }
+  },
+  "all": {
+   "observed": 44,
+   "expected": 38.06285160736428,
+   "expected_for_mapped_column": {
+    "L14": 52.01334431313762,
+    "S11": 56.75581739599137,
+    "L14_RV31": 46.126528155302125
+   },
+   "column_multiple_p16_p50_p84": null,
+   "F158-F213": {
+    "median_observed": 0.5508906601897632,
+    "n": 44,
+    "inferred_column": {
+     "median": 0.5384774753512573,
+     "ks_p": 0.785938183416059
+    },
+    "mapped_L14": {
+     "median": 0.39310722615170235,
+     "ks_p": 0.04481585865082938
+    },
+    "mapped_S11": {
+     "median": 0.4914955229467566,
+     "ks_p": 0.6226597079893827
+    }
+   },
+   "F106-F158": {
+    "median_observed": 1.7394761083639665,
+    "n": 33,
+    "inferred_column": {
+     "median": 1.7319532621599834,
+     "ks_p": 0.5544156595990559
+    },
+    "mapped_L14": {
+     "median": 1.4251869180348002,
+     "ks_p": 0.0037386199781003215
+    },
+    "mapped_S11": {
+     "median": 1.612669996241035,
+     "ks_p": 0.6487041210713155
+    }
+   },
+   "fraction_without_F106": {
+    "observed": 0.25,
+    "expected": 0.30908544742573263
+   }
+  }
+ },
+ "pooled_distribution_tests": {
+  "mag_F213": {
+   "median_observed": 21.608072925356105,
+   "median_expected": 21.866332877242456,
+   "ks_p": 0.1813845519063212
+  },
+  "M_F213_dered": {
+   "median_observed": 12.109556158597858,
+   "median_expected": 12.284909138505482,
+   "ks_p": 0.5865573782531038
+  },
+  "av_nicer": {
+   "median_observed": 7.776875938044721,
+   "median_expected": 8.04786498475312,
+   "ks_p": 0.3454861879644284
+  }
+ },
+ "other_faint_point_sources": {
+  "F213": [
+   20.5,
+   23.5
+  ],
+  "observed": 30,
+  "observed_listed_substellar": 6,
+  "expected": 22.490794951214227,
+  "fail_luminosity_limit": 18,
+  "fail_f062_dropout_or_depth": 14
+ },
+ "point_source_excess_by_magnitude": [
+  {
+   "mag": [
+    18.0,
+    19.0
+   ],
+   "observed": 46,
+   "background": 6.276582413735753,
+   "background_sigma": 1.0518303616987195,
+   "excess": 39.72341758626425,
+   "excess_sigma": 6.86340637801604
+  },
+  {
+   "mag": [
+    19.0,
+    20.0
+   ],
+   "observed": 39,
+   "background": 12.998941660613525,
+   "background_sigma": 2.1783640534476545,
+   "excess": 26.001058339386475,
+   "excess_sigma": 6.6140207097765344
+  },
+  {
+   "mag": [
+    20.0,
+    20.5
+   ],
+   "observed": 20,
+   "background": 9.028027952280327,
+   "background_sigma": 1.5129179034902975,
+   "excess": 10.971972047719673,
+   "excess_sigma": 4.72111433696553
+  },
+  {
+   "mag": [
+    20.5,
+    21.0
+   ],
+   "observed": 19,
+   "background": 10.72457698699437,
+   "background_sigma": 1.7972257747480225,
+   "excess": 8.27542301300563,
+   "excess_sigma": 4.714872266076636
+  },
+  {
+   "mag": [
+    21.0,
+    21.5
+   ],
+   "observed": 14,
+   "background": 11.965157168116507,
+   "background_sigma": 2.0051223360630375,
+   "excess": 2.034842831883493,
+   "excess_sigma": 4.245057783184923
+  },
+  {
+   "mag": [
+    21.5,
+    22.0
+   ],
+   "observed": 16,
+   "background": 12.66667952941824,
+   "background_sigma": 2.1226835294623227,
+   "excess": 3.3333204705817607,
+   "excess_sigma": 4.528331410823486
+  },
+  {
+   "mag": [
+    22.0,
+    22.5
+   ],
+   "observed": 13,
+   "background": 12.307979075256029,
+   "background_sigma": 2.062572468446496,
+   "excess": 0.6920209247439715,
+   "excess_sigma": 4.153818145705643
+  },
+  {
+   "mag": [
+    22.5,
+    23.0
+   ],
+   "observed": 8,
+   "background": 8.48759582067062,
+   "background_sigma": 1.422352228255848,
+   "excess": -0.48759582067062013,
+   "excess_sigma": 3.1659257510599295
+  },
+  {
+   "mag": [
+    23.0,
+    24.0
+   ],
+   "observed": 2,
+   "background": 3.9693468583027705,
+   "background_sigma": 0.6651835770593056,
+   "excess": -1.9693468583027705,
+   "excess_sigma": 1.5628401041659423
+  }
+ ],
+ "tier_b_by_projected_radius": [
+  {
+   "pc": [
+    0.0,
+    0.35
+   ],
+   "observed": 5,
+   "observed_listed_substellar": 2,
+   "background": 0.7858929787067219
+  },
+  {
+   "pc": [
+    0.35,
+    0.5
+   ],
+   "observed": 11,
+   "observed_listed_substellar": 1,
+   "background": 10.58642458278009
+  },
+  {
+   "pc": [
+    0.5,
+    0.65
+   ],
+   "observed": 21,
+   "observed_listed_substellar": 0,
+   "background": 20.39954375596116
+  },
+  {
+   "pc": [
+    0.65,
+    0.95
+   ],
+   "observed": 7,
+   "observed_listed_substellar": 0,
+   "background": 6.290990289916307
+  }
+ ],
+ "tier_b_by_magnitude": [
+  {
+   "mag": [
+    20.2,
+    21.0
+   ],
+   "observed": 9,
+   "observed_listed_substellar": 3,
+   "background": 4.619565013891234
+  },
+  {
+   "mag": [
+    21.0,
+    22.0
+   ],
+   "observed": 18,
+   "observed_listed_substellar": 0,
+   "background": 17.226762301501328
+  },
+  {
+   "mag": [
+    22.0,
+    24.0
+   ],
+   "observed": 17,
+   "observed_listed_substellar": 0,
+   "background": 16.216524291971716
+  }
+ ],
+ "injected_dropout_recovery_verified_area": [
+  {
+   "injected_F213": [
+    20,
+    21
+   ],
+   "n_injected": 6971,
+   "associated_fraction": 0.9497919954095538,
+   "snr10_in_both_fraction": 0.9236838330225219,
+   "selected_fraction": 0.2440109023095682,
+   "median_position_error_mas": 16.604392972053528,
+   "F158-F213_bias": -0.004449446045555305,
+   "F158-F213_scatter": 0.021379837630867267,
+   "F106-F158_bias": -0.006262848015444078,
+   "F106-F158_scatter": 0.0763454284370296,
+   "n_colour": 6439
+  },
+  {
+   "injected_F213": [
+    21,
+    22
+   ],
+   "n_injected": 11307,
+   "associated_fraction": 0.883435040240559,
+   "snr10_in_both_fraction": 0.7973821526488016,
+   "selected_fraction": 0.4869549836384541,
+   "median_position_error_mas": 17.007514804940445,
+   "F158-F213_bias": -0.006248340916517492,
+   "F158-F213_scatter": 0.04395498974348946,
+   "F106-F158_bias": -0.023779044417754136,
+   "F106-F158_scatter": 0.12603004661812506,
+   "n_colour": 9016
+  },
+  {
+   "injected_F213": [
+    22,
+    23
+   ],
+   "n_injected": 17587,
+   "associated_fraction": 0.6992665036674817,
+   "snr10_in_both_fraction": 0.5039517825666686,
+   "selected_fraction": 0.26627622675840107,
+   "median_position_error_mas": 19.507543757759535,
+   "F158-F213_bias": -0.010065983869960604,
+   "F158-F213_scatter": 0.08014648273859669,
+   "F106-F158_bias": -0.06730556318918701,
+   "F106-F158_scatter": 0.19423120821086529,
+   "n_colour": 8863
+  },
+  {
+   "injected_F213": [
+    23,
+    24
+   ],
+   "n_injected": 23800,
+   "associated_fraction": 0.26474789915966385,
+   "snr10_in_both_fraction": 0.07273109243697479,
+   "selected_fraction": 0.019915966386554622,
+   "median_position_error_mas": 22.542572510427384,
+   "F158-F213_bias": 0.0006721156044982024,
+   "F158-F213_scatter": 0.11030349783351853,
+   "F106-F158_bias": -0.13901599761616978,
+   "F106-F158_scatter": 0.2634134893711022,
+   "n_colour": 1731
+  }
+ ],
+ "mock_validation": {
+  "n_trials": 120,
+  "members_added_from": "20 listed substellar objects with Roman photometry",
+  "by_added_members": {
+   "0": {
+    "n": 42,
+    "mean_true_background": 42.395208382044494,
+    "mean_bias": -2.1763252516029534,
+    "sd_of_error": 4.630041279285047,
+    "mean_quoted_sd": 5.936970428894061,
+    "inside_95_percent_interval": 0.9523809523809523
+   },
+   "10": {
+    "n": 39,
+    "mean_true_background": 42.15954305428802,
+    "mean_bias": -0.05501629352080656,
+    "sd_of_error": 5.526993452152123,
+    "mean_quoted_sd": 5.993260534669201,
+    "inside_95_percent_interval": 0.9743589743589743
+   },
+   "20": {
+    "n": 39,
+    "mean_true_background": 42.15660451752962,
+    "mean_bias": 1.1027926002203563,
+    "sd_of_error": 4.587183928110481,
+    "mean_quoted_sd": 5.579360908369486,
+    "inside_95_percent_interval": 0.9743589743589743
+   }
+  }
+ }
+}

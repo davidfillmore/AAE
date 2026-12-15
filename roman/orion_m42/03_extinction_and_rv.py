@@ -166,9 +166,12 @@ def measure_rv_reddening_law(df: pd.DataFrame) -> dict:
     }
 
 
-def compute_nicer_av(df: pd.DataFrame, rv_adopt: float = 5.5) -> tuple[pd.DataFrame, dict]:
+def compute_nicer_av(df: pd.DataFrame, rv_adopt: float = 5.5, c0: dict | None = None) -> tuple[pd.DataFrame, dict]:
     """Compute per-star NICER A_V and uncertainty sigma(A_V) combining available colors
     (F106-F158, F158-F213, and F062-F106) while rejecting IR-excess YSOs from map interpolation.
+
+    ``c0`` (keys ``F062-F106``, ``F106-F158``, ``F158-F213``) fixes the intrinsic colours to a previous
+    calibration, so a control field or an injection run is dereddened with the science-field zero points.
     """
     df = df.copy()
     ext = compute_roman_extinction_ratios(rv=rv_adopt, teff_k=3500.0, av_ref=5.0, model_name="G23")
@@ -194,6 +197,8 @@ def compute_nicer_av(df: pd.DataFrame, rv_adopt: float = 5.5) -> tuple[pd.DataFr
     c0_062_106 = float(df.loc[use_ref, "col_062_106"].quantile(0.15))
     c0_106_158 = float(df.loc[use_ref, "col_106_158"].quantile(0.15))
     c0_158_213 = float(df.loc[use_ref, "col_158_213"].quantile(0.15))
+    if c0 is not None:
+        c0_062_106, c0_106_158, c0_158_213 = float(c0["F062-F106"]), float(c0["F106-F158"]), float(c0["F158-F213"])
     # Intrinsic stellar color dispersion (intrinsic spectral-type spread across K-M stars in AB)
     sig_int_062_106 = 0.45
     sig_int_106_158 = 0.16

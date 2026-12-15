@@ -1,0 +1,190 @@
+{
+ "null_test": {
+  "completeness_map": {
+   "cell_arcsec": 12.0,
+   "max": 0.979277953326913,
+   "median_relative_inside": 0.7014540591012522
+  },
+  "samples": {
+   "published union (Tier A or Tier B)": {
+    "n_sources": 153,
+    "observed_pairs": 1,
+    "null": {
+     "published recipe (no mask, uniform radius 5-45)": {
+      "mean": 1.038,
+      "sd": 1.0272078660134958,
+      "p_ge_observed": 0.6451,
+      "p_error": 0.004784830091027267
+     },
+     "masked, 5-20 arcsec": {
+      "mean": 1.2738,
+      "sd": 1.1111406571627194,
+      "p_ge_observed": 0.724,
+      "p_error": 0.004470167782086037
+     },
+     "masked, 5-45 arcsec": {
+      "mean": 1.166,
+      "sd": 1.0716547951649356,
+      "p_ge_observed": 0.6938,
+      "p_error": 0.004609138314262222
+     },
+     "masked, 10-60 arcsec": {
+      "mean": 1.0514,
+      "sd": 1.0313864649102198,
+      "p_ge_observed": 0.6474,
+      "p_error": 0.004777794888858248
+     },
+     "masked, 15-90 arcsec": {
+      "mean": 0.8794,
+      "sd": 0.9286848981220703,
+      "p_ge_observed": 0.5883,
+      "p_error": 0.004921413516460489
+     },
+     "masked, rotation at fixed radius": {
+      "mean": 0.7822,
+      "sd": 0.8960821167727877,
+      "p_ge_observed": 0.5377,
+      "p_error": 0.00498576684172054
+     }
+    }
+   },
+   "Tier B": {
+    "n_sources": 142,
+    "observed_pairs": 0,
+    "null": {
+     "published recipe (no mask, uniform radius 5-45)": {
+      "mean": 0.8036,
+      "sd": 0.8979014645271496,
+      "p_ge_observed": 1.0,
+      "p_error": 3.162277660168379e-07
+     },
+     "masked, 5-20 arcsec": {
+      "mean": 1.0185,
+      "sd": 1.005861695264314,
+      "p_ge_observed": 1.0,
+      "p_error": 3.162277660168379e-07
+     },
+     "masked, 5-45 arcsec": {
+      "mean": 0.9526,
+      "sd": 0.9678601345235788,
+      "p_ge_observed": 1.0,
+      "p_error": 3.162277660168379e-07
+     },
+     "masked, 10-60 arcsec": {
+      "mean": 0.844,
+      "sd": 0.919382401397808,
+      "p_ge_observed": 1.0,
+      "p_error": 3.162277660168379e-07
+     },
+     "masked, 15-90 arcsec": {
+      "mean": 0.7253,
+      "sd": 0.8561774991203634,
+      "p_ge_observed": 1.0,
+      "p_error": 3.162277660168379e-07
+     },
+     "masked, rotation at fixed radius": {
+      "mean": 0.7119,
+      "sd": 0.8450434249196902,
+      "p_ge_observed": 1.0,
+      "p_error": 3.162277660168379e-07
+     }
+    }
+   },
+   "Tier B, verified photometry": {
+    "n_sources": 44,
+    "observed_pairs": 0,
+    "null": {
+     "published recipe (no mask, uniform radius 5-45)": {
+      "mean": 0.2173,
+      "sd": 0.4639835234143557,
+      "p_ge_observed": 1.0,
+      "p_error": 3.162277660168379e-07
+     },
+     "masked, 5-20 arcsec": {
+      "mean": 0.2883,
+      "sd": 0.5431234758321537,
+      "p_ge_observed": 1.0,
+      "p_error": 3.162277660168379e-07
+     },
+     "masked, 5-45 arcsec": {
+      "mean": 0.2103,
+      "sd": 0.4624650365162755,
+      "p_ge_observed": 1.0,
+      "p_error": 3.162277660168379e-07
+     },
+     "masked, 10-60 arcsec": {
+      "mean": 0.1669,
+      "sd": 0.4089552420497871,
+      "p_ge_observed": 1.0,
+      "p_error": 3.162277660168379e-07
+     },
+     "masked, 15-90 arcsec": {
+      "mean": 0.1296,
+      "sd": 0.3600053332938278,
+      "p_ge_observed": 1.0,
+      "p_error": 3.162277660168379e-07
+     },
+     "masked, rotation at fixed radius": {
+      "mean": 0.0737,
+      "sd": 0.2736207411728869,
+      "p_ge_observed": 1.0,
+      "p_error": 3.162277660168379e-07
+     }
+    }
+   }
+  }
+ },
+ "recovery": {
+  "n_pairs": 6000,
+  "primary_magnitudes": "F213 of the published Tier B sources with an F106 detection",
+  "separations": "log-uniform 0.2-2.6 arcsec",
+  "contrast": "uniform 0-3 mag",
+  "mean_0p25_2p5_arcsec": {
+   "resolved": 0.44838470107686595,
+   "both_quality": 0.1719272187151875,
+   "both_selected": 0.10638692907538061
+  },
+  "both_selected_given_primary_selected": 0.23865056226572262,
+  "by_contrast_given_primary_selected": {
+   "0-1 mag": 0.5058977719528178,
+   "1-2 mag": 0.18024691358024691,
+   "2-3 mag": 0.049516908212560384
+  },
+  "by_separation_given_primary_selected": {
+   "0.20-0.30": 0.0,
+   "0.30-0.45": 0.07246376811594203,
+   "0.45-0.70": 0.1066350710900474,
+   "0.70-1.10": 0.34552845528455284,
+   "1.10-1.70": 0.38716356107660455,
+   "1.70-2.60": 0.3134020618556701
+  },
+  "resolved_by_radius_arcmin": {
+   "0-2": 0.04743833017077799,
+   "2-4": 0.3228726614363307,
+   "4-9": 0.5793254216114928
+  }
+ },
+ "limits": {
+  "published union (Tier A or Tier B)": {
+   "observed": 1,
+   "chance": 1.0514,
+   "upper_limit_pairs_95": 4.091896416580529,
+   "upper_limit_completeness_corrected_95": 17.14597433893517,
+   "upper_limit_pairs_per_selected_source_95": 0.1120651917577462
+  },
+  "Tier B": {
+   "observed": 0,
+   "chance": 0.844,
+   "upper_limit_pairs_95": 2.994732371570056,
+   "upper_limit_completeness_corrected_95": 12.54860807005184,
+   "upper_limit_pairs_per_selected_source_95": 0.08837047936656225
+  },
+  "Tier B, verified photometry": {
+   "observed": 0,
+   "chance": 0.1669,
+   "upper_limit_pairs_95": 2.9947323715699925,
+   "upper_limit_completeness_corrected_95": 12.548608070051573,
+   "upper_limit_pairs_per_selected_source_95": 0.28519563795571756
+  }
+ }
+}

@@ -1,0 +1,168 @@
+sample,field,tile,reference,filter,bin,n,associated_fraction,resid_median_mas,resid_p68_mas,resid_p95_mas
+truth stars,control,083m06x32y60,Gaia,F062,all,36,1.0,9.3,11.1,19.0
+truth stars,control,083m06x32y60,Gaia,F106,all,31,1.0,11.1,15.1,22.3
+truth stars,control,083m06x32y60,previous filter,F106,all,248,1.0,4.4,6.3,23.8
+truth stars,control,083m06x32y60,previous filter,F146,all,580,0.9948,2.9,4.6,26.4
+truth stars,control,083m06x32y60,previous filter,F158,all,620,0.9968,3.5,5.5,27.5
+truth stars,control,083m06x32y60,previous filter,F213,all,589,0.9491,3.0,4.8,26.0
+truth stars,control,083m06x34y60,Gaia,F062,all,36,0.9444,10.3,13.3,31.1
+truth stars,control,083m06x34y60,Gaia,F106,all,28,1.0,12.2,14.0,29.4
+truth stars,control,083m06x34y60,previous filter,F106,all,223,1.0,4.4,7.7,32.4
+truth stars,control,083m06x34y60,previous filter,F146,all,565,1.0,3.3,5.4,30.3
+truth stars,control,083m06x34y60,previous filter,F158,all,618,0.9854,3.6,6.2,34.8
+truth stars,control,083m06x34y60,previous filter,F213,all,589,0.9355,3.8,6.6,30.1
+truth stars,control,083m06x48y58,Gaia,F062,all,30,1.0,13.0,18.1,36.1
+truth stars,control,083m06x48y58,Gaia,F106,all,25,1.0,12.8,18.1,26.8
+truth stars,control,083m06x48y58,previous filter,F106,all,246,1.0,5.0,8.5,36.2
+truth stars,control,083m06x48y58,previous filter,F146,all,549,0.9964,3.6,6.4,32.3
+truth stars,control,083m06x48y58,previous filter,F158,all,613,0.9821,4.2,8.3,36.6
+truth stars,control,083m06x48y58,previous filter,F213,all,584,0.9298,4.1,6.6,35.1
+truth stars,control,083m06x50y58,Gaia,F062,all,45,1.0,12.7,16.7,30.6
+truth stars,control,083m06x50y58,Gaia,F106,all,41,1.0,14.7,17.4,56.1
+truth stars,control,083m06x50y58,previous filter,F106,all,243,1.0,6.6,11.4,34.9
+truth stars,control,083m06x50y58,previous filter,F146,all,598,0.99,4.3,7.8,32.5
+truth stars,control,083m06x50y58,previous filter,F158,all,651,0.9862,5.1,11.0,34.1
+truth stars,control,083m06x50y58,previous filter,F213,all,582,0.9639,4.0,6.5,31.5
+truth stars,science,083m06x39y56,Gaia,F062,all,21,1.0,12.6,15.2,40.3
+truth stars,science,083m06x39y56,Gaia,F106,all,7,1.0,10.5,17.7,20.2
+truth stars,science,083m06x39y56,previous filter,F106,all,20,1.0,20.1,26.9,47.2
+truth stars,science,083m06x39y56,previous filter,F146,all,117,0.8632,54.1,78.5,142.4
+truth stars,science,083m06x39y56,previous filter,F158,all,161,0.9317,29.5,43.4,92.5
+truth stars,science,083m06x39y56,previous filter,F213,all,155,0.9806,27.3,37.4,69.9
+truth stars,science,083m06x39y57,Gaia,F062,all,18,0.9444,14.4,15.4,28.1
+truth stars,science,083m06x39y57,previous filter,F106,all,12,1.0,32.4,38.6,53.4
+truth stars,science,083m06x39y57,previous filter,F146,all,68,0.9853,26.9,36.9,71.8
+truth stars,science,083m06x39y57,previous filter,F158,all,82,1.0,26.0,36.1,84.2
+truth stars,science,083m06x39y57,previous filter,F213,all,94,0.9894,23.2,27.8,60.2
+truth stars,science,083m06x40y56,Gaia,F062,all,44,1.0,14.3,18.4,26.9
+truth stars,science,083m06x40y56,Gaia,F106,all,4,1.0,12.5,16.1,16.7
+truth stars,science,083m06x40y56,previous filter,F106,all,22,0.9545,18.3,31.4,61.5
+truth stars,science,083m06x40y56,previous filter,F146,all,112,0.5268,32.2,50.0,119.6
+truth stars,science,083m06x40y56,previous filter,F158,all,107,0.9346,38.5,52.0,109.0
+truth stars,science,083m06x40y56,previous filter,F213,all,120,0.7917,23.0,33.1,80.4
+truth stars,science,083m06x40y57,Gaia,F062,all,62,0.9677,16.7,25.5,75.7
+truth stars,science,083m06x40y57,Gaia,F106,all,5,1.0,24.6,24.9,31.7
+truth stars,science,083m06x40y57,previous filter,F106,all,21,1.0,23.3,30.6,61.9
+truth stars,science,083m06x40y57,previous filter,F146,all,141,0.1844,45.2,76.7,134.0
+truth stars,science,083m06x40y57,previous filter,F158,all,117,0.9487,34.3,41.4,80.8
+truth stars,science,083m06x40y57,previous filter,F213,all,132,0.8485,21.5,28.5,60.0
+truth stars,science,083m06x41y56,Gaia,F062,all,19,1.0,13.5,18.4,35.5
+truth stars,science,083m06x41y56,Gaia,F106,all,8,0.875,34.7,40.9,113.4
+truth stars,science,083m06x41y56,previous filter,F106,all,15,1.0,35.7,46.8,83.6
+truth stars,science,083m06x41y56,previous filter,F146,all,79,0.6835,48.4,66.8,146.3
+truth stars,science,083m06x41y56,previous filter,F158,all,74,0.8919,32.7,45.2,83.6
+truth stars,science,083m06x41y56,previous filter,F213,all,105,0.2095,32.1,68.1,167.3
+truth stars,science,083m06x41y57,Gaia,F062,all,21,1.0,18.6,25.8,41.7
+truth stars,science,083m06x41y57,Gaia,F106,all,10,1.0,35.0,49.7,69.0
+truth stars,science,083m06x41y57,previous filter,F106,all,19,0.9474,42.8,66.6,105.6
+truth stars,science,083m06x41y57,previous filter,F146,all,79,0.9494,42.5,53.7,89.8
+truth stars,science,083m06x41y57,previous filter,F158,all,84,0.9524,43.8,53.7,89.6
+truth stars,science,083m06x41y57,previous filter,F213,all,108,0.4815,36.8,54.2,124.2
+truth stars,control,all,Gaia,F062,all,147,0.9864,11.0,14.4,30.8
+truth stars,control,all,Gaia,F062,zone good,134,1.0,11.1,14.5,30.5
+truth stars,control,all,Gaia,F062,zone not good,13,0.8462,9.2,12.7,28.8
+truth stars,control,all,Gaia,F062,within 100 px of an input edge,28,0.9643,9.8,14.5,32.0
+truth stars,control,all,Gaia,F062,farther than 100 px,119,0.9916,11.1,14.4,29.4
+truth stars,control,all,Gaia,F106,all,125,1.0,12.9,15.8,40.3
+truth stars,control,all,Gaia,F106,zone good,121,1.0,13.4,15.9,41.2
+truth stars,control,all,Gaia,F106,zone not good,4,1.0,9.9,11.2,24.9
+truth stars,control,all,Gaia,F106,within 100 px of an input edge,25,1.0,14.0,18.5,40.3
+truth stars,control,all,Gaia,F106,farther than 100 px,100,1.0,12.9,15.4,37.2
+truth stars,control,all,previous filter,F106,all,960,1.0,5.0,8.1,33.8
+truth stars,control,all,previous filter,F106,zone good,894,1.0,5.1,8.1,32.5
+truth stars,control,all,previous filter,F106,zone not good,66,1.0,4.8,8.4,43.5
+truth stars,control,all,previous filter,F106,within 100 px of an input edge,226,1.0,5.1,8.2,31.8
+truth stars,control,all,previous filter,F106,farther than 100 px,734,1.0,5.0,8.1,34.0
+truth stars,control,all,previous filter,F146,all,2292,0.9952,3.5,5.9,30.9
+truth stars,control,all,previous filter,F146,zone good,2185,0.995,3.5,5.9,30.6
+truth stars,control,all,previous filter,F146,zone not good,107,1.0,3.5,5.5,36.3
+truth stars,control,all,previous filter,F146,within 100 px of an input edge,526,0.9924,3.7,5.8,32.6
+truth stars,control,all,previous filter,F146,farther than 100 px,1766,0.996,3.5,5.9,30.7
+truth stars,control,all,previous filter,F158,all,2502,0.9876,4.0,7.1,33.8
+truth stars,control,all,previous filter,F158,zone good,2376,0.9882,4.0,7.2,33.5
+truth stars,control,all,previous filter,F158,zone not good,126,0.9762,3.9,6.4,38.3
+truth stars,control,all,previous filter,F158,within 100 px of an input edge,579,0.9724,4.3,7.9,32.4
+truth stars,control,all,previous filter,F158,farther than 100 px,1923,0.9922,3.9,6.9,33.9
+truth stars,control,all,previous filter,F213,all,2344,0.9445,3.7,6.0,30.8
+truth stars,control,all,previous filter,F213,zone good,2212,0.9476,3.7,5.9,30.1
+truth stars,control,all,previous filter,F213,zone not good,132,0.8939,3.8,6.9,39.1
+truth stars,control,all,previous filter,F213,within 100 px of an input edge,537,0.9497,3.8,6.3,32.3
+truth stars,control,all,previous filter,F213,farther than 100 px,1807,0.943,3.7,5.8,30.5
+truth stars,science,all,Gaia,F062,all,185,0.9838,14.9,19.6,42.2
+truth stars,science,all,Gaia,F062,zone good,94,0.9894,14.2,16.8,34.8
+truth stars,science,all,Gaia,F062,zone not good,91,0.978,16.2,23.2,60.9
+truth stars,science,all,Gaia,F062,within 100 px of an input edge,35,1.0,14.6,17.5,50.9
+truth stars,science,all,Gaia,F062,farther than 100 px,150,0.98,15.0,19.8,42.1
+truth stars,science,all,Gaia,F106,all,34,0.9706,20.8,31.1,70.3
+truth stars,science,all,Gaia,F106,zone good,15,1.0,10.5,18.2,27.5
+truth stars,science,all,Gaia,F106,zone not good,19,0.9474,32.4,43.3,79.7
+truth stars,science,all,Gaia,F106,within 100 px of an input edge,8,1.0,21.1,26.5,31.6
+truth stars,science,all,Gaia,F106,farther than 100 px,26,0.9615,20.8,37.6,72.2
+truth stars,science,all,previous filter,F106,all,109,0.9817,29.0,39.0,76.8
+truth stars,science,all,previous filter,F106,zone good,69,0.9855,21.7,29.6,56.8
+truth stars,science,all,previous filter,F106,zone not good,40,0.975,37.4,51.5,93.7
+truth stars,science,all,previous filter,F106,within 100 px of an input edge,21,1.0,21.6,40.1,91.1
+truth stars,science,all,previous filter,F106,farther than 100 px,88,0.9773,29.1,37.4,72.2
+truth stars,science,all,previous filter,F146,all,596,0.6409,39.3,60.7,127.3
+truth stars,science,all,previous filter,F146,zone good,149,0.7047,22.6,29.7,63.3
+truth stars,science,all,previous filter,F146,zone not good,447,0.6197,50.4,68.5,142.4
+truth stars,science,all,previous filter,F146,within 100 px of an input edge,94,0.5957,44.1,72.1,122.0
+truth stars,science,all,previous filter,F146,farther than 100 px,502,0.6494,38.8,58.3,135.5
+truth stars,science,all,previous filter,F158,all,625,0.9424,33.4,45.3,96.6
+truth stars,science,all,previous filter,F158,zone good,301,0.9635,28.9,39.2,94.9
+truth stars,science,all,previous filter,F158,zone not good,324,0.9228,38.8,50.8,98.4
+truth stars,science,all,previous filter,F158,within 100 px of an input edge,107,0.9159,37.2,53.2,115.9
+truth stars,science,all,previous filter,F158,farther than 100 px,518,0.9479,33.1,44.7,95.0
+truth stars,science,all,previous filter,F213,all,714,0.7367,25.1,34.1,83.2
+truth stars,science,all,previous filter,F213,zone good,470,0.9851,23.4,31.4,68.9
+truth stars,science,all,previous filter,F213,zone not good,244,0.2582,43.1,67.1,166.5
+truth stars,science,all,previous filter,F213,within 100 px of an input edge,108,0.6574,27.4,34.6,102.3
+truth stars,science,all,previous filter,F213,farther than 100 px,606,0.7508,24.8,33.8,83.2
+catalogued at S/N >= 5,control,all,Gaia,F062,mag < 19,53,0.9811,12.3,19.0,34.7
+catalogued at S/N >= 5,control,all,Gaia,F062,19 <= mag < 21,93,1.0,9.7,13.1,22.8
+catalogued at S/N >= 5,control,all,Gaia,F062,21 <= mag < 23,3,1.0,16.4,16.9,17.7
+catalogued at S/N >= 5,control,all,Gaia,F062,23 <= mag < 99,0,,,,
+catalogued at S/N >= 5,control,all,Gaia,F106,mag < 19,124,0.9677,11.6,15.4,27.7
+catalogued at S/N >= 5,control,all,Gaia,F106,19 <= mag < 21,26,1.0,14.0,16.0,49.2
+catalogued at S/N >= 5,control,all,Gaia,F106,21 <= mag < 23,0,,,,
+catalogued at S/N >= 5,control,all,Gaia,F106,23 <= mag < 99,0,,,,
+catalogued at S/N >= 5,control,all,previous filter,F106,mag < 19,130,0.9846,9.0,15.5,44.8
+catalogued at S/N >= 5,control,all,previous filter,F106,19 <= mag < 21,217,1.0,4.3,6.6,23.5
+catalogued at S/N >= 5,control,all,previous filter,F106,21 <= mag < 23,448,0.9978,4.3,7.2,34.0
+catalogued at S/N >= 5,control,all,previous filter,F106,23 <= mag < 99,434,0.977,7.5,13.1,40.7
+catalogued at S/N >= 5,control,all,previous filter,F146,mag < 19,264,0.9735,10.0,18.6,43.8
+catalogued at S/N >= 5,control,all,previous filter,F146,19 <= mag < 21,501,0.986,4.0,5.8,27.4
+catalogued at S/N >= 5,control,all,previous filter,F146,21 <= mag < 23,1071,0.9767,2.9,4.7,31.9
+catalogued at S/N >= 5,control,all,previous filter,F146,23 <= mag < 99,2441,0.8931,4.8,8.6,42.5
+catalogued at S/N >= 5,control,all,previous filter,F158,mag < 19,324,0.9815,13.0,22.1,47.7
+catalogued at S/N >= 5,control,all,previous filter,F158,19 <= mag < 21,556,0.9784,3.5,5.0,23.6
+catalogued at S/N >= 5,control,all,previous filter,F158,21 <= mag < 23,1151,0.9635,3.4,5.6,33.0
+catalogued at S/N >= 5,control,all,previous filter,F158,23 <= mag < 99,1625,0.8923,6.8,17.5,45.7
+catalogued at S/N >= 5,control,all,previous filter,F213,mag < 19,309,0.9871,8.8,19.9,39.2
+catalogued at S/N >= 5,control,all,previous filter,F213,19 <= mag < 21,620,0.9097,3.2,4.4,23.4
+catalogued at S/N >= 5,control,all,previous filter,F213,21 <= mag < 23,1186,0.8862,3.2,4.9,28.5
+catalogued at S/N >= 5,control,all,previous filter,F213,23 <= mag < 99,1845,0.5355,7.7,23.8,52.9
+catalogued at S/N >= 5,science,all,Gaia,F062,mag < 19,100,0.94,16.2,24.4,78.6
+catalogued at S/N >= 5,science,all,Gaia,F062,19 <= mag < 21,98,0.9796,14.1,19.0,36.0
+catalogued at S/N >= 5,science,all,Gaia,F062,21 <= mag < 23,12,1.0,18.3,21.9,33.4
+catalogued at S/N >= 5,science,all,Gaia,F062,23 <= mag < 99,0,,,,
+catalogued at S/N >= 5,science,all,Gaia,F106,mag < 19,181,0.9282,24.5,34.6,72.8
+catalogued at S/N >= 5,science,all,Gaia,F106,19 <= mag < 21,1,0.0,168.1,168.1,168.1
+catalogued at S/N >= 5,science,all,Gaia,F106,21 <= mag < 23,0,,,,
+catalogued at S/N >= 5,science,all,Gaia,F106,23 <= mag < 99,0,,,,
+catalogued at S/N >= 5,science,all,previous filter,F106,mag < 19,363,0.8843,29.1,40.2,79.2
+catalogued at S/N >= 5,science,all,previous filter,F106,19 <= mag < 21,102,0.5882,40.2,51.2,118.0
+catalogued at S/N >= 5,science,all,previous filter,F106,21 <= mag < 23,31,0.7097,36.8,51.7,94.1
+catalogued at S/N >= 5,science,all,previous filter,F106,23 <= mag < 99,17,0.8235,22.0,29.6,54.1
+catalogued at S/N >= 5,science,all,previous filter,F146,mag < 19,341,0.6188,34.4,49.9,122.1
+catalogued at S/N >= 5,science,all,previous filter,F146,19 <= mag < 21,521,0.4242,49.0,69.4,145.4
+catalogued at S/N >= 5,science,all,previous filter,F146,21 <= mag < 23,439,0.4943,45.0,64.9,131.7
+catalogued at S/N >= 5,science,all,previous filter,F146,23 <= mag < 99,343,0.6093,47.3,62.5,144.3
+catalogued at S/N >= 5,science,all,previous filter,F158,mag < 19,778,0.8213,39.2,50.3,94.6
+catalogued at S/N >= 5,science,all,previous filter,F158,19 <= mag < 21,266,0.7744,34.8,53.0,95.1
+catalogued at S/N >= 5,science,all,previous filter,F158,21 <= mag < 23,221,0.7104,36.6,46.9,93.7
+catalogued at S/N >= 5,science,all,previous filter,F158,23 <= mag < 99,73,0.7671,50.6,65.1,109.5
+catalogued at S/N >= 5,science,all,previous filter,F213,mag < 19,780,0.7064,25.2,36.1,79.5
+catalogued at S/N >= 5,science,all,previous filter,F213,19 <= mag < 21,488,0.4549,28.3,39.7,124.9
+catalogued at S/N >= 5,science,all,previous filter,F213,21 <= mag < 23,371,0.6442,29.7,39.5,99.8
+catalogued at S/N >= 5,science,all,previous filter,F213,23 <= mag < 99,174,0.6264,35.4,47.8,154.0

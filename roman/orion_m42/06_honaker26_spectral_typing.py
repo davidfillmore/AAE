@@ -432,7 +432,7 @@ def fit_honaker26_candidates(tb_xm: pd.DataFrame, df_all: pd.DataFrame, ext_55: 
         if not has_106:
             # 31 F106-dropout red candidates: 1 measured NIR color + F106 lower limit -> distinct class!
             cls = "F106_Dropout_Red_PMO"
-            # For F106-dropouts, adopt fiducial 0.5*A_V,cloud capped by best-fit A_V for M_F213,0 reporting
+            # M_F213,0 of F106-dropouts uses the best-fit A_V, which one color and a limit do not constrain
             av_for_m = avy_best
         else:
             # Check reddening-free Q_YHK index relative to M7-L0 slope (k_106_158 / k_158_213 = 2.177):

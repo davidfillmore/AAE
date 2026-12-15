@@ -16,6 +16,8 @@ dependencies:
   - photutils
   - reproject
   - astroquery
+  - fsspec
+  - aiohttp
   - asdf
   - asdf-astropy
   - gwcs

@@ -1,0 +1,154 @@
+source_id,tile,ra,dec,x_gaia,y_gaia,is_bd_h2o_cand,is_pmo_dropout_cand,mag_F213,status_F062,status_F106,status_F146,status_F158,status_F213,status_tier_b_filters,status_tier_a_filters
+216,083m06x39y56,83.895036,-5.447364,1986.977551,2429.801623,True,False,18.392595,good,good,bad,bad,good,bad,bad
+229,083m06x39y56,83.877898,-5.449384,3104.130937,2299.043362,True,False,18.355979,good,good,bad,good,good,good,bad
+262,083m06x39y56,83.895482,-5.454717,1958.601247,1948.355686,True,False,18.965260,good,good,bad,bad,good,bad,bad
+775,083m06x40y57,83.800502,-5.352122,3339.947344,3872.580007,False,True,20.642136,good,good,good,good,good,good,good
+799,083m06x41y57,83.733358,-5.382442,2918.823760,1892.627453,False,True,22.928589,unverified,mixed,bad,bad,bad,bad,bad
+900,083m06x41y57,83.724811,-5.366563,3474.648576,2932.756471,False,True,22.696522,unverified,bad,bad,bad,bad,bad,bad
+936,083m06x40y56,83.815259,-5.458605,2387.240655,1700.607984,False,True,21.377543,good,good,bad,bad,mixed,bad,bad
+946,083m06x41y56,83.726066,-5.465775,3400.379278,1237.912216,False,True,23.591405,unverified,unverified,bad,unverified,bad,bad,bad
+965,083m06x41y56,83.727023,-5.465255,3338.007391,1271.908540,False,True,23.192749,unverified,unverified,bad,unverified,bad,bad,bad
+974,083m06x41y56,83.727787,-5.467273,3288.359183,1139.722810,True,True,23.248365,unverified,unverified,bad,unverified,bad,bad,bad
+978,083m06x41y56,83.719210,-5.469231,3847.434624,1012.196055,True,False,23.268234,unverified,unverified,bad,unverified,bad,bad,bad
+980,083m06x41y56,83.720241,-5.469221,3780.235048,1012.775896,True,False,23.969194,unverified,unverified,bad,unverified,bad,bad,bad
+981,083m06x39y56,83.882876,-5.430671,2777.939918,3523.613923,False,True,21.857406,good,good,good,good,good,good,good
+983,083m06x39y56,83.891189,-5.430315,2236.079067,3546.225770,False,True,21.215007,good,good,good,good,good,good,good
+1033,083m06x39y57,83.868414,-5.390023,3716.709029,1385.937252,False,True,21.148442,good,good,good,good,good,good,good
+1040,083m06x41y56,83.717405,-5.457184,3964.150795,1800.897822,False,True,21.488274,unverified,unverified,bad,unverified,bad,bad,bad
+1067,083m06x39y56,83.900929,-5.466479,1604.762148,1177.883399,True,True,21.094129,good,good,bad,bad,good,bad,bad
+1079,083m06x39y56,83.892179,-5.467494,2175.127250,1112.222825,False,True,22.747116,good,good,bad,bad,good,bad,bad
+1089,083m06x39y56,83.884442,-5.464607,2679.077181,1301.890341,False,True,21.248505,good,good,bad,bad,good,bad,bad
+1093,083m06x39y56,83.870198,-5.464242,3607.328272,1327.043049,False,True,21.677067,no coverage,good,bad,good,good,no coverage,bad
+1129,083m06x39y56,83.877448,-5.435307,3132.142484,3220.625189,False,True,21.155670,good,good,bad,good,good,good,bad
+1132,083m06x39y56,83.910123,-5.449326,1003.892061,2299.987747,True,True,20.812689,good,good,bad,bad,good,bad,bad
+1136,083m06x39y56,83.884304,-5.446368,2686.364686,2495.945212,False,True,22.111355,good,good,bad,good,good,good,bad
+1139,083m06x39y56,83.875865,-5.445355,3236.232365,2562.969336,True,False,19.723973,good,good,bad,good,good,good,bad
+1140,083m06x39y56,83.879270,-5.444784,3014.292350,2600.032439,False,True,20.542905,good,good,bad,good,good,good,bad
+1141,083m06x39y56,83.883781,-5.443816,2720.198124,2663.006236,False,True,21.082516,good,good,bad,good,good,good,bad
+1146,083m06x39y56,83.890379,-5.441381,2289.960453,2821.852155,False,True,21.925146,good,good,bad,bad,good,bad,bad
+1149,083m06x39y56,83.886894,-5.439829,2516.892308,2923.775188,False,True,22.093694,good,good,bad,good,good,good,bad
+1157,083m06x39y56,83.876295,-5.436132,3207.334722,3166.679546,False,True,21.731966,good,good,bad,good,good,good,bad
+1159,083m06x39y56,83.874738,-5.450306,3310.167836,2238.973464,False,True,21.290440,good,good,bad,good,good,good,bad
+1167,083m06x39y56,83.868659,-5.459493,3707.213949,1638.039633,True,False,19.450733,no coverage,good,bad,good,good,no coverage,bad
+1169,083m06x39y56,83.877070,-5.459318,3159.033032,1648.764125,False,True,21.598163,no coverage,good,bad,good,good,no coverage,bad
+1170,083m06x39y56,83.882610,-5.458168,2797.875027,1723.584844,True,True,21.159101,good,good,bad,bad,good,bad,bad
+1176,083m06x39y56,83.894622,-5.455552,2014.723723,1893.783172,False,True,21.297346,good,good,bad,bad,good,bad,bad
+1183,083m06x39y56,83.895524,-5.454465,1955.858716,1964.892350,False,True,22.288647,good,good,bad,bad,good,bad,bad
+1188,083m06x39y56,83.892652,-5.452465,2142.838613,2096.025035,False,True,22.705167,good,good,bad,bad,good,bad,bad
+1190,083m06x39y56,83.909848,-5.451783,1022.070946,2139.158737,False,True,22.526041,good,good,bad,bad,good,bad,bad
+1234,083m06x40y57,83.790977,-5.393239,3964.241787,1181.609213,False,True,21.086678,unverified,unverified,bad,unverified,bad,bad,bad
+1270,083m06x41y57,83.756156,-5.350286,1430.301527,3996.113376,False,True,21.242400,good,unverified,good,good,good,unverified,unverified
+1281,083m06x40y56,83.829860,-5.460115,1435.804134,1600.581679,False,True,21.087340,good,good,good,good,good,good,good
+1299,083m06x40y56,83.830184,-5.451753,1414.003251,2147.954562,False,True,20.951138,good,good,good,good,good,good,good
+1301,083m06x40y56,83.828481,-5.449545,1524.763698,2292.666958,False,True,20.208253,good,good,good,good,good,good,good
+1424,083m06x39y56,83.863861,-5.443875,4018.427289,2660.867474,False,True,21.072711,good,good,bad,good,good,good,bad
+1453,083m06x41y56,83.727230,-5.470445,3324.933663,932.164418,False,True,23.606096,unverified,unverified,bad,unverified,bad,bad,bad
+1466,083m06x41y57,83.715550,-5.370500,4078.545346,2675.650115,False,True,21.433218,unverified,bad,bad,bad,bad,bad,bad
+1495,083m06x41y57,83.715121,-5.354928,4105.353743,3695.098040,False,True,22.457726,unverified,mixed,bad,bad,bad,bad,bad
+1519,083m06x39y56,83.862120,-5.456034,4133.047468,1865.065159,False,True,22.864733,good,good,bad,good,good,good,bad
+1523,083m06x41y56,83.715394,-5.471513,4096.286896,863.067767,True,False,23.575505,unverified,unverified,bad,unverified,bad,bad,bad
+1547,083m06x39y56,83.897621,-5.471628,1820.849645,841.092456,False,True,21.528468,good,good,bad,bad,good,bad,bad
+1571,083m06x39y56,83.913074,-5.454564,812.070679,1956.822784,True,True,22.592006,good,good,bad,bad,good,bad,bad
+1576,083m06x41y57,83.713748,-5.391392,4197.577310,1308.076885,False,True,21.828370,unverified,bad,bad,bad,bad,bad,bad
+1590,083m06x41y57,83.713493,-5.394717,4214.453615,1090.421135,False,True,21.353133,unverified,bad,bad,bad,bad,bad,bad
+1603,083m06x41y57,83.713179,-5.389910,4234.564360,1405.141252,False,True,22.651804,unverified,bad,bad,bad,bad,bad,bad
+1614,083m06x39y56,83.897181,-5.472925,1849.652278,756.260566,False,True,22.436065,good,good,bad,bad,good,bad,bad
+1672,083m06x39y57,83.904737,-5.345332,1344.833251,4308.514796,False,True,22.955773,good,good,mixed,bad,good,bad,bad
+1684,083m06x41y57,83.711854,-5.348336,4317.821413,4126.846498,False,True,21.321230,unverified,mixed,bad,bad,bad,bad,bad
+1699,083m06x39y56,83.859035,-5.456131,4334.076082,1858.977461,False,True,21.026445,no coverage,good,bad,good,good,no coverage,bad
+1716,083m06x41y57,83.711225,-5.355863,4359.359318,3634.120666,False,True,23.388648,unverified,bad,bad,bad,bad,bad,bad
+1719,083m06x40y56,83.842087,-5.447843,637.906823,2402.967133,False,True,22.009531,good,good,good,good,good,good,good
+1724,083m06x41y56,83.716919,-5.475009,3997.210224,634.075461,False,True,22.170300,unverified,unverified,bad,unverified,bad,bad,bad
+1769,083m06x41y56,83.710484,-5.471171,4416.220476,885.798551,True,True,23.576752,unverified,unverified,bad,unverified,bad,bad,bad
+1770,083m06x41y57,83.714537,-5.343860,4142.578441,4419.708397,False,True,23.204854,unverified,mixed,bad,bad,bad,bad,bad
+1807,083m06x41y57,83.709891,-5.402933,4449.792776,552.840830,False,True,23.315375,unverified,bad,bad,bad,bad,bad,bad
+1822,083m06x41y57,83.709585,-5.386750,4468.566507,1612.256661,False,True,21.536447,unverified,bad,bad,bad,bad,bad,bad
+1832,083m06x41y57,83.709347,-5.353473,4481.605946,3790.744959,False,True,22.897015,unverified,mixed,bad,bad,bad,bad,bad
+1835,083m06x41y56,83.709439,-5.464599,4483.821754,1316.084760,False,True,21.794161,no coverage,unverified,bad,unverified,bad,no coverage,bad
+1863,083m06x41y57,83.770727,-5.365529,481.805487,2997.128213,False,True,22.632222,good,mixed,good,mixed,good,mixed,mixed
+1868,083m06x39y57,83.900501,-5.342042,1620.635357,4524.296292,False,True,22.154113,good,good,mixed,bad,good,bad,bad
+1887,083m06x40y56,83.844954,-5.476996,453.666751,494.223337,False,True,21.045779,good,good,good,good,good,good,good
+1898,083m06x40y56,83.798756,-5.477951,3464.410041,435.462535,False,True,20.765095,good,good,good,good,good,good,good
+1901,083m06x39y57,83.918742,-5.343480,431.711005,4428.563045,False,True,21.500056,good,good,mixed,bad,good,bad,bad
+1921,083m06x41y57,83.707774,-5.362696,4584.837118,3187.029469,False,True,21.691245,unverified,bad,bad,bad,bad,bad,bad
+1929,083m06x41y56,83.707712,-5.439948,4594.570026,2929.881840,False,True,23.257310,unverified,unverified,mixed,no coverage,bad,no coverage,no coverage
+1934,083m06x39y57,83.919225,-5.355562,401.456902,3637.511210,False,True,22.718598,good,good,mixed,bad,good,bad,bad
+1953,083m06x41y56,83.711491,-5.478849,4351.180705,383.097638,False,True,21.545610,unverified,unverified,unverified,unverified,unverified,unverified,unverified
+1982,083m06x41y56,83.716989,-5.413791,3988.009416,4641.598492,False,True,23.025910,unverified,unverified,mixed,no coverage,bad,no coverage,no coverage
+1984,083m06x41y57,83.772618,-5.350567,357.346379,3976.528406,False,True,21.356046,good,mixed,good,mixed,good,mixed,mixed
+2035,083m06x41y56,83.706311,-5.452380,4686.807187,2116.169174,True,False,24.018564,unverified,unverified,bad,unverified,bad,bad,bad
+2050,083m06x40y56,83.779751,-5.473586,4702.521295,722.663662,False,True,22.339689,good,good,good,good,good,good,good
+2067,083m06x40y56,83.814771,-5.412593,2415.099414,4712.742485,False,True,20.243404,good,good,bad,good,good,good,bad
+2069,083m06x41y57,83.705839,-5.398900,4713.603383,817.105004,False,True,21.696570,unverified,bad,bad,bad,bad,bad,bad
+2085,083m06x41y57,83.705751,-5.402637,4719.625855,572.528777,False,True,23.941077,unverified,bad,bad,bad,bad,bad,bad
+2109,083m06x40y56,83.779172,-5.477153,4740.551522,489.230150,False,True,20.894093,good,good,good,good,good,good,good
+2118,083m06x41y56,83.705306,-5.463108,4753.046612,1413.945956,True,False,22.713288,no coverage,unverified,bad,no coverage,bad,no coverage,no coverage
+2123,083m06x41y57,83.713397,-5.338622,4216.523196,4762.686388,True,False,22.491839,unverified,mixed,bad,bad,bad,bad,bad
+2125,083m06x40y57,83.800117,-5.407692,3369.741475,234.725308,False,True,20.650556,unverified,unverified,bad,unverified,bad,bad,bad
+2163,083m06x40y56,83.821425,-5.481834,1987.455119,179.433837,False,True,21.208420,good,good,bad,no coverage,mixed,no coverage,no coverage
+2168,083m06x41y56,83.775574,-5.464208,173.940316,1336.881524,False,True,21.917364,unverified,unverified,bad,bad,bad,bad,bad
+2173,083m06x40y56,83.849383,-5.428567,160.670641,3664.253180,True,True,20.864063,good,good,bad,good,good,good,bad
+2177,083m06x39y56,83.898077,-5.482100,1792.142590,155.493387,False,True,20.956766,no coverage,good,bad,good,good,no coverage,bad
+2183,083m06x39y57,83.897304,-5.408839,1835.445170,151.638915,False,True,20.930434,good,good,good,good,good,good,good
+2193,083m06x40y56,83.822267,-5.482338,1932.621815,146.404353,False,True,20.511252,good,good,bad,no coverage,mixed,no coverage,no coverage
+2198,083m06x41y57,83.706327,-5.337084,4677.249098,4863.806162,False,True,21.140897,good,unverified,good,good,good,unverified,unverified
+2208,083m06x41y57,83.709396,-5.409451,4482.546784,126.197817,False,True,21.464034,unverified,bad,bad,bad,bad,bad,bad
+2254,083m06x41y57,83.702575,-5.348159,4922.605071,4139.033834,False,True,21.913102,good,unverified,good,good,good,unverified,unverified
+2278,083m06x41y57,83.742112,-5.335515,2344.549354,4964.060800,False,True,21.524176,good,unverified,good,good,good,unverified,unverified
+2633,083m06x41y57,83.720868,-5.379552,3732.662821,2082.700097,False,True,22.185902,unverified,bad,bad,bad,bad,bad,bad
+2680,083m06x39y56,83.867497,-5.425302,3779.747750,3876.462224,False,True,21.589257,good,good,bad,good,good,good,bad
+2693,083m06x39y56,83.879141,-5.448300,3023.040903,2369.902211,False,True,22.852821,good,good,bad,good,good,good,bad
+2695,083m06x39y56,83.886591,-5.445722,2537.246479,2538.036290,False,True,22.690568,good,good,bad,good,good,good,bad
+2713,083m06x39y57,83.904784,-5.354615,1342.702154,3700.805493,False,True,22.467061,good,good,mixed,bad,good,bad,bad
+2722,083m06x40y56,83.808296,-5.456362,2840.852443,1847.993681,False,True,22.629088,good,good,bad,bad,mixed,bad,bad
+2725,083m06x40y56,83.833042,-5.451364,1227.691087,2173.191581,False,True,22.495935,good,good,good,good,good,good,good
+2888,083m06x41y57,83.759918,-5.350059,1185.084321,4010.711254,False,True,21.570776,good,mixed,good,mixed,good,mixed,mixed
+2904,083m06x41y57,83.716141,-5.392763,4041.734605,1218.212610,False,True,22.542104,unverified,bad,bad,bad,bad,bad,bad
+2921,083m06x41y57,83.715789,-5.391830,4064.563711,1279.266001,False,True,22.887996,unverified,bad,bad,bad,bad,bad,bad
+2947,083m06x39y57,83.896657,-5.397478,1876.536777,895.419759,False,True,21.947877,good,good,good,good,good,good,good
+2961,083m06x39y57,83.911937,-5.348074,875.761912,4128.377426,False,True,23.175203,good,good,mixed,bad,good,bad,bad
+3002,083m06x39y57,83.913409,-5.354436,780.445483,3711.789911,False,True,22.835398,good,good,mixed,bad,good,bad,bad
+3005,083m06x41y57,83.766244,-5.389262,775.919273,1443.813717,False,True,22.725004,unverified,bad,bad,bad,bad,bad,bad
+3039,083m06x39y57,83.914140,-5.362423,733.566232,3188.837919,False,True,21.397138,good,good,mixed,bad,good,bad,bad
+3084,083m06x41y57,83.725865,-5.400942,3408.559852,682.099167,False,True,23.290207,unverified,mixed,bad,no coverage,bad,no coverage,no coverage
+3093,083m06x41y57,83.752448,-5.345231,1671.647378,4327.285324,False,True,22.270503,good,unverified,good,good,good,unverified,unverified
+3107,083m06x41y57,83.711380,-5.384869,4351.460972,1735.270216,False,True,23.471054,unverified,bad,bad,bad,bad,bad,bad
+3109,083m06x39y57,83.890559,-5.401329,2274.413749,643.844805,False,True,22.072558,good,good,good,good,good,good,good
+3121,083m06x39y57,83.916022,-5.359205,610.568888,3399.346393,False,True,22.954552,good,good,mixed,bad,good,bad,bad
+3124,083m06x39y57,83.895336,-5.344031,1957.540912,4394.519110,False,True,21.987237,good,good,mixed,bad,good,bad,bad
+3153,083m06x41y56,83.769489,-5.418097,566.776244,4355.904191,False,True,21.016316,unverified,unverified,unverified,unverified,bad,bad,bad
+3155,083m06x39y57,83.906544,-5.402550,1232.616279,562.523777,False,True,22.206988,good,good,good,good,good,good,good
+3170,083m06x39y56,83.856949,-5.449797,4469.472089,2273.815430,False,True,22.095016,good,good,bad,good,good,good,bad
+3172,083m06x39y56,83.856919,-5.439983,4470.513373,2916.244157,False,True,21.781340,good,good,bad,good,good,good,bad
+3189,083m06x41y56,83.741163,-5.476940,2417.436470,505.952631,False,True,21.533415,unverified,unverified,bad,bad,bad,bad,bad
+3199,083m06x39y56,83.901172,-5.415671,1584.002272,4504.028589,False,True,22.562456,good,good,good,good,good,good,good
+3200,083m06x41y57,83.751865,-5.342526,1709.402046,4504.416901,False,True,21.751588,good,unverified,good,good,good,unverified,unverified
+3208,083m06x41y57,83.717422,-5.342400,3954.429604,4515.091215,False,True,22.256991,unverified,mixed,bad,bad,bad,bad,bad
+3211,083m06x39y57,83.912578,-5.403791,839.445913,480.744228,False,True,22.901558,good,good,good,good,good,good,good
+3232,083m06x39y57,83.855596,-5.385760,4551.795196,1666.065823,False,True,21.324180,good,good,good,good,good,good,good
+3253,083m06x40y56,83.784460,-5.478105,4395.997972,426.509402,False,True,22.299473,good,good,good,good,good,good,good
+3347,083m06x40y57,83.779903,-5.368194,4683.929289,2822.017683,False,True,21.892019,good,bad,good,mixed,good,bad,bad
+3348,083m06x39y57,83.853502,-5.349029,4684.960881,4070.845436,False,True,21.589286,good,good,good,good,good,good,good
+3386,083m06x39y57,83.901063,-5.406957,1590.274516,274.498409,False,True,21.589880,good,good,good,good,good,good,good
+3389,083m06x41y57,83.705590,-5.354144,4726.519895,3747.064249,False,True,22.946876,unverified,bad,bad,bad,bad,bad,bad
+3407,083m06x39y57,83.912274,-5.338600,852.863973,4748.625659,False,True,23.756702,good,good,mixed,bad,good,bad,bad
+3419,083m06x41y56,83.751306,-5.481114,1756.795036,232.017393,False,True,22.540308,unverified,unverified,bad,bad,bad,bad,bad
+3427,083m06x41y56,83.707449,-5.481373,4614.769506,218.158797,False,True,23.570886,unverified,unverified,no coverage,unverified,unverified,unverified,no coverage
+3430,083m06x40y56,83.836952,-5.481317,975.500073,212.032114,False,True,22.849519,good,good,good,good,good,good,good
+3431,083m06x39y57,83.898118,-5.338011,1775.602749,4788.384898,False,True,23.880939,good,good,mixed,bad,good,bad,bad
+3440,083m06x39y57,83.922406,-5.343400,192.883380,4433.439176,False,True,22.040581,good,good,mixed,bad,good,bad,bad
+3451,083m06x39y57,83.922613,-5.378466,182.870735,2137.755153,False,True,22.915132,good,good,mixed,bad,good,bad,bad
+3471,083m06x41y57,83.758389,-5.337350,1283.735045,4842.818669,False,True,22.116037,good,unverified,good,good,good,unverified,unverified
+3481,083m06x41y56,83.703835,-5.474761,4849.803438,651.251154,False,True,23.249585,unverified,unverified,no coverage,unverified,unverified,unverified,no coverage
+3486,083m06x39y57,83.910508,-5.336903,967.853256,4859.857604,False,True,23.477408,good,good,mixed,bad,good,bad,bad
+3511,083m06x40y56,83.776674,-5.474782,4903.167320,644.617374,False,True,22.725704,good,good,good,good,good,good,good
+3519,083m06x39y57,83.924120,-5.369696,83.736030,2711.776733,False,True,22.892316,good,good,mixed,bad,good,bad,bad
+3520,083m06x39y57,83.907761,-5.336042,1146.813803,4916.436695,False,True,20.934612,good,good,mixed,bad,good,bad,bad
+3524,083m06x39y57,83.924216,-5.360451,76.567172,3317.024705,False,True,22.052125,good,good,mixed,bad,good,bad,bad
+3525,083m06x40y56,83.782732,-5.483488,4509.069842,74.196098,False,True,22.199780,good,good,good,good,good,good,good
+3546,083m06x40y56,83.838774,-5.483877,856.990094,44.264349,False,True,21.626266,good,good,good,good,good,good,good
+3561,083m06x41y56,83.773167,-5.484352,332.434029,18.387333,False,True,21.937931,unverified,unverified,unverified,unverified,unverified,unverified,unverified
+4057,083m06x39y56,83.870989,-5.430732,3552.657611,3520.682899,False,True,21.579958,good,good,bad,good,good,good,bad
+4368,083m06x41y56,83.748616,-5.479142,1931.935367,361.251693,False,True,23.083072,unverified,unverified,bad,bad,bad,bad,bad
+4391,083m06x40y56,83.813044,-5.479884,2533.435925,307.787006,False,True,22.720381,good,good,bad,bad,mixed,bad,bad
+4479,083m06x41y57,83.727549,-5.409690,3299.512666,109.294398,False,True,23.443240,unverified,bad,bad,bad,bad,bad,bad

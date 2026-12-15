@@ -507,20 +507,41 @@ def calibrate_aperture_correction(
     }
 
 
-def process_tile(tile: str, gaia_df: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
-    """Process one 5000x5000 skycell across all 5 bands."""
+def load_tile_bands(tile: str) -> dict:
+    """Read data, err and WCS of the five L3 coadds of one skycell."""
+    raw = {}
+    for filt in FILTERS:
+        with asdf.open(get_l3_path(tile, filt), lazy_load=True, memmap=True) as af:
+            rom = af["roman"]
+            raw[filt] = {
+                "data": np.asarray(rom["data"], dtype=np.float32),
+                "err": np.asarray(rom["err"], dtype=np.float32),
+                "wcs": rom["meta"]["wcs"],
+            }
+    return raw
+
+
+def process_tile(tile: str, gaia_df: pd.DataFrame, raw_bands: dict | None = None) -> tuple[pd.DataFrame, dict]:
+    """Process one 5000x5000 skycell across all 5 bands.
+
+    ``raw_bands`` (``{filter: {"data", "err", "wcs"}}``) replaces the on-disk coadds, so that the identical
+    code path can be run on images with injected sources (review reanalysis, scripts 09+).
+    """
     t0 = time.time()
-    print(f"\n[Tile {tile} — {TILE_LABELS[tile]}] Loading 5 L3 coadds...")
+    print(f"\n[Tile {tile} — {TILE_LABELS.get(tile, tile)}] Loading 5 L3 coadds...")
 
     # Load all 5 bands for this tile (data + err + wcs only; ~500 MB total)
     bands = {}
     for filt in FILTERS:
-        p = get_l3_path(tile, filt)
-        with asdf.open(p, lazy_load=True, memmap=True) as af:
-            rom = af["roman"]
-            data = np.asarray(rom["data"], dtype=np.float32)
-            err = np.asarray(rom["err"], dtype=np.float32)
-            wcs = rom["meta"]["wcs"]
+        if raw_bands is not None:
+            data, err, wcs = raw_bands[filt]["data"], raw_bands[filt]["err"], raw_bands[filt]["wcs"]
+        else:
+            p = get_l3_path(tile, filt)
+            with asdf.open(p, lazy_load=True, memmap=True) as af:
+                rom = af["roman"]
+                data = np.asarray(rom["data"], dtype=np.float32)
+                err = np.asarray(rom["err"], dtype=np.float32)
+                wcs = rom["meta"]["wcs"]
         bkg = fast_nebular_background(data)
         resid = np.where(np.isfinite(data), data - bkg, np.nan).astype(np.float32)
         rms = estimate_local_rms(resid)
@@ -779,8 +800,32 @@ def process_tile(tile: str, gaia_df: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
     return df, astrom_report
 
 
-def deduplicate_and_enrich(df_all: pd.DataFrame, gaia_df: pd.DataFrame) -> pd.DataFrame:
-    """Deduplicate skycell overlap strips (~10\" overlap), cross-match Gaia DR3, and add Orion geometry columns."""
+def apply_global_aperture_scales(df_all: pd.DataFrame, global_ee: dict) -> pd.DataFrame:
+    """Put raw r=3 px aperture sums on the AB nJy scale with one aperture correction per filter."""
+    for filt in FILTERS:
+        g_scale = float(global_ee[filt]["scale_njy_per_mjysr"])
+        f_njy = df_all[f"flux3_raw_{filt}"].to_numpy() * g_scale
+        e_njy = df_all[f"err3_raw_{filt}"].to_numpy() * g_scale
+        cov = df_all[f"cov_{filt}"].to_numpy()
+        snr = np.where((e_njy > 0) & np.isfinite(f_njy), f_njy / e_njy, np.nan)
+        mag = np.where((f_njy > 0) & (snr >= 3.0), AB_ZP_NJY - 2.5 * np.log10(np.where(f_njy > 0, f_njy, 1.0)), np.nan)
+        emag = np.where((f_njy > 0) & (snr >= 3.0), 1.085736 / snr, np.nan)
+        lim3 = np.where((e_njy > 0) & np.isfinite(e_njy) & cov, AB_ZP_NJY - 2.5 * np.log10(3.0 * np.where(e_njy > 0, e_njy, 1.0)), np.nan)
+        df_all[f"flux_{filt}"] = f_njy
+        df_all[f"flux_err_{filt}"] = e_njy
+        df_all[f"snr_{filt}"] = snr
+        df_all[f"mag_{filt}"] = mag
+        df_all[f"mag_err_{filt}"] = emag
+        df_all[f"lim3_{filt}"] = lim3
+    return df_all
+
+
+def deduplicate_and_enrich(df_all: pd.DataFrame, gaia_df: pd.DataFrame, c35_locus: dict | None = None) -> pd.DataFrame:
+    """Deduplicate skycell overlap strips (~10\" overlap), cross-match Gaia DR3, and add Orion geometry columns.
+
+    ``c35_locus`` (``{filter: value}``) fixes the stellar concentration loci instead of re-deriving them, so a
+    control field or an injection run is classified with the science-field calibration.
+    """
     # Sort so higher number of covered+detected bands and farther from tile border wins in overlap strips
     edge_dist = np.minimum.reduce([
         df_all["x_gaia"].to_numpy(),
@@ -825,6 +870,8 @@ def deduplicate_and_enrich(df_all: pd.DataFrame, gaia_df: pd.DataFrame) -> pd.Da
         clean = (df[f"snr_{filt}"] >= 25) & (df[f"mag_{filt}"] >= 16.5) & (df[f"mag_{filt}"] <= 20.5) & (~df[f"sat_{filt}"])
         med_c = float(df.loc[clean, f"c35_{filt}"].median()) if np.any(clean) else 0.78
         mad_c = float(1.4826 * np.median(np.abs(df.loc[clean, f"c35_{filt}"].dropna() - med_c))) if np.any(clean) else 0.05
+        if c35_locus is not None:
+            med_c = float(c35_locus[filt])
         df[f"c35_locus_{filt}"] = med_c
         print(f"  [Morphology {filt}] Stellar C35 (r3/r5) locus = {med_c:.3f} +/- {mad_c:.3f}")
 
@@ -1007,20 +1054,7 @@ def main() -> None:
         global_ee[filt] = {"scale_njy_per_mjysr": g_scale, "ee_r3px": g_ee, "n_tiles_used": len(valid_scales)}
         print(f"  {filt}: global EE(r=0.165\") = {g_ee:.3f} (scale = {g_scale:.2f} nJy/(MJy/sr·px), from {len(valid_scales)} tiles)")
 
-        f_njy = df_all[f"flux3_raw_{filt}"].to_numpy() * g_scale
-        e_njy = df_all[f"err3_raw_{filt}"].to_numpy() * g_scale
-        cov = df_all[f"cov_{filt}"].to_numpy()
-        snr = np.where((e_njy > 0) & np.isfinite(f_njy), f_njy / e_njy, np.nan)
-        mag = np.where((f_njy > 0) & (snr >= 3.0), AB_ZP_NJY - 2.5 * np.log10(np.where(f_njy > 0, f_njy, 1.0)), np.nan)
-        emag = np.where((f_njy > 0) & (snr >= 3.0), 1.085736 / snr, np.nan)
-        lim3 = np.where((e_njy > 0) & np.isfinite(e_njy) & cov, AB_ZP_NJY - 2.5 * np.log10(3.0 * np.where(e_njy > 0, e_njy, 1.0)), np.nan)
-        df_all[f"flux_{filt}"] = f_njy
-        df_all[f"flux_err_{filt}"] = e_njy
-        df_all[f"snr_{filt}"] = snr
-        df_all[f"mag_{filt}"] = mag
-        df_all[f"mag_err_{filt}"] = emag
-        df_all[f"lim3_{filt}"] = lim3
-
+    df_all = apply_global_aperture_scales(df_all, global_ee)
     df_master = deduplicate_and_enrich(df_all, gaia_df)
 
     # Save full master catalog to Derived/ (external drive, never committed to Git)

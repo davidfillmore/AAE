@@ -44,8 +44,12 @@ warnings.filterwarnings("ignore", category=RuntimeWarning)
 TRAP_RA, TRAP_DEC = LANDMARKS["Trapezium (θ¹ Ori C)"]
 
 
-def select_substellar_candidates(df: pd.DataFrame, ext_55: dict) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame, dict]:
-    """Compute reddening-free Q_H2O index and select ultra-clean Tier A (H2O BD) & Tier B (deep F062-dropout PMO) candidates."""
+def select_substellar_candidates(df: pd.DataFrame, ext_55: dict, frozen: dict | None = None) -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame, dict]:
+    """Compute reddening-free Q_H2O index and select ultra-clean Tier A (H2O BD) & Tier B (deep F062-dropout PMO) candidates.
+
+    ``frozen`` (keys ``warm_ref_q0``, ``warm_ref_q_mad``) fixes the Q_H2O zero point to a previous calibration,
+    so a control field or an injection run is selected with the science-field thresholds.
+    """
     df = df.copy()
     q_h2o, beta = reddening_free_q_h2o(
         df["mag_F106"].to_numpy(),
@@ -86,6 +90,8 @@ def select_substellar_candidates(df: pd.DataFrame, ext_55: dict) -> tuple[pd.Dat
         warm_ref = clean_4nir & (df["mag_F213"] <= 18.5)
     q0 = float(df.loc[warm_ref, "q_h2o"].median())
     q_mad = float(1.4826 * np.median(np.abs(df.loc[warm_ref, "q_h2o"].dropna() - q0)))
+    if frozen is not None:
+        q0, q_mad = float(frozen["warm_ref_q0"]), float(frozen["warm_ref_q_mad"])
     df["dq_h2o"] = df["q_h2o"] - q0
     df["dq_h2o_snr"] = df["dq_h2o"] / np.sqrt(df["q_h2o_err"] ** 2 + max(q_mad, 0.04) ** 2)
 

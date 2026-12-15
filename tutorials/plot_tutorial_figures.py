@@ -700,7 +700,7 @@ def plot_tutorial03():
 
     l_leg = [
         (BLUE, "", f'{tsub("R", "V", " = 3.1 (Carina: 3.05 ± 0.21)")}'),
-        (CORAL, "", f'{tsub("R", "V", " = 5.4 (Orion M42: 5.39)")}'),
+        (CORAL, "", f'{tsub("R", "V", " = 5.4 (dense clouds)")}'),
         (GREEN, "5,3", "NIR λ⁻¹·⁹⁰ power law"),
         (LIGHT_GRAY, "2,3", "Rayleigh λ⁻⁴ (a ≪ λ)"),
     ]
@@ -934,7 +934,7 @@ def plot_tutorial04():
     elems.append(f'  <circle cx="{px-2:.1f}" cy="{py:.1f}" r="2.6" fill="#1e293b"/>')
     elems.append(f'  <text class="small" x="{px+2:.1f}" y="{py+20:.1f}" text-anchor="middle" style="fill:{BLUE};font-weight:600">Proplyd</text>')
     elems.append(f'  <text class="small" x="{px+2:.1f}" y="{py+32:.1f}" text-anchor="middle" style="fill:{SLATE}">Orion disk loss</text>')
-    elems.append(f'  <text class="small" x="{px+2:.1f}" y="{py+43:.1f}" text-anchor="middle" style="fill:{SLATE}">(33.6% → 9.1%)</text>')
+    elems.append(f'  <text class="small" x="{px+2:.1f}" y="{py+43:.1f}" text-anchor="middle" style="fill:{SLATE}">(seen by HST)</text>')
 
     elems.append(f'  <line x1="{x_pdr}" y1="{r_mt}" x2="{x_pdr}" y2="{r_mt+r_ph}" stroke="{AMBER}" stroke-width="2.0"/>')
     elems.append(f'  <line x1="{x_sh}" y1="{r_mt}" x2="{x_sh}" y2="{r_mt+r_ph}" stroke="{CORAL}" stroke-width="1.6" stroke-dasharray="4,3"/>')

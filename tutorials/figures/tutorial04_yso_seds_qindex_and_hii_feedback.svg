@@ -80,7 +80,7 @@
   <circle cx="566.0" cy="214.0" r="2.6" fill="#1e293b"/>
   <text class="small" x="570.0" y="234.0" text-anchor="middle" style="fill:#1d4ed8;font-weight:600">Proplyd</text>
   <text class="small" x="570.0" y="246.0" text-anchor="middle" style="fill:#475569">Orion disk loss</text>
-  <text class="small" x="570.0" y="257.0" text-anchor="middle" style="fill:#475569">(33.6% → 9.1%)</text>
+  <text class="small" x="570.0" y="257.0" text-anchor="middle" style="fill:#475569">(seen by HST)</text>
   <line x1="624" y1="56" x2="624" y2="350" stroke="#d97706" stroke-width="2.0"/>
   <line x1="642" y1="56" x2="642" y2="350" stroke="#c94a29" stroke-width="1.6" stroke-dasharray="4,3"/>
   <text class="small" x="636.0" y="200" text-anchor="middle" transform="rotate(-90 636.0 200)" style="fill:#92400e;font-weight:600">PDR Wall (Hα · Paα · H₂)</text>

@@ -1,0 +1,484 @@
+{
+ "nicer": {
+  "reference": {
+   "colours_used": [
+    "F106-F158",
+    "F158-F213"
+   ],
+   "member_share_at_F213_17_19_20_21_22": [
+    0.95,
+    0.7651,
+    0.588,
+    0.2904,
+    0.1308
+   ],
+   "mean_member_share_of_tracers": 0.488,
+   "young_stars": {
+    "n": 14,
+    "dereddened_F213": [
+     14.0,
+     16.0,
+     18.0,
+     20.0,
+     22.0
+    ],
+    "colours_F062-F106_F106-F158_F158-F213": [
+     [
+      2.3275,
+      0.381,
+      -0.1248
+     ],
+     [
+      3.2833,
+      0.3126,
+      -0.0338
+     ],
+     [
+      3.9671,
+      0.3501,
+      0.0402
+     ],
+     [
+      4.9442,
+      0.4957,
+      0.1764
+     ],
+     [
+      4.9442,
+      0.4957,
+      0.1764
+     ]
+    ],
+    "intrinsic_sd": [
+     [
+      0.3723,
+      0.243,
+      0.1927
+     ],
+     [
+      0.3723,
+      0.243,
+      0.1927
+     ],
+     [
+      0.3723,
+      0.243,
+      0.1927
+     ],
+     [
+      0.3723,
+      0.243,
+      0.1927
+     ],
+     [
+      0.3723,
+      0.243,
+      0.1927
+     ]
+    ],
+    "correlation_F106-F158_F158-F213": [
+     0.2269,
+     0.2269,
+     0.2269,
+     0.2269,
+     0.2269
+    ],
+    "isochrone": "BHAC15 3 Myr (Phase 10 synthetic photometry, DM 8.01)"
+   },
+   "field_stars": {
+    "n": 827,
+    "dereddened_F213": [
+     14.0,
+     16.0,
+     18.0,
+     20.0,
+     22.0
+    ],
+    "colours_F062-F106_F106-F158_F158-F213": [
+     [
+      0.8925,
+      0.1666,
+      -0.3139
+     ],
+     [
+      0.8925,
+      0.1666,
+      -0.3139
+     ],
+     [
+      1.0957,
+      0.2612,
+      -0.2185
+     ],
+     [
+      1.5588,
+      0.3565,
+      -0.1766
+     ],
+     [
+      1.5124,
+      0.3255,
+      -0.1818
+     ]
+    ],
+    "intrinsic_sd": [
+     [
+      0.5522,
+      0.2496,
+      0.2017
+     ],
+     [
+      0.5522,
+      0.2496,
+      0.2017
+     ],
+     [
+      0.6849,
+      0.2412,
+      0.1619
+     ],
+     [
+      0.6598,
+      0.1231,
+      0.0983
+     ],
+     [
+      0.5532,
+      0.1038,
+      0.0796
+     ]
+    ],
+    "correlation_F106-F158_F158-F213": [
+     0.1483,
+     0.1483,
+     0.2049,
+     0.6293,
+     0.7261
+    ]
+   },
+   "c0_published": [
+    2.6935,
+    0.2199,
+    -0.2509
+   ],
+   "k_per_AV_real_passbands": [
+    0.3421,
+    0.2146,
+    0.0954
+   ]
+  },
+  "per_source": {
+   "published_reference_with_shared_band_covariance_minus_published": {
+    "n": 1415,
+    "median_difference": 0.0698,
+    "robust_sd_difference": 0.1142,
+    "median_error_published": 0.7508,
+    "median_error_full_covariance": 0.7458
+   },
+   "full_minus_published_all": {
+    "n": 1415,
+    "median_difference": -0.6338,
+    "robust_sd_difference": 0.6831,
+    "median_error_published": 0.7508,
+    "median_error_full_covariance": 1.1344
+   },
+   "full_minus_published_verified": {
+    "n": 599,
+    "median_difference": -0.8227,
+    "robust_sd_difference": 0.6093,
+    "median_error_published": 0.6486,
+    "median_error_full_covariance": 1.1366
+   }
+  },
+  "control_null_test": {
+   "n": 6379,
+   "median_AV_full": 1.3854,
+   "median_AV_published_zero_point": 1.7313,
+   "median_AV_column": 0.7708,
+   "robust_sd_AV_full": 1.2539,
+   "median_error": 0.6125
+  },
+  "map": {
+   "n_tracers_published": 1529,
+   "n_tracers_verified": 563,
+   "published": {
+    "median": 6.6929,
+    "p90": 12.8484,
+    "max": 23.3401,
+    "median_fwhm_arcsec": 49.3496
+   },
+   "full_covariance": {
+    "median": 5.8356,
+    "p90": 12.1814,
+    "max": 22.6345,
+    "median_fwhm_arcsec": 59.2902
+   },
+   "difference_median": -1.0395,
+   "difference_robust_sd": 1.14,
+   "bootstrap_sd_median": 1.3445,
+   "published_formal_error_median": 0.2693,
+   "fraction_of_pixels_with_bootstrap_sd_above_30pct": 0.199,
+   "fraction_of_pixels_without_verified_tracers_within_45arcsec": 0.4594
+  },
+  "runtime_sec": 8.7
+ },
+ "validation": {
+  "independent_extinctions": {
+   "luhman2024_nirspec | published | all": {
+    "reference": "JWST/NIRSpec A_K of brown dwarfs, as A_V = A_K / 0.170",
+    "n": 13,
+    "median_offset": 3.2012,
+    "robust_sd": 1.4543,
+    "median_error": 0.6255,
+    "pearson_r": 0.9011,
+    "reference_range": [
+     0.176,
+     9.3857
+    ]
+   },
+   "luhman2024_nirspec | published | same stars": {
+    "reference": "JWST/NIRSpec A_K of brown dwarfs, as A_V = A_K / 0.170",
+    "n": 13,
+    "median_offset": 3.2012,
+    "robust_sd": 1.4543,
+    "median_error": 0.6255,
+    "pearson_r": 0.9011,
+    "reference_range": [
+     0.176,
+     9.3857
+    ]
+   },
+   "luhman2024_nirspec | published | verified, same stars": {
+    "reference": "JWST/NIRSpec A_K of brown dwarfs, as A_V = A_K / 0.170",
+    "n": 12,
+    "median_offset": 3.2748,
+    "robust_sd": 1.3364,
+    "median_error": 0.6269,
+    "pearson_r": 0.8928,
+    "reference_range": [
+     0.5866,
+     9.3857
+    ]
+   },
+   "luhman2024_nirspec | full_covariance | all": {
+    "reference": "JWST/NIRSpec A_K of brown dwarfs, as A_V = A_K / 0.170",
+    "n": 13,
+    "median_offset": 1.635,
+    "robust_sd": 1.5278,
+    "median_error": 1.1893,
+    "pearson_r": 0.9001,
+    "reference_range": [
+     0.176,
+     9.3857
+    ]
+   },
+   "luhman2024_nirspec | full_covariance | same stars": {
+    "reference": "JWST/NIRSpec A_K of brown dwarfs, as A_V = A_K / 0.170",
+    "n": 13,
+    "median_offset": 1.635,
+    "robust_sd": 1.5278,
+    "median_error": 1.1893,
+    "pearson_r": 0.9001,
+    "reference_range": [
+     0.176,
+     9.3857
+    ]
+   },
+   "luhman2024_nirspec | full_covariance | verified, same stars": {
+    "reference": "JWST/NIRSpec A_K of brown dwarfs, as A_V = A_K / 0.170",
+    "n": 12,
+    "median_offset": 1.5336,
+    "robust_sd": 1.6385,
+    "median_error": 1.1952,
+    "pearson_r": 0.8932,
+    "reference_range": [
+     0.5866,
+     9.3857
+    ]
+   },
+   "luhman2024_nirspec | field_colours_three_colours | all": {
+    "reference": "JWST/NIRSpec A_K of brown dwarfs, as A_V = A_K / 0.170",
+    "n": 13,
+    "median_offset": 2.7752,
+    "robust_sd": 1.3666,
+    "median_error": 1.0666,
+    "pearson_r": 0.9099,
+    "reference_range": [
+     0.176,
+     9.3857
+    ]
+   },
+   "luhman2024_nirspec | field_colours_three_colours | same stars": {
+    "reference": "JWST/NIRSpec A_K of brown dwarfs, as A_V = A_K / 0.170",
+    "n": 13,
+    "median_offset": 2.7752,
+    "robust_sd": 1.3666,
+    "median_error": 1.0666,
+    "pearson_r": 0.9099,
+    "reference_range": [
+     0.176,
+     9.3857
+    ]
+   },
+   "luhman2024_nirspec | field_colours_three_colours | verified, same stars": {
+    "reference": "JWST/NIRSpec A_K of brown dwarfs, as A_V = A_K / 0.170",
+    "n": 12,
+    "median_offset": 2.7265,
+    "robust_sd": 1.5643,
+    "median_error": 1.0721,
+    "pearson_r": 0.9025,
+    "reference_range": [
+     0.5866,
+     9.3857
+    ]
+   },
+   "spectroscopic_optical | published | all": {
+    "reference": "Da Rio+2012/2010, Hillenbrand 1997, Fang+2021 A_V (brightness-guarded)",
+    "n": 128,
+    "median_offset": 0.3022,
+    "robust_sd": 1.6739,
+    "median_error": 0.6441,
+    "pearson_r": 0.5428,
+    "reference_range": [
+     -0.933,
+     11.726
+    ]
+   },
+   "spectroscopic_optical | published | same stars": {
+    "reference": "Da Rio+2012/2010, Hillenbrand 1997, Fang+2021 A_V (brightness-guarded)",
+    "n": 65,
+    "median_offset": 1.1065,
+    "robust_sd": 1.3091,
+    "median_error": 0.5437,
+    "pearson_r": 0.6858,
+    "reference_range": [
+     -0.933,
+     8.757
+    ]
+   },
+   "spectroscopic_optical | published | verified, same stars": {
+    "reference": "Da Rio+2012/2010, Hillenbrand 1997, Fang+2021 A_V (brightness-guarded)",
+    "n": 46,
+    "median_offset": 1.3366,
+    "robust_sd": 1.4139,
+    "median_error": 0.5437,
+    "pearson_r": 0.4771,
+    "reference_range": [
+     -0.933,
+     5.642
+    ]
+   },
+   "spectroscopic_optical | full_covariance | all": {
+    "reference": "Da Rio+2012/2010, Hillenbrand 1997, Fang+2021 A_V (brightness-guarded)",
+    "n": 65,
+    "median_offset": 0.1715,
+    "robust_sd": 1.4271,
+    "median_error": 1.0713,
+    "pearson_r": 0.6098,
+    "reference_range": [
+     -0.933,
+     8.757
+    ]
+   },
+   "spectroscopic_optical | full_covariance | same stars": {
+    "reference": "Da Rio+2012/2010, Hillenbrand 1997, Fang+2021 A_V (brightness-guarded)",
+    "n": 65,
+    "median_offset": 0.1715,
+    "robust_sd": 1.4271,
+    "median_error": 1.0713,
+    "pearson_r": 0.6098,
+    "reference_range": [
+     -0.933,
+     8.757
+    ]
+   },
+   "spectroscopic_optical | full_covariance | verified, same stars": {
+    "reference": "Da Rio+2012/2010, Hillenbrand 1997, Fang+2021 A_V (brightness-guarded)",
+    "n": 46,
+    "median_offset": 0.3471,
+    "robust_sd": 1.488,
+    "median_error": 1.0713,
+    "pearson_r": 0.4046,
+    "reference_range": [
+     -0.933,
+     5.642
+    ]
+   },
+   "spectroscopic_optical | field_colours_three_colours | all": {
+    "reference": "Da Rio+2012/2010, Hillenbrand 1997, Fang+2021 A_V (brightness-guarded)",
+    "n": 128,
+    "median_offset": 3.4266,
+    "robust_sd": 2.4184,
+    "median_error": 1.104,
+    "pearson_r": 0.5853,
+    "reference_range": [
+     -0.933,
+     11.726
+    ]
+   },
+   "spectroscopic_optical | field_colours_three_colours | same stars": {
+    "reference": "Da Rio+2012/2010, Hillenbrand 1997, Fang+2021 A_V (brightness-guarded)",
+    "n": 65,
+    "median_offset": 1.7133,
+    "robust_sd": 1.2827,
+    "median_error": 1.0589,
+    "pearson_r": 0.68,
+    "reference_range": [
+     -0.933,
+     8.757
+    ]
+   },
+   "spectroscopic_optical | field_colours_three_colours | verified, same stars": {
+    "reference": "Da Rio+2012/2010, Hillenbrand 1997, Fang+2021 A_V (brightness-guarded)",
+    "n": 46,
+    "median_offset": 2.0642,
+    "robust_sd": 1.3732,
+    "median_error": 1.0589,
+    "pearson_r": 0.5083,
+    "reference_range": [
+     -0.933,
+     5.642
+    ]
+   }
+  },
+  "note": "stars that calibrate the young-star colours are left out",
+  "single_stars_versus_map": {
+   "published": {
+    "n": 1529,
+    "median": 0.0867,
+    "robust_sd": 4.3397,
+    "p5_p95": [
+     -6.4199,
+     12.366
+    ],
+    "fraction_above_map": 0.5049,
+    "fraction_above_map_by_2_sigma": 0.3519,
+    "fraction_above_map_plus_1p5": 0.3839
+   },
+   "full_covariance": {
+    "n": 563,
+    "median": 0.2298,
+    "robust_sd": 4.5189,
+    "p5_p95": [
+     -5.6713,
+     13.7124
+    ],
+    "fraction_above_map": 0.5311,
+    "fraction_above_map_by_2_sigma": 0.3144,
+    "fraction_above_map_plus_1p5": 0.405
+   }
+  },
+  "columns": {
+   "L14": {
+    "median_total_column_AV_at_tracers": 10.8397,
+    "fraction_of_tracers_above_column": 0.4147,
+    "median_tracer_over_column": 0.6797
+   },
+   "S11": {
+    "median_total_column_AV_at_tracers": 9.4919,
+    "fraction_of_tracers_above_column": 0.4277,
+    "median_tracer_over_column": 0.8338
+   }
+  }
+ }
+}

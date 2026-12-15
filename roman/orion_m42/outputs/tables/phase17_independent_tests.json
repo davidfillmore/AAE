@@ -1,0 +1,348 @@
+{
+ "nircam": {
+  "photometry": {
+   "shift_px": [
+    -0.26805085530577344,
+    -0.7041500758632537
+   ],
+   "scale": {
+    "F115W": {
+     "zero_point": 26.701248146768073,
+     "scatter": 0.18757633970500664,
+     "n": 163
+    },
+    "F140M": {
+     "zero_point": 26.3729611449524,
+     "scatter": 0.10780573463233187,
+     "n": 205
+    },
+    "F162M": {
+     "zero_point": 26.099711380508108,
+     "scatter": 0.07242531383429814,
+     "n": 221
+    },
+    "F182M": {
+     "zero_point": 25.872828991998325,
+     "scatter": 0.07007360842558312,
+     "n": 204
+    }
+   }
+  },
+  "water_index": "(F140M - F162M) - 1.434 (F162M - F182M)",
+  "cut": 0.5250626173907297,
+  "W_known_M6p5_and_later": {
+   "n": 46,
+   "p16_p50_p84": [
+    0.702688220396099,
+    0.8173306003272174,
+    0.9702329701803636
+   ]
+  },
+  "W_luhman24_candidates": {
+   "n": 121,
+   "p16_p50_p84": [
+    0.43904781626453354,
+    0.7565322416318577,
+    1.003259982300046
+   ]
+  },
+  "W_field_point_sources": {
+   "n": 89,
+   "p16_p50_p84": [
+    -0.3986084755381988,
+    0.23279463445424198,
+    0.4579975119873186
+   ]
+  },
+  "true_positive_rate": 0.9130434782608695,
+  "false_positive_rate": 0.10112359550561797,
+  "luhman24_candidates_above_cut": [
+   94,
+   121
+  ],
+  "tier_b_in_mosaic": 52,
+  "tier_b_detected_F162M_snr5": 49,
+  "tier_b_measured": 44,
+  "tier_b_water": 8,
+  "tier_b_water_fraction_95ci": [
+   0.08191884088070352,
+   0.32713685024624595
+  ],
+  "W_tier_b": {
+   "p16_p50_p84": [
+    0.1042451449494509,
+    0.34583688713669536,
+    0.6025849931901152
+   ]
+  },
+  "late_type_fraction_corrected": 0.09938737556066078,
+  "late_type_posterior": {
+   "n": 44,
+   "pass_limit": 8,
+   "with_late_type_spectra": 2,
+   "late_type_p2p5_p50_p97p5": [
+    2,
+    5,
+    10
+   ],
+   "fraction_p2p5_p50_p97p5": [
+    0.045454545454545456,
+    0.11363636363636363,
+    0.22727272727272727
+   ],
+   "most_probable": 5
+  },
+  "late_type_posterior_without_lower_bound": {
+   "n": 44,
+   "pass_limit": 8,
+   "with_late_type_spectra": 0,
+   "late_type_p2p5_p50_p97p5": [
+    0,
+    5,
+    10
+   ],
+   "fraction_p2p5_p50_p97p5": [
+    0.0,
+    0.11363636363636363,
+    0.22727272727272727
+   ],
+   "most_probable": 5
+  },
+  "late_type_posterior_verified_photometry": {
+   "n": 27,
+   "pass_limit": 4,
+   "with_late_type_spectra": 2,
+   "late_type_p2p5_p50_p97p5": [
+    2,
+    3,
+    6
+   ],
+   "fraction_p2p5_p50_p97p5": [
+    0.07407407407407407,
+    0.1111111111111111,
+    0.2222222222222222
+   ],
+   "most_probable": 2
+  },
+  "tier_b_by_list": {
+   "not listed": {
+    "water": 2,
+    "no_water": 35,
+    "not_measurable": 7
+   },
+   "T1_known": {
+    "water": 2,
+    "no_water": 0,
+    "not_measurable": 0
+   },
+   "T2_candidate": {
+    "water": 4,
+    "no_water": 1,
+    "not_measurable": 1
+   }
+  },
+  "tier_b_verified": {
+   "n_in_mosaic": 27,
+   "water": 4,
+   "no_water": 23
+  }
+ },
+ "hst_wfc3": {
+  "reference": "Robberto et al. (2020), ApJ 896, 79, Table 2",
+  "n_sources": 4504,
+  "offset_arcsec": [
+   0.06579889264647361,
+   -0.08263846636354227
+  ],
+  "n_tie": 673,
+  "median_color_field": 0.24,
+  "sd_color_field": 0.16308599999999998,
+  "median_color_T1_known_substellar": -0.26,
+  "cut": -0.010000000000000009,
+  "T1_below_cut": [
+   60,
+   72
+  ],
+  "field_below_cut": [
+   225,
+   1687
+  ],
+  "tier_b_matched": 46,
+  "tier_b_with_color_err_lt_0p25": 30,
+  "tier_b_water": 7,
+  "late_type_posterior": {
+   "n": 30,
+   "pass_limit": 7,
+   "with_late_type_spectra": 2,
+   "late_type_p2p5_p50_p97p5": [
+    2,
+    5,
+    10
+   ],
+   "fraction_p2p5_p50_p97p5": [
+    0.06666666666666667,
+    0.16666666666666666,
+    0.3333333333333333
+   ],
+   "most_probable": 5
+  }
+ },
+ "tier_a": {
+  "n": 18,
+  "F146_zone_status": {
+   "good": 0,
+   "mixed": 0,
+   "bad": 18,
+   "unverified": 0,
+   "no coverage": 0
+  },
+  "F146_fainter_than_expected_median": 0.8128616020203416,
+  "F146_fainter_than_expected_min_max": [
+   0.5741994833276163,
+   1.0730292683200928
+  ],
+  "with_hst_color": 9,
+  "hst_water": 3,
+  "hst_color_median": 0.14,
+  "source_262": {
+   "hst_color": 0.21,
+   "F146_fainter_than_expected": 0.9501359953963215
+  }
+ },
+ "verified_dropouts_by_skycell": {
+  "083m06x39y56": {
+   "n": 18,
+   "tested": 16,
+   "water": 0,
+   "water_source_ids": []
+  },
+  "083m06x39y57": {
+   "n": 9,
+   "tested": 7,
+   "water": 1,
+   "water_source_ids": [
+    2947
+   ]
+  },
+  "083m06x40y56": {
+   "n": 16,
+   "tested": 7,
+   "water": 3,
+   "water_source_ids": [
+    1301,
+    1719,
+    1898
+   ]
+  },
+  "083m06x40y57": {
+   "n": 1,
+   "tested": 1,
+   "water": 1,
+   "water_source_ids": [
+    775
+   ]
+  }
+ },
+ "outside_nircam": {
+  "n": 90,
+  "tested_with_hst": 18,
+  "water": 5,
+  "faintest_tested_F213": 21.91310170886787,
+  "late_type_posterior": {
+   "n": 18,
+   "pass_limit": 5,
+   "with_late_type_spectra": 0,
+   "late_type_p2p5_p50_p97p5": [
+    0,
+    4,
+    9
+   ],
+   "fraction_p2p5_p50_p97p5": [
+    0.0,
+    0.2222222222222222,
+    0.5
+   ],
+   "most_probable": 4
+  }
+ },
+ "limbach2026_monitoring": {
+  "n_sources": 252,
+  "dropouts_inside_its_field": 0,
+  "offset_arcsec": [
+   -0.0928125230271661,
+   0.033733292225511524
+  ],
+  "n_tie": 51,
+  "detected_by_roman_0p3arcsec": 98,
+  "dropouts_matched": 0,
+  "matches": []
+ },
+ "completeness_for_luhman24": {
+  "T1_known": {
+   "listed": 79,
+   "recovered_by_roman": 73,
+   "fainter_than_F213_20p2": 13,
+   "pass_tier_b": 2,
+   "removed_by_cut_in_order": {
+    "faint_f213": 60,
+    "m_f213_dered": 0,
+    "clean_star": 3,
+    "ridge": 1,
+    "snr_f158_f213": 0,
+    "core_intact": 2,
+    "not_sat_halo": 0,
+    "c35": 4,
+    "f062_dropout": 0,
+    "f062_depth": 1,
+    "nir_colour": 0
+   },
+   "in_verified_area": 15,
+   "fainter_than_20p2_in_verified_area": 2,
+   "fainter_than_20p2_verified_pass_tier_b": 2
+  },
+  "T2_candidate": {
+   "listed": 242,
+   "recovered_by_roman": 169,
+   "fainter_than_F213_20p2": 54,
+   "pass_tier_b": 6,
+   "removed_by_cut_in_order": {
+    "faint_f213": 115,
+    "m_f213_dered": 14,
+    "clean_star": 5,
+    "ridge": 15,
+    "snr_f158_f213": 5,
+    "core_intact": 0,
+    "not_sat_halo": 0,
+    "c35": 6,
+    "f062_dropout": 2,
+    "f062_depth": 0,
+    "nir_colour": 1
+   },
+   "in_verified_area": 72,
+   "fainter_than_20p2_in_verified_area": 20,
+   "fainter_than_20p2_verified_pass_tier_b": 1
+  },
+  "T3_jumbo": {
+   "listed": 64,
+   "recovered_by_roman": 61,
+   "fainter_than_F213_20p2": 7,
+   "pass_tier_b": 0,
+   "removed_by_cut_in_order": {
+    "faint_f213": 54,
+    "m_f213_dered": 0,
+    "clean_star": 2,
+    "ridge": 1,
+    "snr_f158_f213": 0,
+    "core_intact": 0,
+    "not_sat_halo": 0,
+    "c35": 3,
+    "f062_dropout": 1,
+    "f062_depth": 0,
+    "nir_colour": 0
+   },
+   "in_verified_area": 20,
+   "fainter_than_20p2_in_verified_area": 1,
+   "fainter_than_20p2_verified_pass_tier_b": 0
+  }
+ }
+}

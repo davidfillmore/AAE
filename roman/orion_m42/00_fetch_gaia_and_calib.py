@@ -17,7 +17,13 @@ from config import (
 )
 
 
-def fetch_gaia_dr3(out_csv: Path) -> pd.DataFrame:
+def fetch_gaia_dr3(out_csv: Path, bboxes: list[dict] | None = None) -> pd.DataFrame:
+    """Query Gaia DR3 over the core footprint, or over ``bboxes`` (list of ra_min/ra_max/dec_min/dec_max dicts)."""
+    if bboxes is None:
+        bboxes = [FOOTPRINT_BBOX]
+    where = " OR ".join(
+        f"(ra BETWEEN {b['ra_min']} AND {b['ra_max']} AND dec BETWEEN {b['dec_min']} AND {b['dec_max']})" for b in bboxes
+    )
     if out_csv.exists() and out_csv.stat().st_size > 1000:
         print(f"[Gaia DR3] Using cached {out_csv}")
     else:
@@ -27,8 +33,7 @@ def fetch_gaia_dr3(out_csv: Path) -> pd.DataFrame:
             "phot_g_mean_mag, phot_bp_mean_mag, phot_rp_mean_mag, bp_rp, "
             "ruwe, astrometric_excess_noise, ipd_frac_multi_peak, phot_bp_rp_excess_factor "
             "FROM gaiadr3.gaia_source "
-            f"WHERE ra BETWEEN {FOOTPRINT_BBOX['ra_min']} AND {FOOTPRINT_BBOX['ra_max']} "
-            f"AND dec BETWEEN {FOOTPRINT_BBOX['dec_min']} AND {FOOTPRINT_BBOX['dec_max']}"
+            f"WHERE {where}"
         )
         tap_url = "https://gea.esac.esa.int/tap-server/tap/sync"
         part = out_csv.with_suffix(".csv.part")

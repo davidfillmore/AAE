@@ -47,9 +47,12 @@ def wilson_ci(k: int, n: int, z: float = 1.0) -> tuple[float, float, float]:
     return p, max(0.0, center - half), min(1.0, center + half)
 
 
-def classify_yso_ir_excess(df: pd.DataFrame, ext_rv55: dict, ext_rv31: dict) -> tuple[pd.DataFrame, dict]:
+def classify_yso_ir_excess(df: pd.DataFrame, ext_rv55: dict, ext_rv31: dict, frozen: dict | None = None) -> tuple[pd.DataFrame, dict]:
     """Identify K-band (F213) IR-excess circumstellar disk candidates in the NIR (F158-F213 vs F106-F158) CCD.
     Uses empirical calibration of the unreddened Gaia-confirmed ONC photosphere locus + G23 reddening slope.
+
+    ``frozen`` (keys ``phot_ridge_delta_med``, ``phot_ridge_delta_mad``) fixes the photospheric ridge to a previous
+    calibration, so a control field or an injection run is classified with the science-field thresholds.
     """
     df = df.copy()
     # Reddening slope d(F106-F158) / d(F158-F213)
@@ -89,6 +92,8 @@ def classify_yso_ir_excess(df: pd.DataFrame, ext_rv55: dict, ext_rv31: dict) -> 
     med_phot = float(vals_ref.quantile(0.45))
     lower_half = vals_ref[vals_ref <= med_phot]
     mad_phot = float(1.4826 * np.median(med_phot - lower_half)) if len(lower_half) >= 10 else 0.16
+    if frozen is not None:
+        med_phot, mad_phot = float(frozen["phot_ridge_delta_med"]), float(frozen["phot_ridge_delta_mad"])
     # Standard K-band excess threshold: max(0.30 mag, 2.2 * photospheric_sigma) & >= 3 * photometric error
     excess_margin = max(0.30, min(0.55, 2.2 * mad_phot))
     ir_excess_val = delta_ir_55 - med_phot

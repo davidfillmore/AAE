@@ -1,0 +1,181 @@
+{
+ "model": "TRILEGAL 1.6, default parameters, no dust, Roman filters 2024 (Vega magnitudes converted to AB)",
+ "positions_l_b": {
+  "east": [
+   209.037,
+   -18.691
+  ],
+  "west": [
+   208.723,
+   -20.115
+  ],
+  "cluster": [
+   209.011,
+   -19.384
+  ]
+ },
+ "field_deg2": 0.1,
+ "ab_minus_vega": {
+  "F062": 0.14710574948180977,
+  "F106": 0.6634629524897733,
+  "F158": 1.3044731924891622,
+  "F213": 1.825662820063414
+ },
+ "added_to_model_F213": {
+  "control_field_extinction": 0.12622561153222167,
+  "catalogue_zero_point": 0.326
+ },
+ "observed": "control-field point sources that pass the quality and concentration limits, divided by the recovered fraction of injected sources",
+ "by_magnitude": [
+  {
+   "F213_catalogue": [
+    16.0,
+    17.0
+   ],
+   "n_observed": 49,
+   "recovered_fraction": 0.9965986394557823,
+   "observed_per_arcmin2": 0.2998367574118766,
+   "observed_error": 0.042833822487410946,
+   "model_per_arcmin2": 0.2569444444444444,
+   "model_over_observed": 0.8569477827279451,
+   "east_over_west_observed": 1.45,
+   "east_over_west_model": 1.0108695652173916,
+   "cluster_over_mean_of_sides_model": 0.9945945945945946
+  },
+  {
+   "F213_catalogue": [
+    17.0,
+    18.0
+   ],
+   "n_observed": 68,
+   "recovered_fraction": 0.9901960784313726,
+   "observed_per_arcmin2": 0.4187904727380996,
+   "observed_error": 0.05078580453239818,
+   "model_per_arcmin2": 0.4444444444444445,
+   "model_over_observed": 1.0612572954170048,
+   "east_over_west_observed": 1.2666666666666666,
+   "east_over_west_model": 1.2535211267605635,
+   "cluster_over_mean_of_sides_model": 0.9500000000000001
+  },
+  {
+   "F213_catalogue": [
+    18.0,
+    19.0
+   ],
+   "n_observed": 152,
+   "recovered_fraction": 0.9868421052631579,
+   "observed_per_arcmin2": 0.9393014641447966,
+   "observed_error": 0.07618740919188746,
+   "model_per_arcmin2": 0.7583333333333333,
+   "model_over_observed": 0.8073375399491909,
+   "east_over_west_observed": 1.3749999999999998,
+   "east_over_west_model": 1.014760147601476,
+   "cluster_over_mean_of_sides_model": 0.9743589743589745
+  },
+  {
+   "F213_catalogue": [
+    19.0,
+    20.0
+   ],
+   "n_observed": 205,
+   "recovered_fraction": 0.9968253968253968,
+   "observed_per_arcmin2": 1.2541337324709174,
+   "observed_error": 0.08759249937042679,
+   "model_per_arcmin2": 1.0847222222222221,
+   "model_over_observed": 0.8649175077087532,
+   "east_over_west_observed": 1.0707070707070705,
+   "east_over_west_model": 1.0606860158311346,
+   "cluster_over_mean_of_sides_model": 1.057618437900128
+  },
+  {
+   "F213_catalogue": [
+    20.0,
+    21.0
+   ],
+   "n_observed": 300,
+   "recovered_fraction": 0.9845580404685836,
+   "observed_per_arcmin2": 1.8581852738134252,
+   "observed_error": 0.10728237680403796,
+   "model_per_arcmin2": 1.5638888888888889,
+   "model_over_observed": 0.8416216138014202,
+   "east_over_west_observed": 1.2222222222222223,
+   "east_over_west_model": 1.0585009140767825,
+   "cluster_over_mean_of_sides_model": 0.9609236234458259
+  },
+  {
+   "F213_catalogue": [
+    21.0,
+    22.0
+   ],
+   "n_observed": 419,
+   "recovered_fraction": 0.9864382583868665,
+   "observed_per_arcmin2": 2.590318681296695,
+   "observed_error": 0.12654534850534985,
+   "model_per_arcmin2": 1.7958333333333334,
+   "model_over_observed": 0.6932866393236032,
+   "east_over_west_observed": 1.3149171270718232,
+   "east_over_west_model": 1.001547987616099,
+   "cluster_over_mean_of_sides_model": 1.0038669760247487
+  },
+  {
+   "F213_catalogue": [
+    22.0,
+    23.0
+   ],
+   "n_observed": 499,
+   "recovered_fraction": 0.9749134948096886,
+   "observed_per_arcmin2": 3.1213577396520975,
+   "observed_error": 0.13973116285753562,
+   "model_per_arcmin2": 1.834722222222222,
+   "model_over_observed": 0.5877962012860204,
+   "east_over_west_observed": 1.0120967741935485,
+   "east_over_west_model": 1.1136,
+   "cluster_over_mean_of_sides_model": 1.008327024981075
+  },
+  {
+   "F213_catalogue": [
+    23.0,
+    24.0
+   ],
+   "n_observed": 529,
+   "recovered_fraction": 0.9497311827956989,
+   "observed_per_arcmin2": 3.396753698473423,
+   "observed_error": 0.14768494341188795,
+   "model_per_arcmin2": 1.6430555555555555,
+   "model_over_observed": 0.48371348099038836,
+   "east_over_west_observed": 1.2801724137931032,
+   "east_over_west_model": 1.1392405063291138,
+   "cluster_over_mean_of_sides_model": 1.1056635672020285
+  }
+ ],
+ "bright": {
+  "F213_catalogue": [
+   17.0,
+   21.0
+  ],
+  "observed_per_arcmin2": 4.470410943167239,
+  "model_per_arcmin2": 3.8513888888888888,
+  "model_over_observed": 0.8615290490856352,
+  "relative_error": 0.03713906763541037,
+  "east_over_west_observed": 1.2103658536585367,
+  "east_over_west_observed_error": 0.09031367008459838,
+  "east_over_west_model": 1.0709484690067215,
+  "cluster_over_mean_of_sides_model": 0.9895420122610891,
+  "cluster_ratio_error": 0.03300732101549489
+ },
+ "faint": {
+  "F213_catalogue": [
+   21.0,
+   23.0
+  ],
+  "observed_per_arcmin2": 5.711676420948793,
+  "model_per_arcmin2": 3.6305555555555555,
+  "model_over_observed": 0.6356374710303472,
+  "relative_error": 0.03300491809922248,
+  "east_over_west_observed": 1.1398601398601398,
+  "east_over_west_observed_error": 0.07540320951634778,
+  "east_over_west_model": 1.056648308418568,
+  "cluster_over_mean_of_sides_model": 1.0061208875286916,
+  "cluster_ratio_error": 0.03380845669810273
+ }
+}

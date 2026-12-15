@@ -31,7 +31,8 @@ R_ANN_IN_PX = 8.0
 R_ANN_OUT_PX = 13.0
 
 
-def recenter_and_rephot_tile(df_tile: pd.DataFrame, tile: str, global_scales: dict) -> pd.DataFrame:
+def recenter_and_rephot_tile(df_tile: pd.DataFrame, tile: str, global_scales: dict, raw_bands: dict | None = None) -> pd.DataFrame:
+    """``raw_bands`` (``{filter: {"data", "err"}}``) replaces the on-disk coadds (injection runs, scripts 09+)."""
     df_t = df_tile.copy()
     half_ann = 14
     yy_a, xx_a = np.mgrid[-half_ann : half_ann + 1, -half_ann : half_ann + 1]
@@ -49,10 +50,13 @@ def recenter_and_rephot_tile(df_tile: pd.DataFrame, tile: str, global_scales: di
         base_max_r = 8.5 if filt == "F146" else 5.0
         half_srch = int(np.ceil(base_max_r)) + 1
         scale = float(global_scales[filt]["scale_njy_per_mjysr"])
-        with asdf.open(get_l3_path(tile, filt), lazy_load=True, memmap=True) as af:
-            rom = af["roman"]
-            data = np.asarray(rom["data"], dtype=np.float32)
-            err = np.asarray(rom["err"], dtype=np.float32)
+        if raw_bands is not None:
+            data, err = raw_bands[filt]["data"], raw_bands[filt]["err"]
+        else:
+            with asdf.open(get_l3_path(tile, filt), lazy_load=True, memmap=True) as af:
+                rom = af["roman"]
+                data = np.asarray(rom["data"], dtype=np.float32)
+                err = np.asarray(rom["err"], dtype=np.float32)
 
         h, w = data.shape
         x_in = df_t[f"x_{filt}"].to_numpy().copy()
@@ -212,6 +216,19 @@ def recenter_and_rephot_tile(df_tile: pd.DataFrame, tile: str, global_scales: di
     return df_t
 
 
+def refresh_colors(df_new: pd.DataFrame) -> pd.DataFrame:
+    """Recompute the convenience colours after re-photometry."""
+    df_new["col_062_106"] = df_new["mag_F062"] - df_new["mag_F106"]
+    df_new["col_062_158"] = df_new["mag_F062"] - df_new["mag_F158"]
+    df_new["col_106_158"] = df_new["mag_F106"] - df_new["mag_F158"]
+    df_new["col_158_213"] = df_new["mag_F158"] - df_new["mag_F213"]
+    df_new["col_106_213"] = df_new["mag_F106"] - df_new["mag_F213"]
+    df_new["col_146_158"] = df_new["mag_F146"] - df_new["mag_F158"]
+    df_new["col_106_146"] = df_new["mag_F106"] - df_new["mag_F146"]
+    df_new["col_146_213"] = df_new["mag_F146"] - df_new["mag_F213"]
+    return df_new
+
+
 def main() -> None:
     t0 = time.time()
     cat_path = DERIVED_DIR / "orion_m42_master_5band.parquet"
@@ -225,17 +242,7 @@ def main() -> None:
     for tile in TILES:
         sub = df[df["tile"] == tile]
         parts.append(recenter_and_rephot_tile(sub, tile, global_scales))
-    df_new = pd.concat(parts).loc[df.index]
-
-    # Refresh all derived colors!
-    df_new["col_062_106"] = df_new["mag_F062"] - df_new["mag_F106"]
-    df_new["col_062_158"] = df_new["mag_F062"] - df_new["mag_F158"]
-    df_new["col_106_158"] = df_new["mag_F106"] - df_new["mag_F158"]
-    df_new["col_158_213"] = df_new["mag_F158"] - df_new["mag_F213"]
-    df_new["col_106_213"] = df_new["mag_F106"] - df_new["mag_F213"]
-    df_new["col_146_158"] = df_new["mag_F146"] - df_new["mag_F158"]
-    df_new["col_106_146"] = df_new["mag_F106"] - df_new["mag_F146"]
-    df_new["col_146_213"] = df_new["mag_F146"] - df_new["mag_F213"]
+    df_new = refresh_colors(pd.concat(parts).loc[df.index])
 
     # Print diagnostic improvement!
     clean = df_new["is_clean_star"]

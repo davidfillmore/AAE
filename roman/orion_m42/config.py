@@ -9,7 +9,12 @@ SCIENCE_DIR = ARCHIVE_BASE / "Science_Data"
 L3_DIR = SCIENCE_DIR / "L3_Core_Skycells"
 L4_CAT_DIR = SCIENCE_DIR / "L4_Core_Catalogs"
 L4_SEGM_DIR = SCIENCE_DIR / "L4_Core_Segmentation"
+L3_CONTROL_DIR = SCIENCE_DIR / "L3_Control_Skycells"
+L4_CAT_CONTROL_DIR = SCIENCE_DIR / "L4_Control_Catalogs"
 DERIVED_DIR = ARCHIVE_BASE / "Derived"
+# Products of the review-driven reanalysis (scripts 09+). The Phase 1-8 master catalogue in
+# DERIVED_DIR is never overwritten by these scripts.
+REANALYSIS_DIR = DERIVED_DIR / "reanalysis"
 
 # Repository output paths (lightweight figures and summary CSV/JSON only)
 STUDY_DIR = Path(__file__).resolve().parent
@@ -26,6 +31,14 @@ TILES = [
     "083m06x41y56",
     "083m06x41y57",
 ]
+
+# Off-cloud control skycells of the same Program 1083 mosaic (RomanCAL 1.2.0, five filters, three
+# pointings, 548-738 s), chosen by 09a_select_control_field.py for low dust column and to bracket the
+# Galactic latitude of the core (b = -19.4 deg): four tiles 0.5-0.8 deg east (b ~ -18.8 deg) and four
+# 0.6-0.95 deg west (b ~ -20.1 deg) of the Trapezium.
+CONTROL_TILES_EAST = ["083m06x34y60", "083m06x32y60", "083m06x30y62", "083m06x30y60"]
+CONTROL_TILES_WEST = ["083m06x50y58", "083m06x48y58", "083m06x52y54", "083m06x52y52"]
+CONTROL_TILES = CONTROL_TILES_EAST + CONTROL_TILES_WEST
 
 TILE_LABELS = {
     "083m06x40y57": "Trapezium / BN-KL",
@@ -86,19 +99,21 @@ LANDMARKS = {
 
 
 def ensure_dirs() -> None:
-    for d in (DERIVED_DIR, OUTPUT_DIR, FIG_DIR, TABLE_DIR):
+    for d in (DERIVED_DIR, REANALYSIS_DIR, OUTPUT_DIR, FIG_DIR, TABLE_DIR):
         d.mkdir(parents=True, exist_ok=True)
 
 
 def get_l3_path(tile: str, filt: str) -> Path:
-    matches = sorted(glob.glob(str(L3_DIR / filt / f"*_{tile}_{filt.lower()}_coadd.asdf")))
+    base = L3_CONTROL_DIR if tile in CONTROL_TILES else L3_DIR
+    matches = sorted(glob.glob(str(base / filt / f"*_{tile}_{filt.lower()}_coadd.asdf")))
     if len(matches) != 1:
         raise FileNotFoundError(f"Expected 1 L3 coadd for {tile} {filt}, found {len(matches)}: {matches}")
     return Path(matches[0])
 
 
 def get_l4_cat_path(tile: str, filt: str) -> Path:
-    matches = sorted(glob.glob(str(L4_CAT_DIR / filt / f"*_{tile}_{filt.lower()}_cat.parquet")))
+    base = L4_CAT_CONTROL_DIR if tile in CONTROL_TILES else L4_CAT_DIR
+    matches = sorted(glob.glob(str(base / filt / f"*_{tile}_{filt.lower()}_cat.parquet")))
     if len(matches) != 1:
         raise FileNotFoundError(f"Expected 1 L4 cat for {tile} {filt}, found {len(matches)}: {matches}")
     return Path(matches[0])

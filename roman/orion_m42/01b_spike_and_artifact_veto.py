@@ -15,8 +15,11 @@ from config import DERIVED_DIR, FILTERS, TILES, get_l3_path
 warnings.filterwarnings("ignore", category=RuntimeWarning)
 
 
-def compute_spike_metrics_for_tile(df_tile: pd.DataFrame, tile: str) -> pd.DataFrame:
-    """For each source in tile, measure azimuthal opposite-wedge ridge score in F062, F106, F158, F213."""
+def compute_spike_metrics_for_tile(df_tile: pd.DataFrame, tile: str, raw_bands: dict | None = None) -> pd.DataFrame:
+    """For each source in tile, measure azimuthal opposite-wedge ridge score in F062, F106, F158, F213.
+
+    ``raw_bands`` (``{filter: {"data"}}``) replaces the on-disk coadds (injection runs, scripts 09+).
+    """
     half = 13  # 27x27 px stamp (1.48" x 1.48")
     yy, xx = np.mgrid[-half : half + 1, -half : half + 1]
     rr = np.hypot(xx, yy)
@@ -35,8 +38,11 @@ def compute_spike_metrics_for_tile(df_tile: pd.DataFrame, tile: str) -> pd.DataF
         asym_ratio = np.full(n, np.nan, dtype=np.float32)
         core_nan_cnt = np.full(n, -1, dtype=np.int16)
 
-        with asdf.open(get_l3_path(tile, filt), lazy_load=True, memmap=True) as af:
-            data = np.asarray(af["roman"]["data"], dtype=np.float32)
+        if raw_bands is not None:
+            data = raw_bands[filt]["data"]
+        else:
+            with asdf.open(get_l3_path(tile, filt), lazy_load=True, memmap=True) as af:
+                data = np.asarray(af["roman"]["data"], dtype=np.float32)
 
         h, w = data.shape
         xs = df_tile[f"x_{filt}"].to_numpy()
@@ -100,15 +106,7 @@ def main() -> None:
 
     for col in metrics.columns:
         df[col] = metrics[col].to_numpy()
-
-    # Summarize worst (maximum) ridge score across detected bands (SNR >= 6)
-    ridge_vals = []
-    for filt in ["F062", "F106", "F158", "F213"]:
-        r = np.where((df[f"snr_{filt}"] >= 6) & (~df[f"sat_{filt}"]), df[f"ridge_{filt}"], np.nan)
-        ridge_vals.append(r)
-    ridge_stack = np.vstack(ridge_vals)
-    df["ridge_med_det"] = np.nanmedian(ridge_stack, axis=0)
-    df["ridge_max_det"] = np.nanmax(ridge_stack, axis=0)
+    df = apply_spike_flags(df)
 
     # Check Gaia DR3 confirmed ONC members to verify ZERO real stars are falsely flagged!
     gaia_onc = df[df["gaia_onc_member"] & (~df["sat_F158"]) & (~df["sat_F213"])]
@@ -118,6 +116,30 @@ def main() -> None:
     inner_all = df[df["r_trap_pc"] < 0.06]
     print(f"  [Inner r<0.06 pc (N={len(inner_all)})]: "
           f"ridge_med P50={inner_all['ridge_med_det'].median():.3f}, frac(ridge_med > 0.22)={float((inner_all['ridge_med_det'] > 0.22).mean())*100:.1f}%")
+
+    n_veto = int(df["is_spike_artifact"].sum())
+    n_clean_pt = int(df["is_clean_star"].sum())
+    print(f"[Phase 1b DONE in {time.time() - t0:.1f}s] Vetoed {n_veto:,} spike/filament artifacts ({100*n_veto/len(df):.1f}%) -> {n_clean_pt:,} ultra-clean stars!")
+    for filt in FILTERS:
+        nc = int(((df[f"core_nan_{filt}"] > 0) & df["is_clean_star"] & (df[f"snr_{filt}"] >= 5)).sum())
+        nt = int((df["is_clean_star"] & (df[f"snr_{filt}"] >= 5)).sum())
+        print(f"  [Core NaN audit {filt}] {nc:4d}/{nt:4d} clean stars have >=1 NaN pixel in r<=2.5 px (flagged via core_nan_{filt})")
+    for tile, grp in df.groupby("tile"):
+        print(f"  {tile}: total={len(grp):4d}, vetoed={int(grp['is_spike_artifact'].sum()):4d} ({100*grp['is_spike_artifact'].mean():4.1f}%), clean_stars={int(grp['is_clean_star'].sum()):4d}")
+
+    df.to_parquet(cat_path, index=False)
+
+
+def apply_spike_flags(df: pd.DataFrame) -> pd.DataFrame:
+    """Turn the per-band ridge scores into the artifact veto and the clean-star flags."""
+    # Summarize worst (maximum) ridge score across detected bands (SNR >= 6)
+    ridge_vals = []
+    for filt in ["F062", "F106", "F158", "F213"]:
+        r = np.where((df[f"snr_{filt}"] >= 6) & (~df[f"sat_{filt}"]), df[f"ridge_{filt}"], np.nan)
+        ridge_vals.append(r)
+    ridge_stack = np.vstack(ridge_vals)
+    df["ridge_med_det"] = np.nanmedian(ridge_stack, axis=0)
+    df["ridge_max_det"] = np.nanmax(ridge_stack, axis=0)
 
     # Flag diffraction-spike / linear-filament artifacts cleanly:
     # A genuine star has ridge_med_det ~ 0.01 - 0.12 (even in bright nebulosity);
@@ -133,18 +155,7 @@ def main() -> None:
 
     df["is_clean_star"] = df["is_point_like"] & (~df["is_spike_artifact"])
     df["is_clean_compact"] = (~df["is_spike_artifact"])
-
-    n_veto = int(df["is_spike_artifact"].sum())
-    n_clean_pt = int(df["is_clean_star"].sum())
-    print(f"[Phase 1b DONE in {time.time() - t0:.1f}s] Vetoed {n_veto:,} spike/filament artifacts ({100*n_veto/len(df):.1f}%) -> {n_clean_pt:,} ultra-clean stars!")
-    for filt in FILTERS:
-        nc = int(((df[f"core_nan_{filt}"] > 0) & df["is_clean_star"] & (df[f"snr_{filt}"] >= 5)).sum())
-        nt = int((df["is_clean_star"] & (df[f"snr_{filt}"] >= 5)).sum())
-        print(f"  [Core NaN audit {filt}] {nc:4d}/{nt:4d} clean stars have >=1 NaN pixel in r<=2.5 px (flagged via core_nan_{filt})")
-    for tile, grp in df.groupby("tile"):
-        print(f"  {tile}: total={len(grp):4d}, vetoed={int(grp['is_spike_artifact'].sum()):4d} ({100*grp['is_spike_artifact'].mean():4.1f}%), clean_stars={int(grp['is_clean_star'].sum()):4d}")
-
-    df.to_parquet(cat_path, index=False)
+    return df
 
 
 if __name__ == "__main__":

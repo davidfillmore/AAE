@@ -1,0 +1,659 @@
+{
+ "trend": {
+  "F158_F213": [
+   -0.14135360717773438,
+   0.028632164001464844,
+   0.20193862915039062,
+   0.38527870178222656,
+   0.5717000961303711,
+   0.7750673294067383,
+   0.9840354919433594,
+   1.1965503692626953,
+   1.4354686737060547,
+   1.7238245010375977
+  ],
+  "ex_jhk": [
+   -0.03021986343706103,
+   -0.006552226449333208,
+   0.014265955990930569,
+   0.02280501842481561,
+   0.03556434986440251,
+   0.07178386942086439,
+   0.107499134069919,
+   0.14585294575509578,
+   0.19268324410086782,
+   0.23732855595955232
+  ]
+ },
+ "counts": {
+  "F158 < 18": {
+   "core": {
+    "measured": 1611,
+    "published": 22,
+    "above_dust_trend": 18,
+    "star_like": 12
+   },
+   "control": {
+    "measured": 698,
+    "published": 9,
+    "above_dust_trend": 9,
+    "star_like": 2
+   }
+  },
+  "F213 < 20": {
+   "core": {
+    "measured": 6503,
+    "published": 60,
+    "above_dust_trend": 29,
+    "star_like": 26
+   },
+   "control": {
+    "measured": 7235,
+    "published": 4,
+    "above_dust_trend": 2,
+    "star_like": 1
+   }
+  },
+  "F213 20-21": {
+   "core": {
+    "measured": 6567,
+    "published": 29,
+    "above_dust_trend": 12,
+    "star_like": 11
+   },
+   "control": {
+    "measured": 8277,
+    "published": 2,
+    "above_dust_trend": 2,
+    "star_like": 1
+   }
+  },
+  "F213 21-22.5": {
+   "core": {
+    "measured": 12762,
+    "published": 48,
+    "above_dust_trend": 25,
+    "star_like": 15
+   },
+   "control": {
+    "measured": 16839,
+    "published": 10,
+    "above_dust_trend": 6,
+    "star_like": 2
+   }
+  },
+  "reliable range": {
+   "core": {
+    "measured": 25832,
+    "published": 137,
+    "above_dust_trend": 66,
+    "star_like": 52
+   },
+   "control": {
+    "measured": 32351,
+    "published": 16,
+    "above_dust_trend": 10,
+    "star_like": 4
+   }
+  },
+  "F213 22.5-23.5": {
+   "core": {
+    "measured": 8298,
+    "published": 57,
+    "above_dust_trend": 37,
+    "star_like": 19
+   },
+   "control": {
+    "measured": 11655,
+    "published": 27,
+    "above_dust_trend": 18,
+    "star_like": 6
+   }
+  },
+  "F213 > 23.5": {
+   "core": {
+    "measured": 3387,
+    "published": 23,
+    "above_dust_trend": 9,
+    "star_like": 7
+   },
+   "control": {
+    "measured": 9457,
+    "published": 92,
+    "above_dust_trend": 56,
+    "star_like": 42
+   }
+  }
+ },
+ "expected_background_in_core": {
+  "G23": {
+   "reliable range": 5.119951564041242,
+   "F213 22.5-23.5": 6.529953275793467,
+   "F213 > 23.5": 7.503373657633194
+  },
+  "F99": {
+   "reliable range": 4.918315902549793,
+   "F213 22.5-23.5": 6.243696888087028,
+   "F213 > 23.5": 7.001240468377684
+  }
+ },
+ "jwst_verdict_by_roman_check": {
+  "F129 not usable, undecided": {
+   "published": 16,
+   "measured_by_jwst": 4,
+   "excess": 1,
+   "none": 2,
+   "unclear": 1
+  },
+  "blended with a brighter star": {
+   "published": 1,
+   "measured_by_jwst": 0,
+   "excess": 0,
+   "none": 0,
+   "unclear": 0
+  },
+  "central pixels too bright": {
+   "published": 7,
+   "measured_by_jwst": 2,
+   "excess": 0,
+   "none": 2,
+   "unclear": 0
+  },
+  "extended, probably a galaxy": {
+   "published": 30,
+   "measured_by_jwst": 2,
+   "excess": 1,
+   "none": 1,
+   "unclear": 0
+  },
+  "no significant excess beyond dust": {
+   "published": 92,
+   "measured_by_jwst": 29,
+   "excess": 13,
+   "none": 9,
+   "unclear": 7
+  },
+  "passes all checks": {
+   "published": 52,
+   "measured_by_jwst": 22,
+   "excess": 19,
+   "none": 1,
+   "unclear": 2
+  },
+  "passes without F129": {
+   "published": 3,
+   "measured_by_jwst": 1,
+   "excess": 1,
+   "none": 0,
+   "unclear": 0
+  },
+  "too bright for reliable photometry": {
+   "published": 12,
+   "measured_by_jwst": 7,
+   "excess": 2,
+   "none": 4,
+   "unclear": 1
+  },
+  "too faint to exclude the background": {
+   "published": 26,
+   "measured_by_jwst": 5,
+   "excess": 3,
+   "none": 1,
+   "unclear": 1
+  }
+ },
+ "results_of_239": {
+  "undecided": 113,
+  "infrared excess confirmed with JWST": 34,
+  "candidate, not measured by JWST": 32,
+  "probably a galaxy": 30,
+  "no infrared excess with JWST": 19,
+  "artefact or blend": 6,
+  "infrared excess with JWST, may be a galaxy": 5
+ },
+ "results_of_class1": {
+  "undecided": 47,
+  "infrared excess confirmed with JWST": 15,
+  "no infrared excess with JWST": 11,
+  "probably a galaxy": 9,
+  "candidate, not measured by JWST": 8,
+  "artefact or blend": 3
+ },
+ "passing_by_distance_from_HD92206": [
+  {
+   "pc": [
+    0,
+    1
+   ],
+   "passing": 9,
+   "measured": 1846
+  },
+  {
+   "pc": [
+    1,
+    2
+   ],
+   "passing": 18,
+   "measured": 4451
+  },
+  {
+   "pc": [
+    2,
+    3
+   ],
+   "passing": 15,
+   "measured": 4651
+  },
+  {
+   "pc": [
+    3,
+    4
+   ],
+   "passing": 8,
+   "measured": 4528
+  },
+  {
+   "pc": [
+    4,
+    7
+   ],
+   "passing": 2,
+   "measured": 10356
+  }
+ ],
+ "variability": {
+  "ordinary": {
+   "measured": 5462,
+   "changed": 203
+  },
+  "published, confirmed with JWST": {
+   "measured": 15,
+   "changed": 3
+  },
+  "published, no excess with JWST": {
+   "measured": 7,
+   "changed": 1
+  },
+  "passes the Roman checks": {
+   "measured": 20,
+   "changed": 6
+  }
+ },
+ "known_objects": {
+  "spitzer_spicy": {
+   "in_field": 43,
+   "measured": 25,
+   "published": 3
+  },
+  "proposed_outflow_driving_sources": {
+   "in_field": 23,
+   "published_within_1_arcsec": [
+    4147,
+    16947
+   ],
+   "expected_by_chance": 0.07975,
+   "p": 0.00275,
+   "with_a_source_measured_in_F158_F184_F213": 8
+  },
+  "chance_of_a_catalogued_neighbour_within_0p8_arcsec": 0.46649998700409223
+ },
+ "discoveries": {
+  "CAR-CI-01": {
+   "source_id": 82071,
+   "F213": 19.76,
+   "result": "undecided",
+   "roman_check": "F129 not usable, undecided",
+   "in_jwst_field": true,
+   "jwst_excess": 0.46,
+   "jwst_excess_error": 0.28,
+   "excess_beyond_dust": 0.76,
+   "excess_sigma": 3.9,
+   "second_index_sigma": 1.5
+  },
+  "CAR-CI-02": {
+   "source_id": 2932,
+   "F213": 17.0,
+   "result": "undecided",
+   "roman_check": "no significant excess beyond dust",
+   "in_jwst_field": true,
+   "jwst_excess": 0.36,
+   "jwst_excess_error": 0.54,
+   "excess_beyond_dust": -0.1,
+   "excess_sigma": -1.4,
+   "second_index_sigma": -0.5
+  },
+  "CAR-CI-03": {
+   "source_id": 14808,
+   "F213": 20.65,
+   "result": "undecided",
+   "roman_check": "F129 not usable, undecided",
+   "in_jwst_field": true,
+   "jwst_excess": 0.88,
+   "jwst_excess_error": 0.41,
+   "excess_beyond_dust": null,
+   "excess_sigma": null,
+   "second_index_sigma": 1.0
+  },
+  "CAR-CI-04": {
+   "source_id": 2397,
+   "F213": 18.69,
+   "result": "undecided",
+   "roman_check": "no significant excess beyond dust",
+   "in_jwst_field": false,
+   "jwst_excess": null,
+   "jwst_excess_error": null,
+   "excess_beyond_dust": -0.23,
+   "excess_sigma": -3.3,
+   "second_index_sigma": -0.4
+  },
+  "CAR-CI-05": {
+   "source_id": 11614,
+   "F213": 20.21,
+   "result": "infrared excess confirmed with JWST",
+   "roman_check": "no significant excess beyond dust",
+   "in_jwst_field": true,
+   "jwst_excess": 1.4,
+   "jwst_excess_error": 0.3,
+   "excess_beyond_dust": 0.28,
+   "excess_sigma": 2.2,
+   "second_index_sigma": 3.7
+  },
+  "CAR-CI-06": {
+   "source_id": 10720,
+   "F213": 19.25,
+   "result": "infrared excess confirmed with JWST",
+   "roman_check": "no significant excess beyond dust",
+   "in_jwst_field": true,
+   "jwst_excess": 1.15,
+   "jwst_excess_error": 0.33,
+   "excess_beyond_dust": -0.0,
+   "excess_sigma": -0.0,
+   "second_index_sigma": 2.3
+  },
+  "CAR-CI-07": {
+   "source_id": 23030,
+   "F213": 20.93,
+   "result": "undecided",
+   "roman_check": "no significant excess beyond dust",
+   "in_jwst_field": true,
+   "jwst_excess": 0.73,
+   "jwst_excess_error": 0.34,
+   "excess_beyond_dust": 0.17,
+   "excess_sigma": 1.4,
+   "second_index_sigma": 2.7
+  },
+  "CAR-CI-08": {
+   "source_id": 6437,
+   "F213": 19.37,
+   "result": "undecided",
+   "roman_check": "F129 not usable, undecided",
+   "in_jwst_field": false,
+   "jwst_excess": null,
+   "jwst_excess_error": null,
+   "excess_beyond_dust": -0.58,
+   "excess_sigma": -3.2,
+   "second_index_sigma": 0.4
+  },
+  "CAR-CI-09": {
+   "source_id": 86534,
+   "F213": 20.1,
+   "result": "undecided",
+   "roman_check": "F129 not usable, undecided",
+   "in_jwst_field": false,
+   "jwst_excess": null,
+   "jwst_excess_error": null,
+   "excess_beyond_dust": -0.45,
+   "excess_sigma": -0.7,
+   "second_index_sigma": -0.7
+  },
+  "CAR-CI-10": {
+   "source_id": 3977,
+   "F213": 19.37,
+   "result": "infrared excess confirmed with JWST",
+   "roman_check": "no significant excess beyond dust",
+   "in_jwst_field": true,
+   "jwst_excess": 1.41,
+   "jwst_excess_error": 0.26,
+   "excess_beyond_dust": 0.04,
+   "excess_sigma": 0.5,
+   "second_index_sigma": 3.8
+  },
+  "CAR-CI-11": {
+   "source_id": 2765,
+   "F213": 17.3,
+   "result": "candidate, not measured by JWST",
+   "roman_check": "passes without F129",
+   "in_jwst_field": false,
+   "jwst_excess": null,
+   "jwst_excess_error": null,
+   "excess_beyond_dust": 0.59,
+   "excess_sigma": 8.8,
+   "second_index_sigma": 7.4
+  },
+  "CAR-CI-12": {
+   "source_id": 2873,
+   "F213": 18.02,
+   "result": "candidate, not measured by JWST",
+   "roman_check": "passes all checks",
+   "in_jwst_field": false,
+   "jwst_excess": null,
+   "jwst_excess_error": null,
+   "excess_beyond_dust": 0.41,
+   "excess_sigma": 6.4,
+   "second_index_sigma": 4.8
+  },
+  "CAR-CI-13": {
+   "source_id": 3665,
+   "F213": 19.02,
+   "result": "candidate, not measured by JWST",
+   "roman_check": "passes all checks",
+   "in_jwst_field": false,
+   "jwst_excess": null,
+   "jwst_excess_error": null,
+   "excess_beyond_dust": 0.47,
+   "excess_sigma": 7.1,
+   "second_index_sigma": 4.6
+  },
+  "CAR-CI-14": {
+   "source_id": 28637,
+   "F213": 21.19,
+   "result": "undecided",
+   "roman_check": "F129 not usable, undecided",
+   "in_jwst_field": true,
+   "jwst_excess": null,
+   "jwst_excess_error": null,
+   "excess_beyond_dust": 1.1,
+   "excess_sigma": 5.6,
+   "second_index_sigma": 4.3
+  },
+  "CAR-CI-15": {
+   "source_id": 28821,
+   "F213": 21.94,
+   "result": "undecided",
+   "roman_check": "no significant excess beyond dust",
+   "in_jwst_field": true,
+   "jwst_excess": 0.48,
+   "jwst_excess_error": 0.26,
+   "excess_beyond_dust": 0.36,
+   "excess_sigma": 2.8,
+   "second_index_sigma": 0.5
+  },
+  "CAR-CI-16": {
+   "source_id": 27632,
+   "F213": 21.36,
+   "result": "undecided",
+   "roman_check": "no significant excess beyond dust",
+   "in_jwst_field": false,
+   "jwst_excess": null,
+   "jwst_excess_error": null,
+   "excess_beyond_dust": 0.35,
+   "excess_sigma": 3.7,
+   "second_index_sigma": 1.4
+  },
+  "CAR-OUT-01": {
+   "source_id": 9267,
+   "F213": 20.09,
+   "result": "undecided",
+   "roman_check": "F129 not usable, undecided",
+   "in_jwst_field": true,
+   "jwst_excess": null,
+   "jwst_excess_error": null,
+   "excess_beyond_dust": 0.59,
+   "excess_sigma": 8.5,
+   "second_index_sigma": 2.0
+  },
+  "CAR-OUT-02": {
+   "source_id": 18158,
+   "F213": 20.56,
+   "result": "no infrared excess with JWST",
+   "roman_check": "no significant excess beyond dust",
+   "in_jwst_field": true,
+   "jwst_excess": 0.15,
+   "jwst_excess_error": 0.22,
+   "excess_beyond_dust": 0.1,
+   "excess_sigma": 1.5,
+   "second_index_sigma": 0.0
+  },
+  "CAR-OUT-03": {
+   "source_id": 54563,
+   "F213": 22.93,
+   "result": "undecided",
+   "roman_check": "too faint to exclude the background",
+   "in_jwst_field": true,
+   "jwst_excess": 0.7,
+   "jwst_excess_error": 0.26,
+   "excess_beyond_dust": 0.41,
+   "excess_sigma": 5.6,
+   "second_index_sigma": 3.8
+  },
+  "CAR-OUT-04": {
+   "source_id": 61667,
+   "F213": 23.12,
+   "result": "infrared excess with JWST, may be a galaxy",
+   "roman_check": "too faint to exclude the background",
+   "in_jwst_field": true,
+   "jwst_excess": 1.09,
+   "jwst_excess_error": 0.26,
+   "excess_beyond_dust": 0.46,
+   "excess_sigma": 6.2,
+   "second_index_sigma": 2.7
+  },
+  "CAR-VLM-01": {
+   "source_id": 41977,
+   "F213": 22.09,
+   "result": "probably a galaxy",
+   "roman_check": "extended, probably a galaxy",
+   "in_jwst_field": true,
+   "jwst_excess": null,
+   "jwst_excess_error": null,
+   "excess_beyond_dust": 0.4,
+   "excess_sigma": 5.9,
+   "second_index_sigma": 4.5
+  },
+  "CAR-VLM-02": {
+   "source_id": 45959,
+   "F213": 22.59,
+   "result": "probably a galaxy",
+   "roman_check": "extended, probably a galaxy",
+   "in_jwst_field": true,
+   "jwst_excess": null,
+   "jwst_excess_error": null,
+   "excess_beyond_dust": 0.38,
+   "excess_sigma": 5.0,
+   "second_index_sigma": 2.5
+  },
+  "CAR-VLM-04": {
+   "source_id": 69604,
+   "F213": 23.47,
+   "result": "undecided",
+   "roman_check": "too faint to exclude the background",
+   "in_jwst_field": false,
+   "jwst_excess": null,
+   "jwst_excess_error": null,
+   "excess_beyond_dust": 0.44,
+   "excess_sigma": 5.5,
+   "second_index_sigma": 5.5
+  },
+  "CAR-VLM-05": {
+   "source_id": 72122,
+   "F213": 23.82,
+   "result": "undecided",
+   "roman_check": "too faint to exclude the background",
+   "in_jwst_field": false,
+   "jwst_excess": null,
+   "jwst_excess_error": null,
+   "excess_beyond_dust": 0.44,
+   "excess_sigma": 5.2,
+   "second_index_sigma": 1.5
+  },
+  "CAR-VLM-06": {
+   "source_id": 73480,
+   "F213": 23.76,
+   "result": "undecided",
+   "roman_check": "no significant excess beyond dust",
+   "in_jwst_field": false,
+   "jwst_excess": null,
+   "jwst_excess_error": null,
+   "excess_beyond_dust": 0.31,
+   "excess_sigma": 3.8,
+   "second_index_sigma": 3.2
+  },
+  "CAR-VLM-07": {
+   "source_id": 65872,
+   "F213": 23.24,
+   "result": "artefact or blend",
+   "roman_check": "blended with a brighter star",
+   "in_jwst_field": false,
+   "jwst_excess": null,
+   "jwst_excess_error": null,
+   "excess_beyond_dust": 0.39,
+   "excess_sigma": 3.8,
+   "second_index_sigma": 1.0
+  },
+  "CAR-VLM-08": {
+   "source_id": 72346,
+   "F213": 23.84,
+   "result": "undecided",
+   "roman_check": "too faint to exclude the background",
+   "in_jwst_field": false,
+   "jwst_excess": null,
+   "jwst_excess_error": null,
+   "excess_beyond_dust": 0.5,
+   "excess_sigma": 4.2,
+   "second_index_sigma": -0.3
+  },
+  "CAR-VLM-09": {
+   "source_id": 69041,
+   "F213": 23.52,
+   "result": "undecided",
+   "roman_check": "no significant excess beyond dust",
+   "in_jwst_field": false,
+   "jwst_excess": null,
+   "jwst_excess_error": null,
+   "excess_beyond_dust": 0.35,
+   "excess_sigma": 3.7,
+   "second_index_sigma": 4.2
+  },
+  "CAR-VLM-10": {
+   "source_id": 72359,
+   "F213": 23.76,
+   "result": "undecided",
+   "roman_check": "too faint to exclude the background",
+   "in_jwst_field": false,
+   "jwst_excess": null,
+   "jwst_excess_error": null,
+   "excess_beyond_dust": 0.41,
+   "excess_sigma": 4.5,
+   "second_index_sigma": 2.9
+  }
+ },
+ "results_of_29": {
+  "undecided": 18,
+  "infrared excess confirmed with JWST": 3,
+  "candidate, not measured by JWST": 3,
+  "probably a galaxy": 2,
+  "no infrared excess with JWST": 1,
+  "infrared excess with JWST, may be a galaxy": 1,
+  "artefact or blend": 1
+ }
+}

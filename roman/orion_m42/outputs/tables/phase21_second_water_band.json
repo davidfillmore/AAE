@@ -1,0 +1,152 @@
+{
+ "n_late_type": 41,
+ "references": {
+  "field stars and dropouts": {
+   "n": 116,
+   "index_late_type_p16_p50_p84": [
+    0.2222545402060769,
+    0.28751425445923395,
+    0.40555248932545945
+   ],
+   "index_ordinary_p16_p50_p84": [
+    -0.33526814621049167,
+    -0.018126666847696704,
+    0.1454789046739206
+   ],
+   "correlation_of_the_indices": 0.44187137200630455,
+   "sources": {
+    "2947": {
+     "W": 0.6494849983154377,
+     "second_index": 0.1975298223130011,
+     "second_index_error": 0.05341333222512803,
+     "share_of_ordinary_at_or_above": 0.09482758620689655,
+     "share_of_late_type_at_or_below": 0.12195121951219512,
+     "ordinary_as_high_in_both": 0,
+     "probability_late_type": 0.10266973198312433
+    },
+    "1719": {
+     "W": 0.6145286080304215,
+     "second_index": 0.14311796498703533,
+     "second_index_error": 0.07578920593493903,
+     "share_of_ordinary_at_or_above": 0.1724137931034483,
+     "share_of_late_type_at_or_below": 0.024390243902439025,
+     "ordinary_as_high_in_both": 2,
+     "probability_late_type": 0.05407486069951408
+    },
+    "2705": {
+     "W": 0.6293707878455141,
+     "second_index": 0.30641417869914633,
+     "second_index_error": 0.06284177364356852,
+     "share_of_ordinary_at_or_above": 0.034482758620689655,
+     "share_of_late_type_at_or_below": 0.5365853658536586,
+     "ordinary_as_high_in_both": 0,
+     "probability_late_type": 0.15272348334331026
+    }
+   }
+  },
+  "field stars of similar brightness": {
+   "n": 34,
+   "index_late_type_p16_p50_p84": [
+    0.1960149728412805,
+    0.2537564922254436,
+    0.37780568985114144
+   ],
+   "index_ordinary_p16_p50_p84": [
+    -0.7534081929446033,
+    -0.0500380698148426,
+    0.12507437339357927
+   ],
+   "correlation_of_the_indices": 0.3555385790679908,
+   "sources": {
+    "2947": {
+     "W": 0.6494849983154377,
+     "second_index": 0.1662646680908999,
+     "second_index_error": 0.05341333222512803,
+     "share_of_ordinary_at_or_above": 0.029411764705882353,
+     "share_of_late_type_at_or_below": 0.0975609756097561,
+     "ordinary_as_high_in_both": 0,
+     "probability_late_type": 0.12109269560566932
+    },
+    "1719": {
+     "W": 0.6145286080304215,
+     "second_index": 0.12092088359961384,
+     "second_index_error": 0.07578920593493903,
+     "share_of_ordinary_at_or_above": 0.17647058823529413,
+     "share_of_late_type_at_or_below": 0.024390243902439025,
+     "ordinary_as_high_in_both": 2,
+     "probability_late_type": 0.07075793134640664
+    },
+    "2705": {
+     "W": 0.6293707878455141,
+     "second_index": 0.27819140724561997,
+     "second_index_error": 0.06284177364356852,
+     "share_of_ordinary_at_or_above": 0.029411764705882353,
+     "share_of_late_type_at_or_below": 0.5365853658536586,
+     "ordinary_as_high_in_both": 0,
+     "probability_late_type": 0.1686260481767965
+    }
+   }
+  },
+  "dropouts behind the same cloud": {
+   "n": 27,
+   "index_late_type_p16_p50_p84": [
+    0.18499526538720615,
+    0.32818939330757646,
+    0.5319791635582602
+   ],
+   "index_ordinary_p16_p50_p84": [
+    -0.1415853828684185,
+    0.021703553922869046,
+    0.131043863041801
+   ],
+   "correlation_of_the_indices": 0.3681318681318681,
+   "sources": {
+    "2947": {
+     "W": 0.6494849983154377,
+     "second_index": 0.34668505388798276,
+     "second_index_error": 0.05341333222512803,
+     "share_of_ordinary_at_or_above": 0.0,
+     "share_of_late_type_at_or_below": 0.5365853658536586,
+     "ordinary_as_high_in_both": 0,
+     "probability_late_type": 0.5319339103964654
+    },
+    "1719": {
+     "W": 0.6145286080304215,
+     "second_index": 0.05819909143226509,
+     "second_index_error": 0.07578920593493903,
+     "share_of_ordinary_at_or_above": 0.3333333333333333,
+     "share_of_late_type_at_or_below": 0.04878048780487805,
+     "ordinary_as_high_in_both": 0,
+     "probability_late_type": 0.020948096720882773
+    },
+    "2705": {
+     "W": 0.6293707878455141,
+     "second_index": 0.3770364036475402,
+     "second_index_error": 0.06284177364356852,
+     "share_of_ordinary_at_or_above": 0.0,
+     "share_of_late_type_at_or_below": 0.5853658536585366,
+     "ordinary_as_high_in_both": 0,
+     "probability_late_type": 0.700937619601613
+    }
+   }
+  }
+ },
+ "first_index_against_reddening": {
+  "spearman": -0.700357657609566,
+  "2947": {
+   "ordinary_sources_of_similar_reddening": 36,
+   "median_W": 0.34503372713077285,
+   "as_high": 1
+  },
+  "1719": {
+   "ordinary_sources_of_similar_reddening": 6,
+   "median_W": 0.46721003995714544,
+   "as_high": 1
+  },
+  "2705": {
+   "ordinary_sources_of_similar_reddening": 39,
+   "median_W": 0.3292578926344514,
+   "as_high": 2
+  }
+ }
+}

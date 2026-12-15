@@ -397,7 +397,7 @@ def main() -> None:
     print(f"    By Selection Tier : Tier 1 (L3 4-Band JHK) = {n_t1:,} | Tier 2 (L3 Deep Embedded 3-Band) = {n_t2:,}")
     print(f"    By SED Class      : Class II Disk = {n_c2:,} | Class I / Deeply Embedded = {n_c1:,}")
     print(f"    External Overlap  : SIMBAD Y*O/Y*? = {n_sim_rec} | AllWISE W1-W2>=0.35 = {n_wise_yso} | Chandra X-ray = {n_xray_yso}/{n_xray_tot}")
-    print(f"    Novelty           : Not in SIMBAD = {n_new_no_sim:,} ({100*n_new_no_sim/max(len(ydf),1):.1f}%) | Undetected by VLT/HAWK-I = {n_new_no_hawki:,} ({100*n_new_no_hawki/max(len(ydf),1):.1f}%)!")
+    print(f"    Novelty           : Not in SIMBAD = {n_new_no_sim:,} ({100*n_new_no_sim/max(len(ydf),1):.1f}%) | Undetected by VISTA = {n_new_no_hawki:,} ({100*n_new_no_hawki/max(len(ydf),1):.1f}%)!")
 
     yso_cols = [
         "source_id", "tile", "ra", "dec", "yso_class", "yso_tier",

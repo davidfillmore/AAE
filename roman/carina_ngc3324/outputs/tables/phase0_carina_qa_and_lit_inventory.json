@@ -30,7 +30,7 @@
     },
     "preibisch14_hawki": {
       "catalog": "J/A+A/572/A116",
-      "desc": "Preibisch et al. (2014) VLT/HAWK-I Deep Carina Survey",
+      "desc": "Preibisch et al. (2014) VISTA Carina Nebula Survey",
       "tables": 1,
       "rows_per_table": [
         24964

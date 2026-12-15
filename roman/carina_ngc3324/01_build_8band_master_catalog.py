@@ -3,8 +3,8 @@
   1) Apply Gaia DR3 per-tile, per-filter astrometric alignment across all 32 L4 catalogs (4 tiles x 8 bands).
   2) Build the deduplicated, F213-anchored 8-band master catalog (~80k unique stars) with PSF photometry,
      morphology, diffraction-spike proximity flags, and cross-matches to Gaia DR3 (with kinematic NGC 3324
-     cluster membership), Preibisch+2014 VLT/HAWK-I (24,964 stars), 2MASS, AllWISE, and SIMBAD.
-  3) Audit PID 1059 (roman_wfi_photom_0098.asdf) AB zero points across 14-21.5 AB vs HAWK-I & Gaia DR3.
+     cluster membership), Preibisch+2014 VISTA (24,964 stars; columns named hawki_*), 2MASS, AllWISE, and SIMBAD.
+  3) Audit PID 1059 (roman_wfi_photom_0098.asdf) AB zero points across 14-21.5 AB vs VISTA & Gaia DR3.
   4) Render fig01_carina_footprint_and_astrometry_qa.png (incl. 8-band RGB preview of Cosmic Cliffs / Gum 31!)
      and fig02_carina_photometry_and_zp_audit.png.
 """
@@ -285,7 +285,7 @@ def main() -> None:
     print(f"\n[Gaia DR3] Matched {int(ghit.sum()):,} stars (med sep={np.nanmedian(df['gaia_sep_mas']):.1f} mas) | "
           f"NGC 3324/Carina kinematic clump: pm=({pmra_cl:.2f}, {pmdec_cl:.2f}) mas/yr, plx={plx_cl:.3f} mas ({1000/plx_cl:.0f} pc) -> {int(df['gaia_carina_member'].sum()):,} members!")
 
-    # 5. Cross-match Preibisch+2014 VLT/HAWK-I (24,964 deep JHKs stars!), 2MASS, AllWISE, & SIMBAD!
+    # 5. Cross-match Preibisch+2014 VISTA (24,964 deep JHKs stars!), 2MASS, AllWISE, & SIMBAD!
     haw = pd.read_parquet(LIT_DIR / "preibisch14_hawki__table_1.parquet")
     haw_ra = pd.to_numeric(haw["_RA"], errors="coerce").to_numpy()
     haw_dec = pd.to_numeric(haw["_DE"], errors="coerce").to_numpy()
@@ -328,10 +328,10 @@ def main() -> None:
     is_s = np.where(shit, is_, 0)
     df["simbad_id"] = np.where(shit, sim["main_id"].astype(str).to_numpy()[is_s], "")
     df["simbad_otype"] = np.where(shit, sim["otype"].astype(str).to_numpy()[is_s], "")
-    print(f"[External Matches] HAWK-I (Preibisch+14): {int(hhit.sum()):,} | AllWISE: {int(df['wise_matched'].sum()):,} | SIMBAD: {int(shit.sum()):,}")
+    print(f"[External Matches] VISTA (Preibisch+14): {int(hhit.sum()):,} | AllWISE: {int(df['wise_matched'].sum()):,} | SIMBAD: {int(shit.sum()):,}")
 
     # 6. Bright-star glare / diffraction-spike proximity flag & clean stellar flag!
-    # Identify bright stars (Gaia G < 12.5 or HAWK-I Ks < 11.0 or Roman F213 < 13.5)
+    # Identify bright stars (Gaia G < 12.5 or VISTA Ks < 11.0 or Roman F213 < 13.5)
     bright_mask = (df["gaia_phot_g_mean_mag"] < 12.5) | (df["hawki_Ks"] < 11.0) | (df["mag_F213"] < 13.5)
     # Also include brightest Gaia stars not in F213 (e.g. saturated HD 92206 A/B/C!)
     g_br = gaia[gaia["phot_g_mean_mag"] < 12.5]
@@ -361,7 +361,7 @@ def main() -> None:
           f"(all-8-band detected: {int((df['is_clean_star'] & (df['n_bands_det'] == 8)).sum()):,}; "
           f"clean 5-NIR F106..F213: {int((df['is_clean_star'] & df['mag_F106'].notna() & df['mag_F129'].notna() & df['mag_F158'].notna() & df['mag_F184'].notna()).sum()):,})")
 
-    # 7. PID 1059 (photom_0098) Commissioning Zero-Point Audit vs Preibisch+2014 HAWK-I & Gaia DR3 (binned on Roman mag to avoid Eddington bias!)
+    # 7. PID 1059 (photom_0098) Commissioning Zero-Point Audit vs Preibisch+2014 VISTA & Gaia DR3 (binned on Roman mag to avoid Eddington bias!)
     zp_audit = {"hawki_bins": {}, "gaia_f062_bins": [], "gaia_f062": {}}
     clean_h = df[df["is_clean_star"] & df["hawki_matched"] & df["hawki_J"].notna() & df["hawki_H"].notna() & df["hawki_Ks"].notna()].copy()
     J_ab = clean_h["hawki_J"].to_numpy() + 0.91
@@ -372,7 +372,7 @@ def main() -> None:
         "F158": 0.836 * H_ab + 0.164 * J_ab,
         "F213": 0.942 * K_ab + 0.058 * H_ab,
     }
-    print("\n[Phase 1 ZP Audit] PID 1059 (photom_0098) vs Preibisch+2014 VLT/HAWK-I (binned on Roman mag, N=%d):" % len(clean_h))
+    print("\n[Phase 1 ZP Audit] PID 1059 (photom_0098) vs Preibisch+2014 VISTA (binned on Roman mag, N=%d):" % len(clean_h))
     bins = [(14.5, 16.0), (16.0, 17.5), (17.5, 19.0), (19.0, 20.5), (20.5, 22.0)]
     for filt in ("F129", "F158", "F213"):
         zp_audit["hawki_bins"][filt] = []
@@ -514,7 +514,7 @@ def main() -> None:
     fig.savefig(FIG_DIR / "fig01_carina_footprint_and_astrometry_qa.png")
     plt.close(fig)
 
-    # --- Figure 2: 8-Band Depth & Counts + photom_0098 ZP Audit vs HAWK-I + 8-Band PSF FWHM ---
+    # --- Figure 2: 8-Band Depth & Counts + photom_0098 ZP Audit vs VISTA + 8-Band PSF FWHM ---
     fig, axes = plt.subplots(1, 3, figsize=(18.0, 5.5), constrained_layout=True)
 
     # Panel A: Clean detections & 5-sigma depth across all 8 bands
@@ -534,7 +534,7 @@ def main() -> None:
     ax.set_title("8-Band Catalog Completeness & 5σ Depth\n(4× More Stars Revealed Through Dust at 2.13 µm!)")
     ax.grid(axis="y", alpha=0.25)
 
-    # Panel B: photom_0098 Commissioning ZP vs Gaia DR3 (F062) & VLT/HAWK-I (F129/F158/F213, binned on Roman mag!)
+    # Panel B: photom_0098 Commissioning ZP vs Gaia DR3 (F062) & VISTA (F129/F158/F213, binned on Roman mag!)
     ax = axes[1]
     if zp_audit["gaia_f062_bins"]:
         gb = zp_audit["gaia_f062_bins"]
@@ -545,7 +545,7 @@ def main() -> None:
         xm = [b["mid"] for b in bdata]
         ym = [b["dzp"] for b in bdata]
         ax.plot(xm, ym, f"-{mk}", color=col, lw=2.0, ms=7,
-                label=f"{filt} vs HAWK-I (19–21.5: {zp_audit[f'faint_19_21p5_dZP_{filt}']:+.2f}±{zp_audit[f'faint_19_21p5_MAD_{filt}']:.2f})")
+                label=f"{filt} vs VISTA (19–21.5: {zp_audit[f'faint_19_21p5_dZP_{filt}']:+.2f}±{zp_audit[f'faint_19_21p5_MAD_{filt}']:.2f})")
     ax.axhline(0.0, color="black", ls="--", lw=1.0)
     ax.axhspan(0.45, 0.67, color="#aaaaaa", alpha=0.18, label="Orion PID 1083 (photom_0097) range")
     ax.axvspan(16.5, 19.0, color="#ffbb78", alpha=0.14, label="RomanCAL IVM/PSF core transition")
@@ -553,7 +553,7 @@ def main() -> None:
     ax.set_ylim(-0.08, 0.85)
     ax.set_xlabel("Roman L4 AB Magnitude (binned on Roman / Gaia)")
     ax.set_ylabel(r"$\Delta{\rm ZP} = m_{\rm Roman,L4} - m_{\rm Ref,AB}$ (mag)")
-    ax.set_title("Commissioning ZP Audit: PID 1059 (photom_0098)\nvs. Gaia DR3 & VLT/HAWK-I (Colors Flat to <0.07 mag!)")
+    ax.set_title("Commissioning ZP Audit: PID 1059 (photom_0098)\nvs. Gaia DR3 & VISTA (Colors Flat to <0.07 mag!)")
     ax.legend(fontsize=7.1, loc="upper right", framealpha=0.93)
     ax.grid(alpha=0.25)
 

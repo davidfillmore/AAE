@@ -82,7 +82,7 @@ def control_tile_centres() -> dict:
     files = json.loads(MANIFEST.read_text())["files"]
     out = {}
     for f in files:
-        if f.get("level") == "L3_control" and f["s3_key"].endswith("_coadd.asdf"):
+        if f.get("target") == "orion" and f.get("level") == "L3_control" and f["s3_key"].endswith("_coadd.asdf"):
             out.setdefault(f["tile"], {"ra": f["ra_center"], "dec": f["dec_center"], "exptime": {}})["exptime"][f["filter"]] = f["exptime"]
     return out
 

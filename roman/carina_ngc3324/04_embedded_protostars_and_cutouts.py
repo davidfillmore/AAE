@@ -7,7 +7,7 @@
      limits in F062/F087/F106) on ALL 239 L3-verified YSOs + extreme F129-dropout embedded sources
      (F158-F213 >= 2.2, SNR_F213 >= 20), estimating de-reddened M_F213 and 1-2 Myr Baraffe+2015 /
      SONORA substellar/VLM mass regimes at d = 2.35 kpc (DM = 11.86).
-  3) Isolate top novel Roman-only (not in SIMBAD, mostly undetected by VLT/HAWK-I!) discoveries across
+  3) Isolate top novel Roman-only (not in SIMBAD, mostly undetected by VISTA!) discoveries across
      TWO tiers:
        - Group A: Top Deeply Embedded Class I Protostars (bright & extreme-red, A_V = 15-40 mag!)
        - Group B: Faint Optical-Dropout Very Low-Mass / Substellar Disk YSOs (F213 = 21.0-23.5 AB,
@@ -217,7 +217,7 @@ def render_vetting_gallery(rows: pd.DataFrame, out_png, title: str, cache: dict)
             if r_i == 0:
                 ax.set_title(col_titles[c_i], fontsize=9.0, fontweight="bold")
             if c_i == 0:
-                hk_flag = "HAWK-I" if row["hawki_matched"] else "NEW!"
+                hk_flag = "VISTA" if row["hawki_matched"] else "NEW!"
                 lbl = (f"{cid} (id={sid})\n{row['discovery_group']}\n"
                        f"F213={row['f8_mag_F213']:.2f} | {hk_flag}\n"
                        f"d_front={row['d_front_pc']:+.2f} pc, AV={row['av_nicer_local']:.0f}")
@@ -373,7 +373,7 @@ def main() -> None:
     #                         on/behind Cosmic Cliffs rim, strongest F158-F213 & l3_ex_jhk, bright-to-moderate F213<=21.2!)
     #   Group B (10 objects): Top Novel Optical-Dropout Very Low-Mass / Substellar Disk YSOs
     #                         (F213 in [21.0, 23.5], M_F213_abs >= 7.8 => VLM/BD regime ~25-80 M_Jup!,
-    #                         confirmed 4-band L3 disk excess >= 0.35 mag, F062 & F087 < 3σ dropout, NOT in HAWK-I or SIMBAD!)
+    #                         confirmed 4-band L3 disk excess >= 0.35 mag, F062 & F087 < 3σ dropout, NOT in VISTA or SIMBAD!)
     # =========================================================================
     novel_base = pool[
         (pool["simbad_id"] == "")

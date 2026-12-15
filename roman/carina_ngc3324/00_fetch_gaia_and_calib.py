@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Phase 0 (Carina / NGC 3324 / Gum 31, PID 1059):
   1) Fetch Gaia DR3 (propagated to epoch 2026.8096), 2MASS, VISTA VVV/VHS, Reiter+2022 JWST
-     Cosmic Cliffs outflows/YSOs, Povich+2011 Spitzer Carina YSOs, Preibisch+2014 HAWK-I Carina,
+     Cosmic Cliffs outflows/YSOs, Povich+2011 Spitzer Carina YSOs, Preibisch+2014 VISTA Carina,
      and SIMBAD objects via Harvard CfA VizieR & SIMBAD mirrors (using curl for macOS TLS!).
   2) Audit PID 1059 RomanCAL 1.2.0 (photom_0098) astrometry vs Gaia DR3 across ALL 8 bands,
      inter-band WCS offsets, PSF FWHM & EE(r=0.165"), bright-core NaN/weight holes, AND
@@ -103,7 +103,7 @@ def fetch_all_catalogs() -> dict:
         ("twomass", "II/246/out", "2MASS All-Sky Point Source Catalog (J, H, Ks)"),
         ("vvv_dr2", "II/348/vvv2", "VISTA Variables in the Via Lactea (VVV DR2 ZYJHKs)"),
         ("povich11_spitzer", "J/ApJS/194/14", "Povich et al. (2011) Carina Pan-Carina Spitzer YSOs"),
-        ("preibisch14_hawki", "J/A+A/572/A116", "Preibisch et al. (2014) VLT/HAWK-I Deep Carina Survey"),
+        ("preibisch14_hawki", "J/A+A/572/A116", "Preibisch et al. (2014) VISTA Carina Nebula Survey"),
         ("ohlendorf13_ngc3324", "J/A+A/552/A14", "Ohlendorf et al. (2013) NGC 3324 / Gum 31 YSOs & Herschel"),
         ("reiter22_jwst_cliffs", "J/MNRAS/517/5382", "Reiter et al. (2022) JWST NGC 3324 Cosmic Cliffs Outflows & YSOs"),
         ("broos11_chandra", "J/ApJS/194/2", "Broos et al. (2011) Chandra Carina Complex X-ray Catalog"),
@@ -348,7 +348,7 @@ def audit_carina_astrometry_and_zp() -> dict:
 def main() -> None:
     t0 = time.time()
     ensure_dirs()
-    print("[Phase 0A] Fetching Gaia DR3, 2MASS, VVV, JWST Reiter+22, Spitzer Povich+11, HAWK-I Preibisch+14, Ohlendorf+13, Chandra Broos+11 & SIMBAD...")
+    print("[Phase 0A] Fetching Gaia DR3, 2MASS, VVV, JWST Reiter+22, Spitzer Povich+11, VISTA Preibisch+14, Ohlendorf+13, Chandra Broos+11 & SIMBAD...")
     inv = fetch_all_catalogs()
     qa = audit_carina_astrometry_and_zp()
 

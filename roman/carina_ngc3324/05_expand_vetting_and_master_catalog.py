@@ -106,7 +106,7 @@ def render_gallery_c(rows: pd.DataFrame, out_png, title: str, cache: dict) -> No
             if r_i == 0:
                 ax.set_title(col_titles[c_i], fontsize=9.0, fontweight="bold")
             if c_i == 0:
-                hk = "HAWK-I" if row["hawki_matched"] else "NEW!"
+                hk = "VISTA" if row["hawki_matched"] else "NEW!"
                 lbl = (f"{cid} (id={sid})\n{row['discovery_group']}\n"
                        f"F213={row['f8_mag_F213']:.2f} | {hk}\n"
                        f"d_front={row['d_front_pc']:+.2f} pc, AV={row['av_nicer_local']:.0f}")

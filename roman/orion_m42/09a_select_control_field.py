@@ -151,7 +151,7 @@ def main() -> None:
         return
 
     data = json.loads(args.manifest.read_text())
-    keep = [f for f in data["files"] if f.get("level") not in ("L3_control", "L4_control_cat")]
+    keep = [f for f in data["files"] if f.get("target") != "orion" or f.get("level") not in ("L3_control", "L4_control_cat")]
     data["files"] = keep + entries
     data["total_wfi_files"] = len(data["files"])
     data["total_wfi_bytes"] = sum(int(f["bytes"]) for f in data["files"])

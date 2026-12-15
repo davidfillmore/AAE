@@ -1,0 +1,38 @@
+{
+ "core": {
+  "sources": 92620,
+  "measured": 40259,
+  "in_wide_net": 13281,
+  "candidates": 239,
+  "class1": 93,
+  "class2": 146,
+  "candidates_F213_below_22": 144,
+  "opposite_excess_all": 74,
+  "candidates_ignoring_the_wide_net": 252,
+  "per_skycell": {
+   "160m57x55y30": 61,
+   "160m57x55y31": 103,
+   "160m57x56y30": 28,
+   "160m57x56y31": 47
+  },
+  "median_F158_F213": 0.28618812561035156
+ },
+ "control": {
+  "sources": 98311,
+  "measured": 55752,
+  "in_wide_net": 11807,
+  "candidates": 144,
+  "class1": 33,
+  "class2": 111,
+  "candidates_F213_below_22": 17,
+  "opposite_excess_all": 77,
+  "candidates_ignoring_the_wide_net": 155,
+  "per_skycell": {
+   "160m57x47y26": 31,
+   "160m57x48y28": 25,
+   "160m57x58y32": 37,
+   "160m57x58y33": 51
+  },
+  "median_F158_F213": 0.17252349853515625
+ }
+}

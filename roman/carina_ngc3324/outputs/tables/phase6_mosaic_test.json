@@ -1,0 +1,230 @@
+{
+ "core": {
+  "F062": {
+   "zones": 34,
+   "share_of_sources_in_tested_zones": 0.8466745843230403,
+   "inputs_min_max": [
+    2,
+    6
+   ],
+   "relative_sharpness_min_max": [
+    -0.01628711720345588,
+    0.01608734404165646
+   ],
+   "centroid_shift_px_median_max": [
+    0.01807527421956405,
+    0.05332060514675828
+   ]
+  },
+  "F087": {
+   "zones": 43,
+   "share_of_sources_in_tested_zones": 0.8985208378320018,
+   "inputs_min_max": [
+    2,
+    6
+   ],
+   "relative_sharpness_min_max": [
+    -0.013035850756358713,
+    0.007653522561883674
+   ],
+   "centroid_shift_px_median_max": [
+    0.016591304119948955,
+    0.05159632136610681
+   ]
+  },
+  "F106": {
+   "zones": 46,
+   "share_of_sources_in_tested_zones": 0.9167998272511336,
+   "inputs_min_max": [
+    2,
+    6
+   ],
+   "relative_sharpness_min_max": [
+    -0.02806660485048873,
+    0.0099357406649776
+   ],
+   "centroid_shift_px_median_max": [
+    0.013259043145412444,
+    0.04705434674617469
+   ]
+  },
+  "F129": {
+   "zones": 46,
+   "share_of_sources_in_tested_zones": 0.9177499460159793,
+   "inputs_min_max": [
+    2,
+    6
+   ],
+   "relative_sharpness_min_max": [
+    -0.018721361040919593,
+    0.008942971789582366
+   ],
+   "centroid_shift_px_median_max": [
+    0.017548985820110198,
+    0.050697710512576495
+   ]
+  },
+  "F158": {
+   "zones": 46,
+   "share_of_sources_in_tested_zones": 0.9161952062189592,
+   "inputs_min_max": [
+    2,
+    6
+   ],
+   "relative_sharpness_min_max": [
+    -0.018278226831165867,
+    0.013876825383767555
+   ],
+   "centroid_shift_px_median_max": [
+    0.016571399904690986,
+    0.043990032261241506
+   ]
+  },
+  "F184": {
+   "zones": 46,
+   "share_of_sources_in_tested_zones": 0.9183545670481538,
+   "inputs_min_max": [
+    2,
+    6
+   ],
+   "relative_sharpness_min_max": [
+    -0.01337064491628448,
+    0.015029001356959393
+   ],
+   "centroid_shift_px_median_max": [
+    0.01854053152002731,
+    0.03942835126906857
+   ]
+  },
+  "F213": {
+   "zones": 48,
+   "share_of_sources_in_tested_zones": 0.9282768300583027,
+   "inputs_min_max": [
+    2,
+    6
+   ],
+   "relative_sharpness_min_max": [
+    -0.0525047229756731,
+    0.011896037862136666
+   ],
+   "centroid_shift_px_median_max": [
+    0.015433229281369719,
+    0.043141603525046986
+   ]
+  }
+ },
+ "control": {
+  "F062": {
+   "zones": 26,
+   "share_of_sources_in_tested_zones": 0.9213211136088535,
+   "inputs_min_max": [
+    1,
+    6
+   ],
+   "relative_sharpness_min_max": [
+    -0.0129037159022658,
+    0.011633375416489233
+   ],
+   "centroid_shift_px_median_max": [
+    0.017214679665017364,
+    0.06123934427679963
+   ]
+  },
+  "F087": {
+   "zones": 26,
+   "share_of_sources_in_tested_zones": 0.9189917710123994,
+   "inputs_min_max": [
+    1,
+    6
+   ],
+   "relative_sharpness_min_max": [
+    -0.010487923127038279,
+    0.010204522145894623
+   ],
+   "centroid_shift_px_median_max": [
+    0.0179847639309094,
+    0.05977980032777502
+   ]
+  },
+  "F106": {
+   "zones": 26,
+   "share_of_sources_in_tested_zones": 0.9179745908392754,
+   "inputs_min_max": [
+    1,
+    6
+   ],
+   "relative_sharpness_min_max": [
+    -0.0068530806465294525,
+    0.009591221835532737
+   ],
+   "centroid_shift_px_median_max": [
+    0.020911546150488403,
+    0.050912486915308
+   ]
+  },
+  "F129": {
+   "zones": 26,
+   "share_of_sources_in_tested_zones": 0.9191952070470243,
+   "inputs_min_max": [
+    1,
+    6
+   ],
+   "relative_sharpness_min_max": [
+    -0.004697565062194209,
+    0.006684565186176439
+   ],
+   "centroid_shift_px_median_max": [
+    0.017732835886613882,
+    0.04104158650172372
+   ]
+  },
+  "F158": {
+   "zones": 27,
+   "share_of_sources_in_tested_zones": 0.9219009063075343,
+   "inputs_min_max": [
+    1,
+    6
+   ],
+   "relative_sharpness_min_max": [
+    -0.02018015123836936,
+    0.006689435007687594
+   ],
+   "centroid_shift_px_median_max": [
+    0.02202307620283176,
+    0.03830558281068189
+   ]
+  },
+  "F184": {
+   "zones": 26,
+   "share_of_sources_in_tested_zones": 0.9203853078495794,
+   "inputs_min_max": [
+    1,
+    6
+   ],
+   "relative_sharpness_min_max": [
+    -0.006021068221306325,
+    0.006139961644230585
+   ],
+   "centroid_shift_px_median_max": [
+    0.018667500739842097,
+    0.041403145707281534
+   ]
+  },
+  "F213": {
+   "zones": 26,
+   "share_of_sources_in_tested_zones": 0.9205684002807417,
+   "inputs_min_max": [
+    1,
+    6
+   ],
+   "relative_sharpness_min_max": [
+    -0.015088828725867698,
+    0.004931654860376167
+   ],
+   "centroid_shift_px_median_max": [
+    0.018488393591862412,
+    0.03896011043182511
+   ]
+  }
+ }
+}

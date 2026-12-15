@@ -376,8 +376,8 @@ def plot_tutorial01():
     )
     elems.append(f'  <line x1="{r_ml}" y1="{y_rom:.1f}" x2="{r_ml+r_pw}" y2="{y_rom:.1f}" stroke="{BLUE}" stroke-width="1.8" stroke-dasharray="6,3"/>')
 
-    y_hawk = ry(20.8)
-    elems.append(f'  <line x1="{r_ml}" y1="{y_hawk:.1f}" x2="{r_ml+r_pw}" y2="{y_hawk:.1f}" stroke="{SLATE}" stroke-width="1.4" stroke-dasharray="3,3"/>')
+    y_vista = ry(20.8)
+    elems.append(f'  <line x1="{r_ml}" y1="{y_vista:.1f}" x2="{r_ml+r_pw}" y2="{y_vista:.1f}" stroke="{SLATE}" stroke-width="1.4" stroke-dasharray="3,3"/>')
 
     for d_t, col in ((400.0, CORAL), (2350.0, PURPLE)):
         xt = rx(d_t)
@@ -400,7 +400,7 @@ def plot_tutorial01():
 
     # Crisp pill labels for depth limits (zero curve collision)
     elems.append(pill_text(r_ml + 8, y_rom + 13.0, "Roman F213 5σ ≈ 25.3 AB (~275 nJy)", BLUE, 186, anchor="start", h=12.5, fill="#f3f4f6"))
-    elems.append(pill_text(r_ml + 6, y_hawk - 5.0, "VLT/HAWK-I ≈ 20.8 AB", SLATE, 114, anchor="start", bold=False, h=12.0))
+    elems.append(pill_text(r_ml + 6, y_vista - 5.0, "VISTA survey ≈ 20.8 AB", SLATE, 114, anchor="start", bold=False, h=12.0))
 
     # Milestone markers
     px_ori, py_ori = rx(400.0), ry(15.0 + 5.0 * math.log10(40.0))
@@ -951,13 +951,13 @@ def plot_tutorial04():
     elems.append(arrow_line(jx - 4, jy - 8, jx - 14, jy - 26, PURPLE, 1.6, 5.5))
     elems.append(arrow_line(jx + 4, jy + 8, jx + 14, jy + 26, PURPLE, 1.6, 5.5))
     elems.append(f'  <text class="small" x="{(x_sh+x_cl)/2:.1f}" y="{r_mt+54}" text-anchor="middle" style="fill:{PURPLE};font-weight:600">MHO / HH Jets</text>')
-    elems.append(f'  <text class="small" x="{(x_sh+x_cl)/2:.1f}" y="{r_mt+218}" text-anchor="middle" style="fill:{CRIMSON};font-weight:600">5–6× Class I</text>')
-    elems.append(f'  <text class="small" x="{(x_sh+x_cl)/2:.1f}" y="{r_mt+230}" text-anchor="middle" style="fill:{CRIMSON};font-weight:600">Protostar Surge</text>')
-    elems.append(f'  <text class="small" x="{(x_sh+x_cl)/2:.1f}" y="{r_mt+242}" text-anchor="middle" style="fill:#9a3412">(Carina RDI / C&amp;C)</text>')
+    elems.append(f'  <text class="small" x="{(x_sh+x_cl)/2:.1f}" y="{r_mt+218}" text-anchor="middle" style="fill:{CRIMSON};font-weight:600">Young stars</text>')
+    elems.append(f'  <text class="small" x="{(x_sh+x_cl)/2:.1f}" y="{r_mt+230}" text-anchor="middle" style="fill:{CRIMSON};font-weight:600">with outflows</text>')
+    elems.append(f'  <text class="small" x="{(x_sh+x_cl)/2:.1f}" y="{r_mt+242}" text-anchor="middle" style="fill:#9a3412">(JWST, Spitzer)</text>')
 
     elems.append(f'  <circle cx="{x_cl+50}" cy="{r_mt+144}" r="3.2" fill="{SLATE}"/>')
-    elems.append(f'  <text class="small" x="{(x_cl+r_ml+r_pw)/2:.1f}" y="{r_mt+118}" text-anchor="middle" style="fill:#334155">Low YSO density</text>')
-    elems.append(f'  <text class="small" x="{(x_cl+r_ml+r_pw)/2:.1f}" y="{r_mt+130}" text-anchor="middle" style="fill:#334155">(0.87 pc⁻²)</text>')
+    elems.append(f'  <text class="small" x="{(x_cl+r_ml+r_pw)/2:.1f}" y="{r_mt+118}" text-anchor="middle" style="fill:#334155">Few young stars</text>')
+    elems.append(f'  <text class="small" x="{(x_cl+r_ml+r_pw)/2:.1f}" y="{r_mt+130}" text-anchor="middle" style="fill:#334155">known so far</text>')
     elems.append(f'  <text class="small" x="{(x_cl+r_ml+r_pw)/2:.1f}" y="{r_mt+216}" text-anchor="middle" style="fill:#475569;font-weight:600">{tsub("A", "V", " ≈ 9–28 mag")}</text>')
 
     # Crisp white rounded pill banner across bottom for the 4-stage age sequence
@@ -968,7 +968,7 @@ def plot_tutorial04():
     elems.append(arrow_line(r_ml + 18, r_mt + r_ph - 12, r_ml + r_pw - 18, r_mt + r_ph - 12, AXIS, 1.5, 6.0))
     elems.append(
         f'  <text class="small" x="{r_ml+r_pw/2:.1f}" y="{r_mt+r_ph-20}" text-anchor="middle" '
-        'style="fill:#111827;font-weight:600">Chandra (−1.6 pc) → Gaia (−0.7) → Class II (0.0) → Class I (+0.45 pc)</text>'
+        'style="fill:#111827;font-weight:600">X-ray stars (−1.6 pc) → Spitzer disks (−1.5) → JWST outflows (+0.1 pc)</text>'
     )
 
     elems.append(f'  <rect class="axis" x="{r_ml}" y="{r_mt}" width="{r_pw}" height="{r_ph}"/>')

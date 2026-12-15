@@ -14,7 +14,11 @@ SCIENCE_DIR = ARCHIVE_BASE / "Science_Data"
 L3_DIR = SCIENCE_DIR / "L3_Core_Skycells"
 L4_CAT_DIR = SCIENCE_DIR / "L4_Core_Catalogs"
 L4_SEGM_DIR = SCIENCE_DIR / "L4_Core_Segmentation"
+L3_CONTROL_DIR = SCIENCE_DIR / "L3_Control_Skycells"
+L4_CAT_CONTROL_DIR = SCIENCE_DIR / "L4_Control_Catalogs"
 DERIVED_DIR = ARCHIVE_BASE / "Derived"
+# Products of the tests with a control field (scripts 06+). The Phase 1-5 master catalogue in DERIVED_DIR is never overwritten by them.
+REANALYSIS_DIR = DERIVED_DIR / "reanalysis"
 
 # Repository output paths (lightweight figures and summary CSV/JSON only)
 STUDY_DIR = Path(__file__).resolve().parent
@@ -36,6 +40,13 @@ TILE_LABELS = {
     "160m57x56y30": "SW: Cosmic Cliffs Core",
     "160m57x56y31": "NW: Deep Dust Pillars",
 }
+
+# Control skycells of the same Program 1059 mosaic, chosen by 06a_select_control_field.py: star fields without visible
+# nebulosity or clusters in F213, at the Galactic latitude of NGC 3324 (b = -0.10 to -0.20 deg), two on the side of
+# increasing and two on the side of decreasing longitude.  Their total dust column is a fourth to an eighth of that of the core.
+CONTROL_TILES_EAST = ["160m57x47y26", "160m57x48y28"]
+CONTROL_TILES_WEST = ["160m57x58y32", "160m57x58y33"]
+CONTROL_TILES = CONTROL_TILES_EAST + CONTROL_TILES_WEST
 
 # ALL 8 Roman WFI imaging bands!
 FILTERS = ["F062", "F087", "F106", "F129", "F146", "F158", "F184", "F213"]
@@ -94,19 +105,21 @@ LANDMARKS = {
 
 
 def ensure_dirs() -> None:
-    for d in (DERIVED_DIR, OUTPUT_DIR, FIG_DIR, TABLE_DIR):
+    for d in (DERIVED_DIR, REANALYSIS_DIR, OUTPUT_DIR, FIG_DIR, TABLE_DIR):
         d.mkdir(parents=True, exist_ok=True)
 
 
 def get_l3_path(tile: str, filt: str) -> Path:
-    matches = sorted(glob.glob(str(L3_DIR / filt / f"*_{tile}_{filt.lower()}_coadd.asdf")))
+    base = L3_CONTROL_DIR if tile in CONTROL_TILES else L3_DIR
+    matches = sorted(glob.glob(str(base / filt / f"*_{tile}_{filt.lower()}_coadd.asdf")))
     if len(matches) != 1:
         raise FileNotFoundError(f"Expected 1 L3 coadd for {tile} {filt}, found {len(matches)}: {matches}")
     return Path(matches[0])
 
 
 def get_l4_cat_path(tile: str, filt: str) -> Path:
-    matches = sorted(glob.glob(str(L4_CAT_DIR / filt / f"*_{tile}_{filt.lower()}_cat.parquet")))
+    base = L4_CAT_CONTROL_DIR if tile in CONTROL_TILES else L4_CAT_DIR
+    matches = sorted(glob.glob(str(base / filt / f"*_{tile}_{filt.lower()}_cat.parquet")))
     if len(matches) != 1:
         raise FileNotFoundError(f"Expected 1 L4 cat for {tile} {filt}, found {len(matches)}: {matches}")
     return Path(matches[0])

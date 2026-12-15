@@ -4,7 +4,7 @@
 
 Open-source citizen-science astrophysics analyses, reproducible pipelines, catalogs, and visual atlases built from public space-telescope and all-sky archival datasets.
 
-> **Full Illustrated Atlas & Deep-Dive Notes:** Browse the **[AAE Wiki](https://github.com/davidfillmore/AAE/wiki)** for full-resolution cutout galleries, commissioning diagnostics, literature benchmarks, and searchable discovery tables.
+> **Full Illustrated Atlas & Deep-Dive Notes:** Browse the **[AAE Wiki](https://github.com/davidfillmore/AAE/wiki)** for full-resolution cutout galleries, commissioning diagnostics, literature benchmarks, and searchable catalogs.
 
 ---
 
@@ -35,31 +35,29 @@ Open-source citizen-science astrophysics analyses, reproducible pipelines, catal
 
 ---
 
-### 2. Carina Nebula Complex / NGC 3324 ("Cosmic Cliffs") — Roman Space Telescope 8-Band First Images (`PID 1059`)
-**Focus:** First 7-Band Roman Optical-to-NIR Dust Extinction Law ($R_V = 3.05 \pm 0.21$), `15″` Multi-Band NICER Mapping, `RomanCAL 1.2.0` `Background2D` Dark-Pillar Audit, Triple-Telescope Triggered Star Formation, and 29 Eyeball-Vetted Embedded Protostars & Substellar Disk Candidates.
+### 2. Carina / NGC 3324 ("Cosmic Cliffs") — Roman Space Telescope 8-Band First Images (`PID 1059`)
+**Focus:** Young stars and dust around NGC 3324. **The reported surge of protostars behind the Cosmic Cliffs is not confirmed.** Many of the young stars themselves are real, as JWST data show.
 
-- **Master Visually Vetted Discovery Catalog (29 Grade A/A+ Roman Discoveries):**
-  - Human-readable ranked table: [roman/carina_ngc3324/NEW_CARINA_DISCOVERIES_CATALOG.md](roman/carina_ngc3324/NEW_CARINA_DISCOVERIES_CATALOG.md)
-  - Machine-readable 30-source vetted CSV (`29 PASS / 1 REJECT`): [carina_ngc3324_master_vetted_catalog.csv](roman/carina_ngc3324/outputs/tables/carina_ngc3324_master_vetted_catalog.csv)
-  - Full 239-source local-annulus L3-verified YSO CSV: [carina_ngc3324_yso_8band_full.csv](roman/carina_ngc3324/outputs/tables/carina_ngc3324_yso_8band_full.csv)
-- **Full 8-Band Science & Commissioning Report:** [roman/carina_ngc3324/RESULTS.md](roman/carina_ngc3324/RESULTS.md)
-- **Interactive Walkthrough Notebook:** [roman/carina_ngc3324/carina_ngc3324_walkthrough.ipynb](roman/carina_ngc3324/carina_ngc3324_walkthrough.ipynb)
+> **Correction (December 15, 2026).** The first version of this study (December 13 to 14) announced 239 young stars, 29 discoveries, and triggered star formation. Tests with a control field and with JWST photometry confirm 34 of the 239 and leave 32 as candidates. Of the 29 discoveries, 3 are confirmed and 3 remain candidates. [RESULTS.md](roman/carina_ngc3324/RESULTS.md#7-withdrawn-results) lists every withdrawn claim and the reason.
+
+- **Results:** [roman/carina_ngc3324/RESULTS.md](roman/carina_ngc3324/RESULTS.md)
+- **Revised catalog, with the result of every check:** [carina_ngc3324_candidates_revised.csv](roman/carina_ngc3324/outputs/tables/carina_ngc3324_candidates_revised.csv)
 - **Study Overview & Reproducibility Guide:** [roman/carina_ngc3324/README.md](roman/carina_ngc3324/README.md)
-- **Dec 2026 Literature & Spitzer/JWST Cross-Match:** [roman/carina_ngc3324/LITERATURE.md](roman/carina_ngc3324/LITERATURE.md)
+- **Dec 2026 Literature & Other Catalogs:** [roman/carina_ngc3324/LITERATURE.md](roman/carina_ngc3324/LITERATURE.md)
 - **Wiki Deep Dives:**
-  - [Carina / Cosmic Cliffs Overview](https://github.com/davidfillmore/AAE/wiki/Carina-NGC3324-Cosmic-Cliffs-Overview)
-  - [Commissioning QA & Background2D Audit](https://github.com/davidfillmore/AAE/wiki/Carina-NGC3324-Commissioning-QA-and-Background2D-Audit)
-  - [29-Source Master Discovery Catalog](https://github.com/davidfillmore/AAE/wiki/Carina-NGC3324-Master-Discovery-Catalog)
-  - [Outflow Close-Ups & Visual Vetting Atlas](https://github.com/davidfillmore/AAE/wiki/Carina-NGC3324-Visual-Vetting-Galleries)
+  - [Overview and results](https://github.com/davidfillmore/AAE/wiki/Carina-NGC3324-Cosmic-Cliffs-Overview)
+  - [Data quality: two pitfalls next to bright nebulosity](https://github.com/davidfillmore/AAE/wiki/Carina-NGC3324-Commissioning-QA-and-Background2D-Audit)
+  - [Candidate catalog](https://github.com/davidfillmore/AAE/wiki/Carina-NGC3324-Candidate-Catalog)
 
-[![Carina / NGC 3324 Triggered Star Formation and Sequential Age Stratification Across the Cosmic Cliffs Ionization Front](roman/carina_ngc3324/outputs/figures/fig05_carina_triggered_star_formation.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/roman/carina_ngc3324/outputs/figures/fig05_carina_triggered_star_formation.svg)
+[![Where the young stars are, and how they compare with the first version and the control field](roman/carina_ngc3324/outputs/figures/fig09_carina_revised_candidates.svg)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@acc8c3e/roman/carina_ngc3324/outputs/figures/fig09_carina_revised_candidates.svg)
 
-#### Headline Findings (`PID 1059`, Observed 23 Oct 2026, Released 7 Dec 2026)
-- **92,620-Source 8-Band Master Catalog (`7.9–18.6 mas` Astrometry) & `photom_0098` Leap:** Zero Orion-style `0.35″` per-SCA jumps; `569` Gaia DR3 kinematic NGC 3324 members (`μ = (-6.85, +2.86) mas yr⁻¹`); AB zero-point offsets of `+0.12–+0.26 mag` with `photom_0098` (Orion with `photom_0097`: `+0.26–+0.42 mag`), NIR colors flat to `<0.06 mag`, at `25.3–26.6 AB` 5σ depth.
-- **Critical `RomanCAL 1.2.0` PDR Pipeline Discovery (`Background2D` Dark-Pillar `F184` Bias):** Coarse `Background2D` over-subtracts bright `Paα` PDR emission onto adjacent opaque `A_V = 18–28 mag` silhouette dust pillars, turning **`92.5%` (`185 / 200`)** of naive L4 dark-pillar Tier-2 detections into false positives (`+0.482 → -0.003 mag`). Tight local-annulus L3 photometry (`r_ap = 3.5 px`, `r_bg = 8–12 px`) removes 100% of this bias and tightens `Q_H18K` precision by nearly `2×` (`0.098 → 0.052 mag`).
-- **First Full 7-Band Roman Extinction Law (`0.62–2.13 µm`) & `15″` NICER Map:** Global Gordon+2023 fit yields **$R_V = 3.05 \pm 0.21$** (NIR $A_\lambda \propto \lambda^{-1.90}$, closure `1.0099`), confirmed via a completeness-matched (`>95%`), zero-dilution spatial NICER test (`slope = 1.802` across `A_V = 5.2–13.0 mag`), ruling out central-Carina `Tr 14/16` anomalous `R_V = 4.2–5.0` dust by `>6σ`. The `15.3″` NICER map peaks at `A_V = 28.6 mag` (`~3,511 M_sun` cloud gas mass).
-- **Triple-Telescope Confirmation of Triggered Star Formation:** Among **`239` L3-verified YSOs** (`146` Class II + `93` Class I; `99.2%` not in SIMBAD, `70.3%` undetected by VLT/HAWK-I), matched-depth Class I density jumps **`5.0–6.4×`** directly behind the Cosmic Cliffs rim (`4.31 ± 0.59 pc⁻²`, peaking at `6.37 pc⁻²`) before plunging to `0.87 pc⁻²` in the undisturbed cloud at identical `A_V = 8.6–9.4 mag`, matching a 6-stage evolutionary sequence across Chandra (`-1.64 pc`), Spitzer `SPICY` (`-1.49 / -0.19 / +0.13 pc`), Gaia (`-0.70 pc`), JWST `Reiter+22` MHO outflows (`+0.07 pc`), and Roman Class II / I (`-0.02 / +0.45 pc`, $p = 2.3 \times 10^{-15}$).
-- **29 Visually Vetted Flagship Discoveries (`29 / 30 PASS`, `0` in SIMBAD/SPICY, `26 / 29` Undetected by VLT/HAWK-I):** `16` embedded Class I protostars (including Cosmic Cliffs rim binary `CAR-CI-03` and textbook RDI globulette `CAR-CI-14`), `4` JWST MHO outflow hosts/orphan-outflow candidates (collimated jet host `CAR-OUT-01`/`MHO 1650`, substellar outflow candidate `CAR-OUT-04`/`MHO 1654`), and `9` optical-dropout very low-mass / substellar disk YSOs (`CAR-VLM-01, 02, 07, 09` at `~20–75 M_Jup`).
+#### Findings (`PID 1059`, Observed 23 Oct 2026, Released 7 Dec 2026)
+- **No surge behind the cliffs.** JWST photometry at 4.4 µm ([Crompvoets et al. 2024](https://doi.org/10.3847/1538-3881/ad51fc)) shows that young stars are as common in front of the edge (5.0 ± 1.6 and 7.1 ± 1.7 per pc²) as behind it (5.7 ± 1.4 per pc²), and rare deeper in the cloud. About half of the reported "protostars" behind the edge are ordinary stars behind dust.
+- **Why dust misled us.** The color index of the first version was meant to cancel dust, but ordinary stars behind thick dust drift toward its limit. Dust also decided which young stars were called "protostars".
+- **Confirmed young stars.** 34 published sources have a clear excess at 4.4 µm. Two of them are the stars of the candidate jets HH c-3 and HH c-4 ([Reiter et al. 2022](https://doi.org/10.1093/mnras/stac2820)).
+- **Well-aligned mosaics.** The misaligned images found in the Orion mosaics do not occur here.
+- **Normal dust.** Colors in seven filters give $R_V = 3.05 \pm 0.21$. A map with 15″ resolution peaks at $A_V$ = 28.6 mag (about 3,500 solar masses of gas in the field). These results of the first analysis were not repeated.
+- **A bias in the official catalog.** Next to bright nebulosity, `RomanCAL 1.2.0` subtracts too much background from dark clouds and makes faint `F184` magnitudes 0.3 to 0.8 mag too faint. Photometry with a local background avoids this.
 
 ---
 
@@ -70,7 +68,7 @@ A five-part illustrated companion course in the **[AAE Wiki](https://github.com/
 1. **[Light, Telescopes, Magnitudes & Photometry](https://github.com/davidfillmore/AAE/wiki/Tutorial-01-Light-Magnitudes-and-Photometry)** — AB magnitudes, distance modulus, Planck blackbody, Wien & Stefan–Boltzmann laws, Roman WFI filters
 2. **[Detectors, Optics, PSFs, Signal-to-Noise & Astrometry](https://github.com/davidfillmore/AAE/wiki/Tutorial-02-Detectors-PSF-SNR-and-Astrometry)** — Airy diffraction, CCD/CMOS S/N equation, optimal aperture ($`R_{\rm opt} = 0.673\,\mathrm{FWHM}`$), local sky annuli, Gaia proper-motion astrometry
 3. **[Interstellar Dust, Extinction Laws ($`R_V`$) & NICER Mapping](https://github.com/davidfillmore/AAE/wiki/Tutorial-03-Interstellar-Dust-Extinction-and-NICER)** — radiative transfer, Rayleigh/Mie grain growth, regression dilution & Malmquist traps, Lagrange-multiplier NICER derivation, cloud gas masses
-4. **[Star Formation, YSOs, Disks & Radiative Feedback](https://github.com/davidfillmore/AAE/wiki/Tutorial-04-Star-Formation-YSOs-and-Feedback)** — virial Jeans mass, circumstellar disk $`T(r) \propto r^{-3/4}`$ SEDs, reddening-free $`Q`$-indices, Strömgren spheres & Spitzer H II expansion
+4. **[Star Formation, YSOs, Disks & Radiative Feedback](https://github.com/davidfillmore/AAE/wiki/Tutorial-04-Star-Formation-YSOs-and-Feedback)** — virial Jeans mass, circumstellar disk $`T(r) \propto r^{-3/4}`$ SEDs, reddening-free $`Q`$-indices and their limits, Strömgren spheres & Spitzer H II expansion
 5. **[Brown Dwarfs, Substellar Physics & Atmospheric Diagnostics](https://github.com/davidfillmore/AAE/wiki/Tutorial-05-Brown-Dwarfs-and-Substellar-Physics)** — Fermi–Dirac electron degeneracy & the $`0.075\,M_\odot`$ H-burning limit, brown-dwarf cooling, `1.4 μm` $`\mathrm{H}_2\mathrm{O}`$ & `2.2 μm` $`\mathrm{CH}_4`$ atmospheres, Honaker+2026 color tracks
 
 All five multi-panel vector SVG diagrams (`tutorials/figures/*.svg`) are generated analytically via pure Python 3 stdlib in [`tutorials/plot_tutorial_figures.py`](tutorials/plot_tutorial_figures.py).
@@ -94,4 +92,4 @@ Original AAE materials are licensed under [Creative Commons Attribution 4.0 Inte
 
 ## Acknowledgments & Scientific Caveat
 
-This repository is an independent amateur/citizen-science astrophysics project. All Roman Space Telescope datasets are public commissioning data from NASA/STScI MAST (`PID 1083`, PI: C. Hedges; `PID 1059`, PI: J. Schlieder) hosted on AWS Open Data (`s3://stpubdata/roman/public/`), cross-matched with public ESA **Gaia DR3**, **JWST** (Program 1256; Luhman 2024; Luhman et al. 2024; Reiter et al. 2022), **VLT/HAWK-I** (Drass et al. 2016; Preibisch et al. 2014), **VISTA VISION**, **HST** (Robberto et al. 2020), **Spitzer** (`SPICY` Kuhn et al. 2021; Megeath et al. 2012), **AllWISE**, **2MASS**, **Chandra**, **CDS VizieR**, and **SIMBAD** archives. Candidates selected by color — even when visually verified as point sources — can be reddened background stars or compact galaxies until they are confirmed by near-IR spectroscopy, water-band photometry, or proper motion. In the Orion study most of them were.
+This repository is an independent amateur/citizen-science astrophysics project. All Roman Space Telescope datasets are public commissioning data from NASA/STScI MAST (`PID 1083`, PI: C. Hedges; `PID 1059`, PI: J. Schlieder) hosted on AWS Open Data (`s3://stpubdata/roman/public/`), cross-matched with public ESA **Gaia DR3**, **JWST** (Program 1256; Luhman 2024; Luhman et al. 2024; Reiter et al. 2022; Crompvoets et al. 2024), **VLT/HAWK-I** (Drass et al. 2016), **VISTA** (VISION; Preibisch et al. 2014), **HST** (Robberto et al. 2020), **Spitzer** (`SPICY` Kuhn et al. 2021; Megeath et al. 2012), **AllWISE**, **2MASS**, **Chandra**, **CDS VizieR**, and **SIMBAD** archives. Candidates selected by color — even when visually verified as point sources — can be reddened background stars or compact galaxies until they are confirmed by near-IR spectroscopy, water-band photometry, or proper motion. In the Orion study most of them were. In the Carina study, JWST photometry confirms an infrared excess for about half of the sources that it measured.

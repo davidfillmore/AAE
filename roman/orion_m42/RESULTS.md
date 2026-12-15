@@ -77,6 +77,8 @@ Dwarfs of type M6.5 and later absorb light in water bands near 1.4 and 1.9 µm. 
 
 **None of the 13 is a secure new object.** Six are in the JWST lists of [Luhman (2024)](https://doi.org/10.3847/1538-3881/ad812a), two of them with spectra. Five have the negative HST color by which Robberto et al. (2020) identify M and L dwarfs. The other two are close to the limit: #2947 lies 1.3σ above it and #1719 0.9σ. JWST measured 37 dropouts that Luhman (2024) does not list. About four ordinary stars among them should pass the limit by chance, and only these two did.
 
+**A second water band (added December 15, 2026).** JWST images at longer wavelengths cover the water band near 2.8 µm. There, #2947 shows a weak signal as well. Together, the two bands give a probability of 10 to 50% that it is a cool object, depending on the comparison sources. #1719 does not pass this test. #2705, a star just above our brightness limit, looks similar to #2947. Ice on dust can imitate the band, so only a spectrum can decide. Table: [second water band](outputs/tables/phase21_second_water_band.json).
+
 Of the 107 sources once listed as new, 41 have been tested. One of them, #2947, shows absorption.
 
 ## 6. What the Roman Colors Tell
@@ -136,6 +138,7 @@ The [README](README.md) explains how to run them. Scripts `00` to `08` are the f
 | `18` | Disk fraction, known brown dwarfs | `phase18_recheck.json` |
 | `19` | Figures 14 to 21 | |
 | `20` | Revised catalog of the 142 dropouts | [`orion_m42_f062_dropouts_revised.csv`](outputs/tables/orion_m42_f062_dropouts_revised.csv) |
+| `21` | Second water band of #2947, #1719, and #2705 | [`phase21_second_water_band.json`](outputs/tables/phase21_second_water_band.json) |
 
 ## What Would Settle the Open Cases
 

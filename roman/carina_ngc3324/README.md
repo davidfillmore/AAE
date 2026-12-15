@@ -1,37 +1,71 @@
-# Carina Nebula Complex / NGC 3324 ("Cosmic Cliffs", Roman `PID 1059`) — 8-Band Dust Extinction Law, Triggered Star Formation & Embedded Protostars
+# Carina / NGC 3324 ("Cosmic Cliffs", Roman `PID 1059`): Young Stars, Dust Law, and Cloud Map
 
-> **Wiki Atlas:** [Overview: Dust Law & Triggered SF](https://github.com/davidfillmore/AAE/wiki/Carina-NGC3324-Cosmic-Cliffs-Overview) · [Commissioning QA & Background2D Audit](https://github.com/davidfillmore/AAE/wiki/Carina-NGC3324-Commissioning-QA-and-Background2D-Audit) · [29-Source Master Discovery Catalog](https://github.com/davidfillmore/AAE/wiki/Carina-NGC3324-Master-Discovery-Catalog) · [Visual Cutout Vetting Galleries](https://github.com/davidfillmore/AAE/wiki/Carina-NGC3324-Visual-Vetting-Galleries)
+**Question:** does the radiation of the massive star HD 92206 trigger the birth of new stars behind the Cosmic Cliffs?
 
-## Key Products in This Folder
+**Answer:** Roman's colors cannot tell. The surge of protostars behind the cliffs that the first version of this study reported (December 13 to 14, 2026) is not confirmed. Young stars are as common in front of the edge as behind it. Of the 239 published young stars, 34 are confirmed with JWST and 32 remain candidates.
+
+> **Wiki:** [Overview](https://github.com/davidfillmore/AAE/wiki/Carina-NGC3324-Cosmic-Cliffs-Overview) · [Data quality](https://github.com/davidfillmore/AAE/wiki/Carina-NGC3324-Commissioning-QA-and-Background2D-Audit) · [Candidate catalog](https://github.com/davidfillmore/AAE/wiki/Carina-NGC3324-Candidate-Catalog)
+
+## Contents
 
 | File | Description |
 |---|---|
-| [NEW_CARINA_DISCOVERIES_CATALOG.md](NEW_CARINA_DISCOVERIES_CATALOG.md) | Complete visually vetted Master Discovery Catalog of **29 Grade A/A+ Roman discoveries** (`16` Embedded Class I Protostars, `4` JWST MHO Outflow Hosts/Orphan-Outflow Candidates, `9` Optical-Dropout VLM/Substellar Disk YSOs; `29 PASS / 1 REJECT`) |
-| [outputs/tables/carina_ngc3324_master_vetted_catalog.csv](outputs/tables/carina_ngc3324_master_vetted_catalog.csv) | Machine-readable CSV of all 30 visually audited candidates (`29 PASS / 1 REJECT`) |
-| [outputs/tables/carina_ngc3324_yso_8band_full.csv](outputs/tables/carina_ngc3324_yso_8band_full.csv) | Machine-readable CSV of all **239 local-annulus L3-verified 8-band YSOs** (`146` Class II + `93` Class I) |
-| [RESULTS.md](RESULTS.md) | Full 8-band science, `photom_0098` & `Background2D` commissioning QA, dust law, and triggered star-formation report |
-| [LITERATURE.md](LITERATURE.md) | December 2026 arXiv audit + Spitzer (`SPICY`), JWST (`Reiter+2022`), and VLT/HAWK-I cross-match summary |
-| [carina_ngc3324_walkthrough.ipynb](carina_ngc3324_walkthrough.ipynb) | Executed interactive Jupyter walkthrough (`Python (roman)` kernel) verifying all summary tables and figures |
-| `outputs/figures/fig01`–`fig07c` | All 9 diagnostic figures, 8-band outflow/core close-ups, and 6-column visual cutout vetting galleries |
-| `00_fetch_gaia_and_calib.py` → `05_expand_vetting_and_master_catalog.py` | End-to-end reproducible analysis pipeline |
+| [RESULTS.md](RESULTS.md) | Results, and what was withdrawn and why |
+| [carina_ngc3324_candidates_revised.csv](outputs/tables/carina_ngc3324_candidates_revised.csv) | The 239 published sources and the 29 former discoveries with the result of every check |
+| [LITERATURE.md](LITERATURE.md) | Literature of December 2026 and other catalogs of the field |
+| `outputs/tables/` | Products of every step (CSV and JSON). `phase0` to `phase2`, `phase6` to `phase9`, and the revised catalog are current. `phase3` holds constants that the tests use, but its young-star counts are superseded. |
+| `outputs/figures/` | Figures 1, 2, 3, and 6 of the first analysis and 8 to 10 of the new tests (SVG) |
+| **Superseded files** | These belong to the first version and show withdrawn results: `NEW_CARINA_DISCOVERIES_CATALOG.md`, `carina_ngc3324_walkthrough.ipynb`, figures 4, 5, and 7a to 7c, `phase4_*.json`, `phase5_*.json`, and the tables `carina_ngc3324_yso_*.csv`, `carina_ngc3324_top20_*.csv`, `carina_ngc3324_galleryC_vetting_pool.csv`, and `carina_ngc3324_master_vetted_catalog.csv`. Scripts `05` and `09` read some of these tables. |
+| `00_*.py` to `05_*.py` | First analysis: catalog, dust law, extinction map, published selection. Their young-star classes are superseded. |
+| `06a_*.py` to `10_*.py`, `tests_lib.py` | Control field, effect of dust, comparison with JWST, revised candidates |
+| [`../../manifests/wfi_science_catalog.json`](../../manifests/wfi_science_catalog.json) | Public Roman files used, with URLs and sizes (`"target": "carina"`) |
 
-## Data Source & Reproducibility
+### Main columns of the revised catalog
 
-This study analyzes the contiguous **2×2 central skycell grid** (`160m57x55y30`, `x55y31`, `x56y30`, `x56y31`; `9.08′ × 9.08′` $\approx 6.2 \times 6.2\text{ pc}$ at $d = 2.35\text{ kpc}$, drizzled to `0.0550″/px`, 100% pixel coverage) of Roman Space Telescope WFI commissioning program **`PID 1059`** (PI: J. Schlieder, observed `2026-10-23`, processed with `RomanCAL 1.2.0` / `roman_wfi_photom_0098.asdf`, publicly released `2026-12-07`) across **all 8 Roman WFI imaging bands**: **`F062`, `F087`, `F106`, `F129`, `F146`, `F158`, `F184`, `F213`** (`32` L3 `_coadd.asdf` + `32` L4 `_cat.parquet` + `32` L4 `_segm.asdf` files).
+| Column | Meaning |
+|---|---|
+| `result` | Final result: confirmed, candidate, undecided, no excess, galaxy, or artefact |
+| `roman_check` | Outcome of the checks with Roman data alone |
+| `jwst_excess_4p4um`, `jwst_excess_error`, `jwst_verdict` | Excess at 4.4 µm over ordinary stars behind the same dust (mag), its error, and the verdict. Empty without JWST data. |
+| `published_class`, `published_index` | Class and excess index of the first version |
+| `excess_beyond_dust`, `excess_sigma` | The same index above that of ordinary stars with the same reddening |
+| `second_index_excess`, `second_index_sigma` | The same from `F158`, `F184`, and `F213` |
+| `d_front_pc` | Distance from the edge of the cloud in parsecs, negative in front of it |
 
-1. Download the public L3/L4 files for the 4 core skycells from NASA/STScI AWS Open Data (`s3://stpubdata/roman/public/1059/`, anonymous `--no-sign-request`) or MAST (`https://mast.stsci.edu/search/roman_wfi/api/v0.1/`), organized under `$ROMAN_CARINA_ARCHIVE/Science_Data/{L3_Core_Skycells,L4_Core_Catalogs,L4_Core_Segmentation}/<FILTER>/`.
-2. Export `ROMAN_CARINA_ARCHIVE=/path/to/01_Carina_Nebula_Complex` (or place data in `./data/`) and activate the `roman` environment (`mamba env create -f ../../environment.yml && mamba activate roman`).
-3. Run the modular pipeline scripts in sequence:
+In the code, names that start with `hawki` refer to the VISTA survey. The first version had named the wrong instrument.
+
+## Reproducing the Study
+
+1. Create the environment: `mamba env create -f ../../environment.yml && mamba activate roman`.
+2. Set `ROMAN_CARINA_ARCHIVE` to a folder with about 40 GB of free space and download the public files (34 GB; 276 files on AWS Open Data, no account needed):
+
    ```bash
-   python 00_fetch_gaia_and_calib.py
-   python 01_build_8band_master_catalog.py
-   python 02_dust_extinction_law_and_nicer.py
-   python 03_yso_census_and_triggered_sf.py
-   python 04_embedded_protostars_and_cutouts.py
-   python 05_expand_vetting_and_master_catalog.py
+   export ROMAN_CARINA_ARCHIVE=/path/to/01_Carina_Nebula_Complex
+   python -c "
+   import json
+   for f in json.load(open('../../manifests/wfi_science_catalog.json'))['files']:
+       if f['target'] == 'carina': print(f['url'], f['rel_path'].split('01_Carina_Nebula_Complex/')[1])" |
+   while read url file; do
+       mkdir -p "$ROMAN_CARINA_ARCHIVE/$(dirname "$file")"
+       curl -fSL -C - --retry 5 "$url" -o "$ROMAN_CARINA_ARCHIVE/$file"
+   done
    ```
 
-## Citations & Acknowledgments
+3. Run the first analysis, then the tests:
 
-- **Roman Space Telescope:** NASA / STScI MAST Commissioning Program `PID 1059` (`CAR 169.1: Mosaics and Dithers - BOXGAP6`, PI: Joshua Schlieder; `RomanCAL 1.2.0`, `roman_wfi_photom_0098.asdf`).
-- **Astrometric & Archival Benchmarks:** ESA Gaia DR3 (`I/355/gaiadr3`); Preibisch et al. (2014, *A&A* 572, A116, `J/A+A/572/A116` VLT/HAWK-I); Reiter et al. (2022, *MNRAS* 517, 5382, [`arXiv:2210.01101`](https://arxiv.org/abs/2210.01101) JWST Cosmic Cliffs outflows); Kuhn et al. (2021, *ApJS* 254, 33, `J/ApJS/254/33` Spitzer `SPICY`); Ohlendorf et al. (2013, *A&A* 552, A14); Gordon et al. (2023, *ApJ* 950, 86, `G23` dust extinction law); Honaker, Gizis & Rothermich et al. (2026, [`arXiv:2612.08216`](https://arxiv.org/abs/2612.08216)); 2MASS; AllWISE; CDS VizieR & SIMBAD.
+   ```bash
+   for s in 00 01 02 03 04 05; do python ${s}_*.py; done
+   for s in catalog select images; do python 06_control_field.py --stage $s; done
+   for s in 07 08 09 10; do python ${s}_*.py; done
+   ```
+
+Other catalogs, including the JWST photometry, are downloaded from VizieR. `python tests_lib.py` checks that the code reproduces the 92,620 sources and the 239 published candidates. `06a_select_control_field.py` documents how the control field was chosen. Its result is stored in `config.py` and in the file list, so it does not need to be run; it uses a download helper that is not part of this repository.
+
+## Citations and Acknowledgments
+
+- **Roman Space Telescope:** NASA / STScI MAST, commissioning Program 1059 (PI: Joshua Schlieder; `RomanCAL 1.2.0`, `roman_wfi_photom_0098.asdf`), on AWS Open Data.
+- **JWST photometry:** Crompvoets et al. (2024, AJ 168, 63), VizieR `J/AJ/168/63`.
+- **Young stars and outflows:** Kuhn et al. (2021, ApJS 254, 33; Spitzer SPICY); Reiter et al. (2022, MNRAS 517, 5382; JWST); Ohlendorf et al. (2013, A&A 552, A14).
+- **Dust and stellar spectra:** Gordon et al. (2023, ApJ 950, 86); Fitzpatrick (1999, PASP 111, 63); Pickles (1998, PASP 110, 863); SVO Filter Profile Service; Schlafly & Finkbeiner (2011, ApJ 737, 103) through the IRSA dust service.
+- **Other catalogs:** ESA Gaia DR3; Preibisch et al. (2014, A&A 572, A116; VISTA); 2MASS; AllWISE; CDS VizieR and SIMBAD.
+- **AI use:** Claude Fable 5.2 (Anthropic) wrote and ran the tests and drafted these pages; a separate instance of the same model reviewed them.

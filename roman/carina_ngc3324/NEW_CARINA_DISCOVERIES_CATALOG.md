@@ -1,12 +1,14 @@
 # Master Visually Vetted Discovery Catalog — Carina / NGC 3324 ("Cosmic Cliffs", Roman `PID 1059`)
 
+> **Superseded (December 15, 2026).** This list belongs to the first version of the study. Tests with a control field and with JWST confirm an infrared excess for 3 of these 29 sources (`CAR-CI-05`, `-06`, `-10`) and leave 3 as candidates (`CAR-CI-11`, `-12`, `-13`). Another 19 are undecided, and 4 are withdrawn. Use [carina_ngc3324_candidates_revised.csv](outputs/tables/carina_ngc3324_candidates_revised.csv), and see [RESULTS.md](RESULTS.md#6-the-29-discoveries).
+
 This catalog compiles all **29 eyeball-vetted flagship Roman Space Telescope discoveries** (`29 PASS / 1 REJECT` out of `30` inspected across Visual Vetting Galleries A, B, and C) selected from our `239` local-annulus L3-verified YSOs and `36` extreme `F129`-dropout embedded sources in **NGC 3324 / Gum 31 (`PID 1059`)**.
 
 - **Machine-Readable Catalog:** [`carina_ngc3324_master_vetted_catalog.csv`](outputs/tables/carina_ngc3324_master_vetted_catalog.csv)
 - **Full 239-Source 8-Band YSO Table:** [`carina_ngc3324_yso_8band_full.csv`](outputs/tables/carina_ngc3324_yso_8band_full.csv)
 - **Vetting Galleries:** [Gallery A (Class I)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/roman/carina_ngc3324/outputs/figures/fig07a_carina_vetting_class1_protostars.svg) · [Gallery B (VLM/BD Disks)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/roman/carina_ngc3324/outputs/figures/fig07b_carina_vetting_vlm_substellar_ysos.svg) · [Gallery C (Extra Class I & JWST MHO Hosts)](https://cdn.jsdelivr.net/gh/davidfillmore/AAE@16ff781/roman/carina_ngc3324/outputs/figures/fig07c_carina_vetting_extra_protostars_and_outflows.svg)
 - **Photometry:** Direct local-annulus aperture-corrected L3 AB magnitudes (`r_ap = 3.5 px = 0.19″`, `r_bg = 8–12 px = 0.44″–0.66″`), eliminating `RomanCAL 1.2.0` coarse `Background2D` dark-pillar bias; `>XX.X` indicates exact forced 3σ optical/NIR upper limits.
-- **Novelty Verification:** Zero (`0 / 29`) are cataloged in **SIMBAD** or **SPICY** (Kuhn et al. 2021), and `26 / 29` (`90%`) were undetected even in deep **Preibisch et al. (2014) VLT/HAWK-I** imaging.
+- **Novelty Verification:** Zero (`0 / 29`) are cataloged in **SIMBAD** or **SPICY** (Kuhn et al. 2021), and `26 / 29` (`90%`) were undetected even in deep **Preibisch et al. (2014) VISTA** imaging.
 
 ---
 

@@ -16,7 +16,7 @@
 | `outputs/tables/` | Products of every step (CSV and JSON) |
 | `outputs/figures/` | Figures 1, 2, and 5 of the first analysis and 14 to 21 of the reanalysis (SVG) |
 | `00_*.py` to `08_*.py` | First analysis: source catalog, selection, cross-match. Their labels ("PMO", "Gold") are superseded. |
-| `09a_*.py` to `20_*.py`, `reanalysis_*.py` | Reanalysis: control field, mosaic checks, calibration, water bands, revised catalog |
+| `09a_*.py` to `21_*.py`, `reanalysis_*.py` | Reanalysis: control field, mosaic checks, calibration, water bands, revised catalog |
 | [`../../manifests/wfi_science_catalog.json`](../../manifests/wfi_science_catalog.json) | The 310 public Roman files used, with URLs and sizes |
 
 ### Columns of the revised catalog
@@ -72,6 +72,7 @@
    python 18_published_results_recheck.py
    python 20_revised_catalog.py
    python 19_manuscript_figures.py
+   python 21_second_water_band.py
    ```
 
 `python reanalysis_lib.py` checks that the code reproduces the stored catalog and its 142 dropouts. `09a_select_control_field.py` documents how the control field was chosen. Its result is stored in `config.py` and in the file list, so it does not need to be run; it uses a download helper that is not part of this repository.

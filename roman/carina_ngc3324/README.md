@@ -15,7 +15,7 @@
 | [LITERATURE.md](LITERATURE.md) | Literature of December 2026 and other catalogs of the field |
 | `outputs/tables/` | Products of every step (CSV and JSON). `phase0` to `phase2`, `phase6` to `phase9`, and the revised catalog are current. `phase3` holds constants that the tests use, but its young-star counts are superseded. |
 | `outputs/figures/` | Figures 1, 2, 3, and 6 of the first analysis and 8 to 10 of the new tests (SVG) |
-| **Superseded files** | These belong to the first version and show withdrawn results: `NEW_CARINA_DISCOVERIES_CATALOG.md`, `carina_ngc3324_walkthrough.ipynb`, figures 4, 5, and 7a to 7c, `phase4_*.json`, `phase5_*.json`, and the tables `carina_ngc3324_yso_*.csv`, `carina_ngc3324_top20_*.csv`, `carina_ngc3324_galleryC_vetting_pool.csv`, and `carina_ngc3324_master_vetted_catalog.csv`. Scripts `05` and `09` read some of these tables. |
+| **Superseded tables** | `carina_ngc3324_top20_vetted_discoveries.csv`, `carina_ngc3324_master_vetted_catalog.csv`, and `phase5_*.json` in `outputs/tables/` belong to the first version. Scripts `05` and `09` read the two lists. Other files of the first version were removed and remain in the [Git history](https://github.com/davidfillmore/AAE/tree/9fe1992/roman/carina_ngc3324). Running scripts `03` to `05` creates some of them again. |
 | `00_*.py` to `05_*.py` | First analysis: catalog, dust law, extinction map, published selection. Their young-star classes are superseded. |
 | `06a_*.py` to `10_*.py`, `tests_lib.py` | Control field, effect of dust, comparison with JWST, revised candidates |
 | [`../../manifests/wfi_science_catalog.json`](../../manifests/wfi_science_catalog.json) | Public Roman files used, with URLs and sizes (`"target": "carina"`) |

@@ -1,43 +1,87 @@
-# Orion Nebula (`M42` / Roman `PID 1083`) — Substellar Hunt, Honaker+2026 Validation & Trapezium Feedback
+# Orion Nebula (`M42`, Roman `PID 1083`): Faint Optical Dropouts, a Null Result
 
-> **Wiki Atlas:** [Overview](https://github.com/davidfillmore/AAE/wiki/Orion-M42-Roman-First-Images-Overview) · [Commissioning QA](https://github.com/davidfillmore/AAE/wiki/Orion-M42-Commissioning-QA-and-Zero-Point-Audit) · [Honaker+2026 Benchmark](https://github.com/davidfillmore/AAE/wiki/Orion-M42-Honaker-2026-In-Flight-Benchmark) · [107-Candidate Catalog](https://github.com/davidfillmore/AAE/wiki/Orion-M42-Substellar-Candidate-Catalog) · [60-Candidate Visual Galleries](https://github.com/davidfillmore/AAE/wiki/Orion-M42-Visual-Vetting-Galleries)
+**Question:** are the faint red point sources in Roman's first Orion images new young brown dwarfs and planetary-mass objects?
 
-## Key Products in This Folder
+**Answer:** mostly not. A control field predicts 38 ± 6 background stars and galaxies where 44 sources are observed, and JWST and HST photometry shows the water absorption of cool objects in 13 of 64 tested sources, none of them a secure new object. The 107 "new substellar candidates" of the first version of this study (December 13 to 14, 2026) are withdrawn.
+
+> **Wiki:** [Overview](https://github.com/davidfillmore/AAE/wiki/Orion-M42-Roman-First-Images-Overview) · [Data quality](https://github.com/davidfillmore/AAE/wiki/Orion-M42-Commissioning-QA-and-Zero-Point-Audit) · [Dropout catalog](https://github.com/davidfillmore/AAE/wiki/Orion-M42-Dropout-Catalog) · [Manuscript and reviews](https://github.com/davidfillmore/AAE/wiki/Orion-M42-Manuscript-and-Valency-Review)
+
+## Contents
 
 | File | Description |
 |---|---|
-| [NEW_SUBSTELLAR_CATALOG.md](NEW_SUBSTELLAR_CATALOG.md) | Complete ranked catalog of all **107 brand-new Roman-only substellar candidates** (IAU designations, RA/Dec, native & ZP-anchored mags, Honaker+26 SpT, FWHM/ellipticity, vetting grades & notes) |
-| [outputs/tables/orion_m42_new_roman_substellar_catalog_107.csv](outputs/tables/orion_m42_new_roman_substellar_catalog_107.csv) | Machine-readable CSV of the complete 107-candidate discovery catalog |
-| [RESULTS.md](RESULTS.md) | Full 8-phase science, commissioning QA, and methodology report |
-| [LITERATURE.md](LITERATURE.md) | December 2026 arXiv & VizieR literature audit + verbatim Honaker+2026 polynomial coefficients |
-| [orion_m42_walkthrough.ipynb](orion_m42_walkthrough.ipynb) | Executed interactive Jupyter walkthrough (`Python (roman)` kernel) with on-demand 5-band L3 cutout inspector |
-| `outputs/figures/fig01`–`fig13c` | All 17 diagnostic figures and 7-column visual cutout vetting galleries |
-| `00_fetch_gaia_and_calib.py` → `08_vet_f106drop_and_build_catalog.py` | End-to-end reproducible analysis pipeline |
+| [RESULTS.md](RESULTS.md) | Results, and what was withdrawn and why |
+| [orion_m42_f062_dropouts_revised.csv](outputs/tables/orion_m42_f062_dropouts_revised.csv) | All 142 dropouts with the result of every test |
+| [LITERATURE.md](LITERATURE.md) | Literature of December 2026 and the color relations of Honaker et al. (2026) |
+| `outputs/tables/` | Products of every step (CSV and JSON) |
+| `outputs/figures/` | Figures 1, 2, and 5 of the first analysis and 14 to 21 of the reanalysis (SVG) |
+| `00_*.py` to `08_*.py` | First analysis: source catalog, selection, cross-match. Their labels ("PMO", "Gold") are superseded. |
+| `09a_*.py` to `20_*.py`, `reanalysis_*.py` | Reanalysis: control field, mosaic checks, calibration, water bands, revised catalog |
+| [`../../manifests/wfi_science_catalog.json`](../../manifests/wfi_science_catalog.json) | The 310 public Roman files used, with URLs and sizes |
 
-## Data Source & Reproducibility
+### Columns of the revised catalog
 
-This study analyzes the contiguous **3×2 central skycell grid** (`083m06x39..41, y56..57`, `13.39′ × 9.00′`, drizzled to `0.0550″/px`) of Roman Space Telescope WFI commissioning program **`PID 1083`** (PI: C. Hedges, observed `2026-10-08`, processed with `RomanCAL 1.2.0`, publicly released `2026-12-07`) across all 5 available bands: **`F062`, `F106`, `F146`, `F158`, `F213`** (`30` L3 `_coadd.asdf` + `30` L4 `_cat.parquet` files).
+| Column | Meaning |
+|---|---|
+| `disposition` | `water absorption` (13), `no water absorption` (51), `untested, verified` (13), `untested, not verified` (65) |
+| `photometry_verified`, `coadd_*` | Whether the Roman photometry can be trusted, for the four filters of the selection and for each filter |
+| `literature` | Match in earlier catalogs; `unmatched` does not mean new |
+| `water_index_nircam`, `nircam_result` | Reddening-free water index from JWST; the limit is 0.525 |
+| `F130N_F139M_wfc3`, `wfc3_result` | HST color of Robberto et al. (2020); negative means absorption |
+| `roman_photometry_fits`, `A_V_if_reddened_star`, `mass_if_member_*` | What the Roman colors allow. This is not a statement on what a source is. |
+| `class_v0.1`, `tier_v0.1` | Labels of the first version, kept for reference only |
 
-1. Download the public L3/L4 files for the 6 core skycells from NASA/STScI AWS Open Data (`s3://stpubdata/roman/public/1083/`, anonymous `--no-sign-request`) or MAST (`https://mast.stsci.edu/search/roman_wfi/api/v0.1/`), organized under `$ROMAN_ORION_ARCHIVE/Science_Data/{L3_Core_Skycells,L4_Core_Catalogs,L4_Core_Segmentation}/<FILTER>/`.
-2. Export `ROMAN_ORION_ARCHIVE=/path/to/02_Orion_Nebula` and activate the `roman` environment (`mamba env create -f ../../environment.yml && mamba activate roman`).
-3. Run the modular pipeline scripts in sequence:
+## Reproducing the Study
+
+1. Create the environment: `mamba env create -f ../../environment.yml && mamba activate roman`.
+2. Set `ROMAN_ORION_ARCHIVE` to a folder with about 45 GB of free space and download the public files (38 GB; 310 files on AWS Open Data, no account needed):
+
    ```bash
-   python 00_fetch_gaia_and_calib.py
-   python 01_astrometry_and_catalog.py
-   python 01b_spike_and_artifact_veto.py
-   python 01c_recenter_and_rephot.py
-   python 02_cmd_yso_populations.py
-   python 03_extinction_and_rv.py
-   python 04_substellar_candidates.py
-   python 05a_fetch_literature_catalogs.py
-   python 05b_crossmatch_substellar_and_proplyds.py
-   python 06_honaker26_spectral_typing.py
-   python 07_vet_young_pmo_cutouts.py
-   python 08_vet_f106drop_and_build_catalog.py
+   export ROMAN_ORION_ARCHIVE=/path/to/02_Orion_Nebula
+   python -c "
+   import json
+   for f in json.load(open('../../manifests/wfi_science_catalog.json'))['files']:
+       print(f['url'], f['rel_path'].split('02_Orion_Nebula/')[1])" |
+   while read url file; do
+       mkdir -p "$ROMAN_ORION_ARCHIVE/$(dirname "$file")"
+       curl -fSL -C - --retry 5 "$url" -o "$ROMAN_ORION_ARCHIVE/$file"
+   done
    ```
 
-## Citations & Acknowledgments
+3. Run the first analysis. It builds the source catalog and the selection:
 
-- **Roman Space Telescope:** NASA / STScI MAST Commissioning Program `PID 1083` (`CAR-916.5: Orion Nebula/Trapezium Cluster`, PI: Christina Hedges; `RomanCAL 1.2.0`).
-- **Substellar Color Relations:** Honaker, E., Gizis, J., Rothermich, A. et al. (2026-12-04), *Empirical Color–Spectral Type Relations for M, L, and T Dwarfs in Roman WFI Filters*, [`arXiv:2612.08216`](https://arxiv.org/abs/2612.08216).
-- **Astrometric & Literature Benchmarks:** ESA Gaia DR3; Luhman (2024, AJ 168, 230, `J/AJ/168/230`); Luhman et al. (2024, ApJ 975, 162, `J/ApJ/975/162`); Drass et al. (2016, MNRAS 461, 1734, `J/MNRAS/461/1734`); Meingast et al. (2016, A&A 587, A153, `J/A+A/587/A153`); Getman et al. (2005, ApJS 160, 319); Ricci et al. (2008, AJ 136, 2136); Robberto et al. (2013, ApJS 207, 10); Megeath et al. (2012, AJ 144, 192); Muench et al. (2002); Hillenbrand & Carpenter (2000); Gordon et al. (2023, G23 dust extinction law); CDS VizieR (Harvard CfA mirror) & SIMBAD.
+   ```bash
+   for s in 00 01 01b 01c 02 03 04 05a 05b 06 07 08; do python ${s}_*.py; done
+   ```
+
+4. Run the reanalysis. The order follows the dependencies between the scripts; the `forward` stage takes hours.
+
+   ```bash
+   for s in catalog geometry closure; do python 09_contamination_control_field.py --stage $s; done
+   python 10_passbands_and_isochrones.py
+   for s in zones health census doubles withheld; do python 11_coadd_integrity_and_registration.py --stage $s; done
+   python 17_independent_catalog_tests.py
+   python 13_reddening_slope_and_nicer_validation.py --stages fetch
+   for s in forward summary mock; do python 09_contamination_control_field.py --stage $s; done
+   python 09b_galactic_model.py
+   python 12_classification_refit.py
+   python 13_reddening_slope_and_nicer_validation.py --stages slope,nicer,validate
+   python 14_spike_veto_audit.py
+   python 15_wide_pair_null_and_recovery.py
+   for s in sheets score; do python 16_blind_vetting.py --stage $s; done
+   python 18_published_results_recheck.py
+   python 20_revised_catalog.py
+   python 19_manuscript_figures.py
+   ```
+
+`python reanalysis_lib.py` checks that the code reproduces the stored catalog and its 142 dropouts. `09a_select_control_field.py` documents how the control field was chosen. Its result is stored in `config.py` and in the file list, so it does not need to be run; it uses a download helper that is not part of this repository.
+
+## Citations and Acknowledgments
+
+- **Roman Space Telescope:** NASA / STScI MAST, commissioning Program 1083 (PI: Christina Hedges; `RomanCAL 1.2.0`), on AWS Open Data.
+- **Water-band data:** JWST/NIRCam Program 1256; Robberto et al. (2020, ApJ 896, 79) for HST/WFC3.
+- **Substellar objects and color relations:** Luhman (2024, AJ 168, 230); Luhman et al. (2024, ApJ 975, 162); Honaker et al. (2026, [arXiv:2612.08216](https://arxiv.org/abs/2612.08216)).
+- **Dust maps and extinction law:** Lombardi et al. (2014, A&A 566, A45); Scandariato et al. (2011, A&A 533, A38); Gordon et al. (2023, ApJ 950, 86).
+- **Models:** TRILEGAL (Girardi et al. 2005, A&A 436, 895); ATMO 2020 (Phillips et al. 2020, A&A 637, A38); BT-Settl (Allard et al. 2012).
+- **Other catalogs:** ESA Gaia DR3; Drass et al. (2016); Meingast et al. (2016); Getman et al. (2005); Ricci et al. (2008); Robberto et al. (2013); Megeath et al. (2012); Muench et al. (2002); Hillenbrand & Carpenter (2000); 2MASS; UKIDSS; VHS; Pan-STARRS; CDS VizieR and SIMBAD; SVO Filter Profile Service; SPLAT.
+- **AI use:** Claude Fable 5.2 (Anthropic) wrote and ran the reanalysis scripts and drafted these pages. The two readers of the blind inspection were instances of the same model. Gemini 4 Neon (Google) assisted with the first analysis.
